@@ -53,6 +53,15 @@ interface RtcTransport {
   attribute EventHandler onpendingpacketsreceived;
   sequence<RtcPacketReceived> getReceivedPacket();
 
+  // Feedback from the remote peer about packets sent with `sendPackets`:
+  // whether and when each packet arrived, and its ECN marking on arrival.
+  // Parsed by the user agent from authenticated transport headers only, so
+  // script cannot forge it. Fills caller-owned arrays (no per-packet objects)
+  // and returns the number of entries written. `onpendingfeedback` fires when
+  // entries become available after the queue was empty.
+  attribute EventHandler onpendingfeedback;
+  unsigned long readFeedbackInto(RtcPacketFeedbackBuffers buffers);
+
   // Notifies the app about errors such as:
   // - Sent packet information buffer overflow.
   // - Packet feedback buffer overflow.
@@ -230,6 +239,24 @@ interface RtcPacketReceived {
   readonly attribute RtcEcnMarking? ecnMarking;
 
   readonly attribute RtcNetworkRoute networkRoute;
+};
+
+// One array per field; entry i is at index i of every array. Only `id` is
+// required, and its length is the capacity of one read.
+dictionary RtcPacketFeedbackBuffers {
+  required BigInt64Array id;
+  // 1 if the packet arrived, 0 if it had not arrived when reported.
+  Uint8Array received;
+  // Local send time and size, as in RtcPacketSentInfo.
+  Float64Array sendTime;
+  Uint32Array packetSizeBytes;
+  // Arrival time on the remote peer's timeline (only differences are
+  // meaningful); NaN if not received.
+  Float64Array remoteReceiveTime;
+  // Local time at which the feedback was received.
+  Float64Array feedbackReceiveTime;
+  // ECN codepoint on arrival: 0 Not-ECT, 1 ECT(1), 2 ECT(0), 3 CE.
+  Uint8Array ecn;
 };
 
 ```

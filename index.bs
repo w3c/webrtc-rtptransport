@@ -126,11 +126,13 @@ interface RtcTransport {
   Promise&lt;boolean&gt; establishEncryption(RtcNetworkRoute networkRoute);
   sequence&lt;RtcPacketSentInfo&gt; getPacketSentInfo();
   sequence&lt;RtcPacketReceived&gt; getReceivedPacket();
+  unsigned long readFeedbackInto(RtcPacketFeedbackBuffers buffers);
   static readonly attribute FrozenArray&lt;RtcTransportFormat&gt; supportedFormats;
   readonly attribute RtcNetworkRouteController networkRouteController;
   attribute EventHandler ontransportstatus;
   attribute EventHandler onpendingpacketssentinfo;
   attribute EventHandler onpendingpacketsreceived;
+  attribute EventHandler onpendingfeedback;
   attribute EventHandler onerror;
   attribute EventHandler onfeedbacksent;
 };
@@ -789,6 +791,123 @@ To <dfn>dispatch a gathered candidate event</dfn> at a controller |controller| w
     * {{IceCandidateGatheredEvent/networkCost}} set to |candidate|'s {{LocalIceCandidate/networkCost}} attribute.
     * {{IceCandidateGatheredEvent/allocationLifetime}} set to |lifetime| if provided, and `null` otherwise.
 2. [=Queue a task=] to [=dispatch=] |event| at |controller|.
+
+# Transport Feedback # {#transport-feedback}
+
+An application that implements its own bandwidth estimation and congestion control needs to know, for each packet it sent, whether and when the packet arrived at the remote peer and how it was marked by the network. The user agent obtains this information from the feedback that the remote user agent carries in the [=Transport Header=], and makes it available through {{RtcTransport/readFeedbackInto(buffers)}}.
+
+Feedback is reported into caller-owned typed arrays, one array per field, so that an application can read the feedback for thousands of packets per second without allocating an object per packet.
+
+## Feedback Entries ## {#feedback-entries}
+
+A <dfn>packet feedback entry</dfn> is a record with the following fields:
+
+: <dfn for="packet feedback entry">id</dfn>
+:: The {{RtcPacketToSend/id}} of the packet that the feedback is about.
+
+: <dfn for="packet feedback entry">received</dfn>
+:: `true` if the feedback reports that the packet arrived at the remote peer, and `false` if it reports that the packet had not arrived when the feedback was generated.
+
+: <dfn for="packet feedback entry">send time</dfn>
+:: The time at which the user agent put the packet on the wire, equal to the {{RtcPacketSentInfo/sendTime}} reported for it.
+
+: <dfn for="packet feedback entry">packet size</dfn>
+:: The size of the packet in bytes, equal to the {{RtcPacketSentInfo/packetSizeBytes}} reported for it.
+
+: <dfn for="packet feedback entry">remote receive time</dfn>
+:: If [=packet feedback entry/received=] is `true`, the time at which the packet arrived at the remote peer, as carried in the feedback. These times are on a timeline chosen by the remote user agent, which is not synchronized with the local clock and is the same for all entries of a transport, so only the differences between remote receive times are meaningful. If [=packet feedback entry/received=] is `false`, `NaN`.
+
+: <dfn for="packet feedback entry">feedback receive time</dfn>
+:: The local time at which the user agent received the feedback that reported the packet.
+
+: <dfn for="packet feedback entry">ECN</dfn>
+:: If [=packet feedback entry/received=] is `true` and the feedback carries ECN information, the two-bit Explicit Congestion Notification codepoint of the packet as it arrived at the remote peer, as defined in [[!RFC3168]]: `0` for Not-ECT, `1` for ECT(1), `2` for ECT(0), and `3` for CE. Otherwise `0`.
+
+All times are {{DOMHighResTimeStamp}} values. The [=packet feedback entry/send time=] and [=packet feedback entry/feedback receive time=] use the same timeline as {{RtcPacketToSend/sendTime}}. The user agent MUST [=coarsen time|coarsen=] all three times in the same way as other timestamps exposed by this specification, and MUST NOT report a [=packet feedback entry/remote receive time=] with a finer resolution than the feedback carried.
+
+## Feedback Processing ## {#feedback-processing}
+
+An {{RtcTransport}} object has a <dfn for="RtcTransport">`[[PendingFeedback]]`</dfn> internal slot, initially a new empty [=queue=] of [=packet feedback entries=].
+
+When the user agent receives feedback for an {{RtcTransport}} |transport|, it MUST run the following steps:
+1. If the feedback did not arrive in a packet that the user agent authenticated with |transport|'s {{RtcTransport/[[EncryptionContext]]}}, abort these steps.
+2. Let |wasEmpty| be `true` if |transport|'s {{RtcTransport/[[PendingFeedback]]}} queue [=list/is empty=], and `false` otherwise.
+3. For each packet sent by {{RtcTransport/sendPackets(packets, networkRoute)}} that the feedback reports on, in the order the packets were sent:
+    1. Let |entry| be a new [=packet feedback entry=] for the packet, populated from the feedback and from the user agent's own record of the sent packet.
+    2. If the size of |transport|'s {{RtcTransport/[[PendingFeedback]]}} queue has reached an implementation-defined limit, [=dequeue=] the oldest entry from it and [=queue a task=] to [=fire an event=] named `error` at |transport|.
+    3. [=Enqueue=] |entry| into |transport|'s {{RtcTransport/[[PendingFeedback]]}} queue.
+4. If |wasEmpty| is `true` and |transport|'s {{RtcTransport/[[PendingFeedback]]}} queue is not [=list/is empty|empty=], [=queue a task=] to [=fire an event=] named <dfn event for="RtcTransport">pendingfeedback</dfn> at |transport|.
+
+The user agent MUST create [=packet feedback entries=] only from feedback that it parsed itself from authenticated packets. It MUST NOT create them from the payload of packets delivered to the application, and MUST NOT report feedback about packets that it generated itself, such as the feedback packets reported by {{RtcTransport/onfeedbacksent}}.
+
+A packet can be the subject of more than one [=packet feedback entry=]. For example, a packet that was first reported as not received can later be reported as received if it arrived late. Applications decide how to interpret such reports.
+
+<p class="note">Because only the user agent can produce feedback entries, and only from authenticated packets, an application can rely on them in the same way that the user agent's own congestion control relies on them. In particular, a script cannot inject forged acknowledgements through this interface.</p>
+
+## Methods ## {#transport-feedback-methods}
+
+: <dfn for="RtcTransport" method>readFeedbackInto(buffers)</dfn>
+:: Moves [=packet feedback entries=] from the transport into the caller-owned arrays of |buffers|, and returns how many entries were written. When the {{RtcTransport/readFeedbackInto(buffers)}} method is invoked, the user agent MUST run the following steps:
+    1. Let |transport| be the {{RtcTransport}} object on which the method was invoked.
+    2. Let |capacity| be the length of |buffers|'s {{RtcPacketFeedbackBuffers/id}}.
+    3. For each other member of |buffers| that is present, if its length is less than |capacity|, throw a {{RangeError}}.
+    4. Let |count| be 0.
+    5. While |count| is less than |capacity| and |transport|'s {{RtcTransport/[[PendingFeedback]]}} queue is not [=list/is empty|empty=]:
+        1. Let |entry| be the result of [=dequeueing=] from |transport|'s {{RtcTransport/[[PendingFeedback]]}} queue.
+        2. Set the element at index |count| of |buffers|'s {{RtcPacketFeedbackBuffers/id}} to |entry|'s [=packet feedback entry/id=].
+        3. If |buffers|'s {{RtcPacketFeedbackBuffers/received}} is present, set its element at index |count| to 1 if |entry|'s [=packet feedback entry/received=] is `true`, and 0 otherwise.
+        4. If |buffers|'s {{RtcPacketFeedbackBuffers/sendTime}} is present, set its element at index |count| to |entry|'s [=packet feedback entry/send time=].
+        5. If |buffers|'s {{RtcPacketFeedbackBuffers/packetSizeBytes}} is present, set its element at index |count| to |entry|'s [=packet feedback entry/packet size=].
+        6. If |buffers|'s {{RtcPacketFeedbackBuffers/remoteReceiveTime}} is present, set its element at index |count| to |entry|'s [=packet feedback entry/remote receive time=].
+        7. If |buffers|'s {{RtcPacketFeedbackBuffers/feedbackReceiveTime}} is present, set its element at index |count| to |entry|'s [=packet feedback entry/feedback receive time=].
+        8. If |buffers|'s {{RtcPacketFeedbackBuffers/ecn}} is present, set its element at index |count| to |entry|'s [=packet feedback entry/ECN=].
+        9. Set |count| to |count| + 1.
+    6. Return |count|.
+
+    <p class="note">An application typically calls {{RtcTransport/readFeedbackInto(buffers)}} from its {{RtcTransport/onpendingfeedback}} handler, in a loop, until it returns less than the capacity of the buffers. The same buffers can be reused for every call.</p>
+
+## Attributes ## {#transport-feedback-attributes}
+
+: <dfn for="RtcTransport" attribute>onpendingfeedback</dfn>
+:: The [=event handler=] for the {{RtcTransport/pendingfeedback}} event, fired when [=packet feedback entries=] become available to {{RtcTransport/readFeedbackInto(buffers)}} after the queue was empty.
+
+## RtcPacketFeedbackBuffers ## {#rtcpacketfeedbackbuffers}
+<pre class="idl">
+dictionary RtcPacketFeedbackBuffers {
+  required BigInt64Array id;
+  Uint8Array received;
+  Float64Array sendTime;
+  Uint32Array packetSizeBytes;
+  Float64Array remoteReceiveTime;
+  Float64Array feedbackReceiveTime;
+  Uint8Array ecn;
+};
+</pre>
+
+Each member is an array that receives one field of each [=packet feedback entry=], at the same index in every array. Only {{RtcPacketFeedbackBuffers/id}} is required; the user agent fills only the arrays that are present.
+
+: <dfn for="RtcPacketFeedbackBuffers" dict-member>id</dfn>
+:: Receives [=packet feedback entry/id=]. Its length is the maximum number of entries that one call reads.
+
+: <dfn for="RtcPacketFeedbackBuffers" dict-member>received</dfn>
+:: Receives [=packet feedback entry/received=], as 1 or 0.
+
+: <dfn for="RtcPacketFeedbackBuffers" dict-member>sendTime</dfn>
+:: Receives [=packet feedback entry/send time=].
+
+: <dfn for="RtcPacketFeedbackBuffers" dict-member>packetSizeBytes</dfn>
+:: Receives [=packet feedback entry/packet size=].
+
+: <dfn for="RtcPacketFeedbackBuffers" dict-member>remoteReceiveTime</dfn>
+:: Receives [=packet feedback entry/remote receive time=].
+
+: <dfn for="RtcPacketFeedbackBuffers" dict-member>feedbackReceiveTime</dfn>
+:: Receives [=packet feedback entry/feedback receive time=].
+
+: <dfn for="RtcPacketFeedbackBuffers" dict-member>ecn</dfn>
+:: Receives [=packet feedback entry/ECN=].
+
+Issue: Define which feedback the `"ICE-DTLS/V0"` [=Transport Header=] carries, and how often the remote user agent sends it, so that the latency and completeness of feedback are interoperable.
 
 # Helper Types # {#helper-types}
 
