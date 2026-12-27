@@ -122,6 +122,8 @@ interface RtcTransport {
   constructor(RtcTransportConfig config);
   undefined setFormat(RtcTransportFormat format);
   undefined sendPackets(sequence&lt;RtcPacketToSend&gt; packets, RtcNetworkRoute networkRoute);
+  undefined sendPackets(RtcPacketBatch batch, RtcNetworkRoute networkRoute);
+  unsigned long readPacketsInto(RtcReceivedPacketBuffers buffers);
   undefined setRemoteFingerprints(sequence&lt;ArrayBuffer&gt; fingerprint);
   Promise&lt;boolean&gt; establishEncryption(RtcNetworkRoute networkRoute);
   sequence&lt;RtcPacketSentInfo&gt; getPacketSentInfo();
@@ -907,7 +909,7 @@ interface RtcPacketReceived {
     This is receive-only metadata. It is not part of
     {{RtcPacketReceived/data}}, and copying that data into an
     {{RtcPacketToSend}} does not cause the received ECN marking to be applied
-    to the packet sent by {{RtcTransport/sendPackets()}}.
+    to the packet sent by {{RtcTransport/sendPackets(packets, networkRoute)}}.
 
 : <dfn for="RtcPacketReceived" attribute>networkRoute</dfn>
 :: The route the packet arrived on.
@@ -1216,6 +1218,110 @@ enum RtcNetworkRouteControllerType {
 
 : <dfn for="RtcNetworkRouteControllerType" enum-value>"manualIceController"</dfn>
 :: Manually managed ICE candidates route controller.
+
+# Batched Packet I/O # {#batched-packet-io}
+
+Real-time media applications can send and receive several thousand packets per second. If every packet requires a new {{ArrayBuffer}} and a new dictionary or interface object, garbage collection pauses can delay sending and receiving, especially in a {{DedicatedWorkerGlobalScope}} that runs a media pipeline. The methods in this section move many packets per call between the transport and caller-owned buffers. They allocate no per-packet objects and return no promises, so an application can reuse the same buffers for the lifetime of the transport.
+
+<p class="note">Applications that process packets at high rates are encouraged to construct the {{RtcTransport}} in a dedicated worker and to call these methods from there, so that packet processing is not delayed by work on the main thread.</p>
+
+A packet batch describes packets as ranges of a single caller-owned buffer, called the slab. The per-packet fields are stored in parallel typed arrays, so that packet |i| is described by the element at index |i| of each array.
+
+## RtcPacketBatch ## {#rtcpacketbatch}
+<pre class="idl">
+dictionary RtcPacketBatch {
+  required AllowSharedBufferSource data;
+  required BigInt64Array id;
+  required Uint32Array byteOffset;
+  required Uint32Array byteLength;
+  required Float64Array sendTime;
+  [EnforceRange] unsigned long count;
+};
+</pre>
+: <dfn for="RtcPacketBatch" dict-member>data</dfn>
+:: The slab that holds the bytes of all packets in the batch.
+
+: <dfn for="RtcPacketBatch" dict-member>id</dfn>
+:: The {{RtcPacketToSend/id}} of each packet.
+
+: <dfn for="RtcPacketBatch" dict-member>byteOffset</dfn>
+:: The offset of each packet's bytes within {{RtcPacketBatch/data}}.
+
+: <dfn for="RtcPacketBatch" dict-member>byteLength</dfn>
+:: The length of each packet's bytes within {{RtcPacketBatch/data}}.
+
+: <dfn for="RtcPacketBatch" dict-member>sendTime</dfn>
+:: The {{RtcPacketToSend/sendTime}} of each packet.
+
+: <dfn for="RtcPacketBatch" dict-member>count</dfn>
+:: The number of packets in the batch. If not present, the length of {{RtcPacketBatch/id}} is used. This allows the same arrays to be reused for batches of different sizes.
+
+## RtcReceivedPacketBuffers ## {#rtcreceivedpacketbuffers}
+<pre class="idl">
+dictionary RtcReceivedPacketBuffers {
+  required [AllowShared] ArrayBufferView data;
+  required Uint32Array byteOffset;
+  required Uint32Array byteLength;
+  Float64Array receiveTime;
+  Uint8Array ecn;
+};
+</pre>
+: <dfn for="RtcReceivedPacketBuffers" dict-member>data</dfn>
+:: The slab into which the user agent copies the bytes of received packets, one after the other.
+
+: <dfn for="RtcReceivedPacketBuffers" dict-member>byteOffset</dfn>
+:: Receives the offset of each packet's bytes within {{RtcReceivedPacketBuffers/data}}. Its length is the maximum number of packets that one call reads.
+
+: <dfn for="RtcReceivedPacketBuffers" dict-member>byteLength</dfn>
+:: Receives the length of each packet's bytes.
+
+: <dfn for="RtcReceivedPacketBuffers" dict-member>receiveTime</dfn>
+:: If present, receives the {{RtcPacketReceived/receiveTime}} of each packet.
+
+: <dfn for="RtcReceivedPacketBuffers" dict-member>ecn</dfn>
+:: If present, receives the two-bit ECN codepoint of each packet as defined in [[!RFC3168]]: `0` if {{RtcPacketReceived/ecnMarking}} is `null`, `1` for {{RtcEcnMarking/"l4s"}}, `2` for {{RtcEcnMarking/"classic"}}, and `3` for {{RtcEcnMarking/"experienced-congestion"}}.
+
+## Methods ## {#batched-packet-io-methods}
+
+: <dfn for="RtcTransport" method>sendPackets(batch, networkRoute)</dfn>
+:: Schedules the packets described by |batch| for sending, with the same behavior as {{RtcTransport/sendPackets(packets, networkRoute)}}. The user agent copies the packet bytes before the method returns, so the caller can overwrite the slab immediately. When the {{RtcTransport/sendPackets(batch, networkRoute)}} method is invoked, the user agent MUST run the following steps:
+    1. Let |count| be |batch|'s {{RtcPacketBatch/count}} if present, and the length of |batch|'s {{RtcPacketBatch/id}} otherwise.
+    2. If the length of any of |batch|'s {{RtcPacketBatch/id}}, {{RtcPacketBatch/byteOffset}}, {{RtcPacketBatch/byteLength}}, or {{RtcPacketBatch/sendTime}} is less than |count|, throw a {{RangeError}}.
+    3. Let |packets| be a new empty [=list=].
+    4. For each |i| from 0 to |count| - 1:
+        1. Let |offset| be the element at index |i| of |batch|'s {{RtcPacketBatch/byteOffset}}, and |length| the element at index |i| of |batch|'s {{RtcPacketBatch/byteLength}}.
+        2. If |offset| + |length| is greater than the byte length of |batch|'s {{RtcPacketBatch/data}}, throw a {{RangeError}}.
+        3. Let |packet| be a new {{RtcPacketToSend}} whose {{RtcPacketToSend/id}} is the element at index |i| of |batch|'s {{RtcPacketBatch/id}}, whose {{RtcPacketToSend/data}} is a new {{ArrayBuffer}} containing a copy of the |length| bytes of |batch|'s {{RtcPacketBatch/data}} starting at |offset|, and whose {{RtcPacketToSend/sendTime}} is the element at index |i| of |batch|'s {{RtcPacketBatch/sendTime}}.
+        4. [=list/Append=] |packet| to |packets|.
+    5. Run the steps of {{RtcTransport/sendPackets(packets, networkRoute)}} with |packets| and |networkRoute|.
+
+    <p class="note">The {{RtcPacketToSend}} objects and buffers above are a way of describing the behavior. Implementations are expected to copy the bytes directly from the slab into their send queue without creating script-visible objects.</p>
+
+: <dfn for="RtcTransport" method>readPacketsInto(buffers)</dfn>
+:: Moves received packets from the transport into the caller-owned |buffers|, and returns how many packets were written. When the {{RtcTransport/readPacketsInto(buffers)}} method is invoked, the user agent MUST run the following steps:
+    1. Let |transport| be the {{RtcTransport}} object on which the method was invoked.
+    2. Let |capacity| be the length of |buffers|'s {{RtcReceivedPacketBuffers/byteOffset}}.
+    3. If the length of |buffers|'s {{RtcReceivedPacketBuffers/byteLength}}, or of any of its {{RtcReceivedPacketBuffers/receiveTime}} and {{RtcReceivedPacketBuffers/ecn}} members that are present, is less than |capacity|, throw a {{RangeError}}.
+    4. Let |slabLength| be the byte length of |buffers|'s {{RtcReceivedPacketBuffers/data}}.
+    5. Let |offset| be 0 and |count| be 0.
+    6. While |count| is less than |capacity| and |transport|'s {{RtcTransport/[[PendingReceivedPackets]]}} queue is not [=list/is empty|empty=]:
+        1. Let |packet| be the first item in |transport|'s {{RtcTransport/[[PendingReceivedPackets]]}} queue, and |length| the byte length of its {{RtcPacketReceived/data}}.
+        2. If |offset| + |length| is greater than |slabLength|:
+            1. If |count| is 0, throw a {{RangeError}}.
+            2. Otherwise, break.
+        3. [=Dequeue=] |packet| from |transport|'s {{RtcTransport/[[PendingReceivedPackets]]}} queue.
+        4. Copy the bytes of |packet|'s {{RtcPacketReceived/data}} into |buffers|'s {{RtcReceivedPacketBuffers/data}}, starting at byte |offset|.
+        5. Set the element at index |count| of |buffers|'s {{RtcReceivedPacketBuffers/byteOffset}} to |offset|, and of |buffers|'s {{RtcReceivedPacketBuffers/byteLength}} to |length|.
+        6. If |buffers|'s {{RtcReceivedPacketBuffers/receiveTime}} is present, set its element at index |count| to |packet|'s {{RtcPacketReceived/receiveTime}}.
+        7. If |buffers|'s {{RtcReceivedPacketBuffers/ecn}} is present, set its element at index |count| to the codepoint for |packet|'s {{RtcPacketReceived/ecnMarking}}, as described for {{RtcReceivedPacketBuffers/ecn}}.
+        8. Set |offset| to |offset| + |length|, and |count| to |count| + 1.
+    7. Return |count|.
+
+    <p class="note">A slab of at least the largest expected packet size never causes a {{RangeError}} in step 6. Packets that do not fit stay queued for the next call. The {{RtcTransport/onpendingpacketsreceived}} event signals when packets are available to either {{RtcTransport/getReceivedPacket()}} or {{RtcTransport/readPacketsInto(buffers)}}.</p>
+
+Issue: {{RtcTransport/readPacketsInto(buffers)}} does not report the {{RtcPacketReceived/networkRoute}} of each packet. Decide whether to add a per-packet route index, or to require applications that need the route to use {{RtcTransport/getReceivedPacket()}}.
+
+Issue: {{RtcTransportConfig/certificates}} requires {{RTCCertificate}} objects, which are currently exposed to {{Window}} only. To construct an {{RtcTransport}} in a dedicated worker, {{RTCCertificate}} needs to be exposed to dedicated workers, or the transport needs to be transferable from a window to a worker.
 
 # Security and Privacy Considerations # {#security}
 
