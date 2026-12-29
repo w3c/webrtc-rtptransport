@@ -2,8 +2,8 @@
 
 STATUS: working draft
 ```javascript
-[Exposed=Window,Worker]
-interface RtcTransport {
+[Exposed=(Window,DedicatedWorker), SecureContext]
+interface RtcTransport : EventTarget {
   // Should the user be able to add/remove iceServers after the transport has
   // been created?
   constructor(RtcTransportConfig config);
@@ -27,7 +27,7 @@ interface RtcTransport {
   undefined sendPackets(sequence<RtcPacketToSend> packets, RtcNetworkRoute networkRoute);
 
   // Set the fingerprints of the certificate of the peer.
-  void setRemoteFingerprints(sequence<ArrayBuffer> fingerprint);
+  undefined setRemoteFingerprints(sequence<ArrayBuffer> fingerprint);
 
   // After a viable RtcNetworkRoute has been found then a handshake needs to be
   // initiated or completed before `sendPackets` can be used. The promise
@@ -38,6 +38,18 @@ interface RtcTransport {
   // The type depends on which `RtcNetworkRouteControllerType` that was given in
   // the constructor.
   readonly attribute RtcNetworkRouteController networkRouteController;
+
+  // "new" -> "connecting" -> "connected", or "failed"/"closed". Fires
+  // `statechange` on every change except one caused by `close()`.
+  readonly attribute RtcTransportState state;
+  attribute EventHandler onstatechange;
+
+  // Stops all sending, consent and connectivity checks, and candidate
+  // gathering, and releases TURN allocations.
+  // NOTE: Consent for each route is refreshed per RFC 7675. If consent
+  //       expires, sending on that route stops immediately and queued packets
+  //       complete as "send-failed"; they are never moved to another route.
+  undefined close();
 
   // Triggers when the circuit-breaker disabled/re-enables the transport.
   attribute EventHandler ontransportstatus;
@@ -84,8 +96,8 @@ interface RtcTransport {
 
 A manual ICE controller API
 ```javascript
-[Exposed=Window,Worker]
-interface RtcManualIceController {
+[Exposed=(Window,DedicatedWorker), SecureContext]
+interface RtcManualIceController : EventTarget {
   // Will continuously gather host candidates.
   undefined gatherHostCandidates();
 
@@ -132,11 +144,13 @@ interface RtcManualIceController {
 
 An automatic ICE controller API
 ```javascript
-[Exposed=Window,Worker]
-interface RtcAutomaticIceController {
-  undefined gatherCandidates(sequence<IceServer> servers);
+[Exposed=(Window,DedicatedWorker), SecureContext]
+interface RtcAutomaticIceController : EventTarget {
+  undefined setIceServers(sequence<IceServerInit> servers);
 
-  undefined AddRemoteCandidate(RemoteIceCandidateInit remoteCandidate);
+  // Replaces the full list of remote candidates. Call it again with the
+  // extended list as remote candidates trickle in.
+  undefined setRemoteCandidates(sequence<RemoteIceCandidateInit> remoteCandidates);
 
   // Triggers when a local candidate has been found (IceCandidateGatheredEvent). 
   attribute EventHandler oncandidategathered;
@@ -165,7 +179,15 @@ typedef IceCandidatePair RtcNetworkRoute;
 // As the wire/feedback format evolves new enums will be added to describe them.
 // Examples could be "DTLS/V1" or "QUIC/V0".
 enum RtcTransportFormat {
-  "DTLS/V0",
+  "ICE-DTLS/V0",
+};
+
+enum RtcTransportState {
+  "new",
+  "connecting",
+  "connected",
+  "failed",
+  "closed",
 };
 
 enum RtcNetworkRouteControllerType {
@@ -217,7 +239,7 @@ enum RtcEcnMarking {
   "experienced-congestion",
 };
 
-[Exposed=Window,Worker]
+[Exposed=(Window,DedicatedWorker), SecureContext]
 interface RtcPacketReceived {
   // TODO: BYOB, change to a CopyToBuffer function.
   readonly attribute ArrayBuffer data;
@@ -237,18 +259,13 @@ interface RtcPacketReceived {
 Various ICE related helper types
 
 ```javascript
+// `username` and `credentials` are required for TURN servers. They are never
+// exposed back to script.
 dictionary IceServerInit {
   required DOMString url;
-  required DOMString username;
-  required DOMString credentials;
+  DOMString username;
+  DOMString credentials;
 };
-
-[Exposed=Window,Worker]
-interface IceServer {
-  readonly attribute DOMString url;
-  readonly attribute DOMString username;
-  readonly attribute DOMString password;
-}; 
 
 enum IceCandidateType {
   "host",
@@ -257,7 +274,7 @@ enum IceCandidateType {
   "relay",
 };
 
-[Exposed=Window,Worker]
+[Exposed=(Window,DedicatedWorker), SecureContext]
 interface LocalIceCandidate {
   readonly attribute DOMString ufrag;
   readonly attribute DOMString pwd;
@@ -267,7 +284,7 @@ interface LocalIceCandidate {
   readonly attribute unsigned short networkCost;
 }; 
 
-[Exposed=Window,Worker]
+[Exposed=(Window,DedicatedWorker), SecureContext]
 interface RemoteIceCandidate {
   readonly attribute DOMString ufrag;
   readonly attribute DOMString pwd;
@@ -286,20 +303,21 @@ dictionary RemoteIceCandidateInit {
   unsigned short networkCost;
 };
 
-[Exposed=Window,Worker]
+[Exposed=(Window,DedicatedWorker), SecureContext]
 interface IceCandidatePair {
   readonly attribute LocalIceCandidate localCandidate;
-  // TODO: Invalid IDL, a dictionary can not be an attribute.
   readonly attribute RemoteIceCandidate remoteCandidate;
+  // Largest payload that fits in one packet on this route after IP, UDP,
+  // TURN, encryption, and transport header overhead. Changes fire
+  // `maxpayloadsizeupdate` on the controller.
+  readonly attribute unsigned long maxPayloadSize;
 };
 
-[Exposed=Window,Worker]
+[Exposed=(Window,DedicatedWorker), SecureContext]
 interface IceCandidateGatheredEvent : Event {
-  // Either a string ("host"), or an IceServer (the one passed to
-  // gatherCandidates), or an IceCandidate (the remote peer if prflx).
-  // TODO: Invalid IDL: A dictionary (IceServer, IceCandidate) can not be an
-  // attribute.
-  readonly attribute (DOMString or IceServer or IceCandidate) source;
+  // "host", or the URL of the STUN/TURN server used. Never includes the
+  // server's username or credentials.
+  readonly attribute DOMString source;
   readonly attribute LocalIceCandidate candidate;
   readonly attribute unsigned long networkCost;
 
