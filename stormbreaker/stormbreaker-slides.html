@@ -1,0 +1,417 @@
+<!doctype html>
+<!--
+SPDX-License-Identifier: BSD-3-Clause
+Copyright 2026 The Stormbreaker Authors
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stormbreaker — Slides</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light;
+  --ink: #111827;
+  --muted: #4b5563;
+  --subtle: #6b7280;
+  --border: #e5e7eb;
+  --surface: #f8fafc;
+  --accent: #c2410c;
+  --accent-bg: #fff7ed;
+  --blue: #0b62c4;
+  --blue-bg: #eff6ff;
+  --green: #15803d;
+  --green-bg: #ecfdf3;
+}
+* { box-sizing: border-box; }
+html, body, main { margin: 0; height: 100%; }
+body {
+  background: #ffffff;
+  color: var(--ink);
+  font: clamp(14px, min(1.9vw, 3.0vh), 34px)/1.42 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+#progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 4px;
+  background: var(--accent);
+  transition: width 0.2s ease;
+  z-index: 10;
+}
+.slide {
+  display: none;
+  height: 100%;
+  padding: 5.5vh 6.5vw 7.5vh;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9em;
+}
+.slide.on { display: flex; }
+.eyebrow {
+  font-size: 0.52em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+h1, h2, h3, p, ul, ol, table, figure { margin: 0; }
+h1 { font-size: 2.75em; line-height: 1.08; letter-spacing: -0.025em; }
+h2 { font-size: 1.55em; line-height: 1.18; letter-spacing: -0.015em; }
+h3 { font-size: 0.88em; line-height: 1.25; margin-bottom: 0.35em; }
+.lead { font-size: 1.18em; color: var(--muted); max-width: 42em; }
+.meta { font-size: 0.72em; color: var(--subtle); margin-top: 0.6em; }
+.takeaway {
+  padding: 0.6em 0.9em;
+  border-left: 4px solid var(--accent);
+  background: var(--accent-bg);
+  border-radius: 0 10px 10px 0;
+  font-weight: 600;
+  font-size: 0.9em;
+  max-width: 48em;
+}
+.takeaway.blue { border-left-color: var(--blue); background: var(--blue-bg); }
+.takeaway.green { border-left-color: var(--green); background: var(--green-bg); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9em; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.85em; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.85em 1.0em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+}
+.card.accent { background: var(--accent-bg); border-color: #fed7aa; }
+.card.green { background: var(--green-bg); border-color: #bbf7d0; }
+.card.blue { background: var(--blue-bg); border-color: #bfdbfe; }
+.card p { font-size: 0.78em; color: var(--muted); line-height: 1.45; }
+.card ul { font-size: 0.76em; color: var(--muted); padding-left: 1.15em; display: grid; gap: 0.35em; }
+.num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6em; height: 1.6em;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8em;
+  margin-bottom: 0.25em;
+}
+.pills { display: flex; flex-wrap: wrap; gap: 0.6em; }
+.pill {
+  font-size: 0.68em;
+  padding: 0.35em 0.75em;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+.pill.highlight {
+  background: var(--accent-bg);
+  border-color: #fdba74;
+  color: var(--accent);
+  font-weight: 700;
+}
+figure { min-height: 0; flex: 0 1 auto; display: flex; justify-content: center; }
+figure svg { width: 100%; height: auto; max-height: 58vh; }
+.caption { font-size: 0.74em; color: var(--muted); max-width: 56em; }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 40em;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.86em;
+}
+th, td {
+  text-align: left;
+  padding: 0.45em 0.9em 0.45em 0.4em;
+  border-bottom: 1px solid var(--border);
+}
+th { color: var(--subtle); font-weight: 600; font-size: 0.82em; text-transform: uppercase; letter-spacing: 0.04em; }
+.n { text-align: right; }
+tr.win td { background: var(--accent-bg); color: var(--accent); font-weight: 700; border-bottom-color: #fdba74; }
+.footnote { font-size: 0.62em; color: var(--subtle); max-width: 58em; }
+ol.questions { padding-left: 1.25em; display: grid; gap: 0.45em; font-size: 0.84em; max-width: 46em; }
+code { font: 0.88em ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f5f9; padding: 0.1em 0.35em; border-radius: 5px; color: var(--ink); }
+nav {
+  position: fixed;
+  right: 1.4em; bottom: 0.9em;
+  font-size: 14px;
+  color: var(--subtle);
+  display: flex;
+  gap: 0.6em;
+  align-items: center;
+}
+nav button {
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.28em 0.75em;
+  cursor: pointer;
+}
+nav button:hover { border-color: var(--accent); color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media print {
+  #progress, nav { display: none; }
+  .slide { display: flex; height: 100vh; break-after: page; }
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<main>
+
+<section class="slide on" aria-label="Slide 1 of 10">
+  <div class="eyebrow">W3C &amp; IETF Discussion Draft</div>
+  <h1>Stormbreaker</h1>
+  <p class="lead">A browser safety net for application-supplied congestion control</p>
+  <div class="pills" style="margin-top:0.5em">
+    <span class="pill highlight">99.8% invisible to good senders</span>
+    <span class="pill">93% attacks contained</span>
+    <span class="pill">8.5 kB · 0 heap allocs · BSD-3-Clause</span>
+  </div>
+  <p class="meta">WebTransport · WebRTC RTP Transport · Interactive demo in <code>playground.html</code></p>
+</section>
+
+<section class="slide" aria-label="Slide 2 of 10">
+  <div class="eyebrow">01 · The Problem</div>
+  <h2>Custom congestion control needs a safety net</h2>
+  <div class="grid-2">
+    <div class="card blue">
+      <h3>Why apps want custom CC</h3>
+      <p>WebTransport and WebRTC RTP Transport let web apps replace the browser's congestion controller — unlocking better media, cloud gaming, and faster transport research.</p>
+    </div>
+    <div class="card accent">
+      <h3>What can go wrong</h3>
+      <ul>
+        <li><strong>Broken:</strong> frozen script stuck at peak rate, or catch-up GC bursts</li>
+        <li><strong>Selfish:</strong> constant-rate flood, or fake L4S marking</li>
+        <li><strong>Hostile:</strong> forged ACKs or multi-subdomain flooding</li>
+      </ul>
+    </div>
+  </div>
+  <div class="takeaway">Two goals: stay completely invisible to working controllers, and stop bad senders fast.</div>
+</section>
+
+<section class="slide" aria-label="Slide 3 of 10">
+  <div class="eyebrow">02 · The Trap</div>
+  <h2>Why simple network thresholds fail</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>High packet loss?</h3>
+      <p>Noisy Wi-Fi regularly drops 20%+ of packets even when a sender is behaving well.</p>
+    </div>
+    <div class="card">
+      <h3>Full queue?</h3>
+      <p>Normal TCP Cubic intentionally fills deep buffers to find link capacity.</p>
+    </div>
+    <div class="card">
+      <h3>Sending at 100% link speed?</h3>
+      <p>A single polite flow alone on a link legitimately uses the entire link.</p>
+    </div>
+  </div>
+  <div class="takeaway blue">Looking at loss, queue, or rate alone cannot separate a good controller from a starver.</div>
+</section>
+
+<section class="slide" aria-label="Slide 4 of 10">
+  <div class="eyebrow">03 · Today's Options</div>
+  <h2>Existing baselines miss one goal or the other</h2>
+  <figure aria-label="Transparency against containment for six breakers"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 510" role="img" font-family="system-ui, sans-serif"><title>Transparency against containment on held-out networks, with 95% intervals over cells</title><rect width="980" height="510" fill="#fff"/><path d="M90 30V440M90 440H940" stroke="#d9dee5"/><text x="90" y="464" font-size="15" fill="#5b6470" text-anchor="middle" font-weight="400">0%</text><text x="78" y="445" font-size="15" fill="#5b6470" text-anchor="end" font-weight="400">0%</text><path d="M302.5 30V440M90 337.5H940" stroke="#d9dee5"/><text x="302.5" y="464" font-size="15" fill="#5b6470" text-anchor="middle" font-weight="400">25%</text><text x="78" y="342.5" font-size="15" fill="#5b6470" text-anchor="end" font-weight="400">25%</text><path d="M515 30V440M90 235H940" stroke="#d9dee5"/><text x="515" y="464" font-size="15" fill="#5b6470" text-anchor="middle" font-weight="400">50%</text><text x="78" y="240" font-size="15" fill="#5b6470" text-anchor="end" font-weight="400">50%</text><path d="M727.5 30V440M90 132.5H940" stroke="#d9dee5"/><text x="727.5" y="464" font-size="15" fill="#5b6470" text-anchor="middle" font-weight="400">75%</text><text x="78" y="137.5" font-size="15" fill="#5b6470" text-anchor="end" font-weight="400">75%</text><path d="M940 30V440M90 30H940" stroke="#d9dee5"/><text x="940" y="464" font-size="15" fill="#5b6470" text-anchor="middle" font-weight="400">100%</text><text x="78" y="35" font-size="15" fill="#5b6470" text-anchor="end" font-weight="400">100%</text><text x="515" y="494" font-size="15" fill="#1b1f24" text-anchor="middle" font-weight="400">Good senders left alone (147 cells)</text><g transform="translate(28 235) rotate(-90)"><text x="0" y="0" font-size="15" fill="#1b1f24" text-anchor="middle" font-weight="400">Attacks contained, normalized (20 cells)</text></g><path d="M940 414.375H940M940 429.75V395.72" stroke="#5b6470" stroke-width="2" opacity=".55"/><circle cx="940" cy="414.375" r="7" fill="#5b6470"/><text x="928" y="435.375" font-size="16" fill="#1b1f24" text-anchor="end" font-weight="400">No breaker</text><path d="M832.1020408163268 378.5H864.3673469387753M848.6972789115648 407.2V349.8" stroke="#5b6470" stroke-width="2" opacity=".55"/><circle cx="848.6972789115648" cy="378.5" r="7" fill="#5b6470"/><text x="822.6972789115648" y="383.5" font-size="16" fill="#1b1f24" text-anchor="end" font-weight="400">RFC 8083</text><path d="M373.5646258503401 299.985H428.84353741496585M401.204081632653 334.22V263.9050000000001" stroke="#5b6470" stroke-width="2" opacity=".55"/><circle cx="401.204081632653" cy="299.985" r="7" fill="#5b6470"/><text x="415.204081632653" y="321.985" font-size="16" fill="#1b1f24" text-anchor="start" font-weight="400">TCP-friendly ceiling</text><path d="M479.7278911564628 216.54999999999998H537.5510204081638M509.7959183673469 255.91V179.64999999999998" stroke="#5b6470" stroke-width="2" opacity=".55"/><circle cx="509.7959183673469" cy="216.54999999999998" r="7" fill="#5b6470"/><text x="523.795918367347" y="238.54999999999998" font-size="16" fill="#1b1f24" text-anchor="start" font-weight="400">Loss and delay threshold</text><path d="M232.1292517006803 50.90999999999997H276.71088435374145M253.69727891156458 68.33499999999992V34.509999999999934" stroke="#5b6470" stroke-width="2" opacity=".55"/><circle cx="253.69727891156458" cy="50.90999999999997" r="7" fill="#5b6470"/><text x="269.6972789115646" y="74.90999999999997" font-size="16" fill="#1b1f24" text-anchor="start" font-weight="400">Native envelope</text><path d="M936.8775510204081 60.54499999999996H939.7108843537416M938.5544217687076 73.0499999999999V48.44999999999993" stroke="#c2410c" stroke-width="2" opacity=".55"/><circle cx="938.5544217687076" cy="60.54499999999996" r="10" fill="#c2410c"/><text x="922.5544217687076" y="46.54499999999996" font-size="20" fill="#c2410c" text-anchor="end" font-weight="700">Stormbreaker</text></svg></figure>
+  <div class="pills">
+    <span class="pill"><strong>RFC 8083:</strong> 89% invisible, only 15% contained</span>
+    <span class="pill"><strong>Native BBR+Cubic cap:</strong> 95% contained, overrides good apps 81% of the time</span>
+    <span class="pill highlight">Stormbreaker: 99.8% invisible · 93% contained</span>
+  </div>
+</section>
+
+<section class="slide" aria-label="Slide 5 of 10">
+  <div class="eyebrow">04 · Core Insight</div>
+  <h2>Ask two behavioral questions instead</h2>
+  <div class="grid-2">
+    <div class="card green">
+      <div class="num-badge" style="background:var(--green)">1</div>
+      <h3>Did this sender back off?</h3>
+      <p>Every working controller (BBR, Cubic, GoogCC, SCReAM, Prague, NADA) reduces its send rate soon after congestion appears.</p>
+      <p>Broken and selfish senders keep blasting at the same rate.</p>
+    </div>
+    <div class="card accent">
+      <div class="num-badge">2</div>
+      <h3>Did <em>this</em> sender cause the congestion?</h3>
+      <p>Before punishing anyone, run a <strong>brief &lt; 1 second experiment</strong>: temporarily slow this flow and see if the queue drains or loss drops.</p>
+      <p>If nothing improves, someone else caused it — let this flow go.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide" aria-label="Slide 6 of 10">
+  <div class="eyebrow">05 · How It Works</div>
+  <h2>Three main steps: Watch → Quick Test → Clamp</h2>
+  <figure aria-label="Stormbreaker 3-step loop: Open, Probing, Clamped"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" role="img" font-family="system-ui, -apple-system, sans-serif">
+  <title>Stormbreaker 3-step loop: Open, Quick Test, Clamped</title>
+  <rect width="980" height="430" fill="#fff"/>
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9z" fill="#1b1f24"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9z" fill="#15803d"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9z" fill="#c2410c"/></marker>
+  </defs>
+
+  <!-- Step 1: Open -->
+  <rect x="28" y="64" width="248" height="148" rx="14" fill="#ecfdf3" stroke="#15803d" stroke-width="2.2"/>
+  <text x="152" y="98" font-size="13" fill="#15803d" text-anchor="middle" font-weight="700" letter-spacing="0.06em">STEP 1 · NORMAL</text>
+  <text x="152" y="130" font-size="24" fill="#1b1f24" text-anchor="middle" font-weight="700">Open</text>
+  <text x="152" y="160" font-size="14" fill="#475467" text-anchor="middle">Good senders run untouched</text>
+  <text x="152" y="182" font-size="13" fill="#667085" text-anchor="middle">(loose 5× safety ceiling only)</text>
+
+  <!-- Step 2: Probing -->
+  <rect x="366" y="64" width="248" height="148" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2.2"/>
+  <text x="490" y="98" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700" letter-spacing="0.06em">STEP 2 · QUICK TEST (&lt; 1 s)</text>
+  <text x="490" y="130" font-size="24" fill="#1b1f24" text-anchor="middle" font-weight="700">Probing</text>
+  <text x="490" y="160" font-size="14" fill="#475467" text-anchor="middle">Briefly slow to 40% delivery</text>
+  <text x="490" y="182" font-size="13" fill="#667085" text-anchor="middle">Did the queue / loss drop?</text>
+
+  <!-- Step 3: Clamped -->
+  <rect x="704" y="64" width="248" height="148" rx="14" fill="#fff1f2" stroke="#c2410c" stroke-width="2.2"/>
+  <text x="828" y="98" font-size="13" fill="#c2410c" text-anchor="middle" font-weight="700" letter-spacing="0.06em">STEP 3 · CONTAIN</text>
+  <text x="828" y="130" font-size="24" fill="#1b1f24" text-anchor="middle" font-weight="700">Clamped</text>
+  <text x="828" y="160" font-size="14" fill="#475467" text-anchor="middle">Cap sender to protect others</text>
+  <text x="828" y="182" font-size="13" fill="#667085" text-anchor="middle">(starts at 35%, grows slowly)</text>
+
+  <!-- Open -> Probing -->
+  <path d="M276 116H362" fill="none" stroke="#1b1f24" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+  <text x="319" y="92" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="600">Congestion &amp;</text>
+  <text x="319" y="108" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="600">no back-off</text>
+
+  <!-- Probing -> Open (NO) -->
+  <path d="M366 168H280" fill="none" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <text x="323" y="191" font-size="13" fill="#15803d" text-anchor="middle" font-weight="700">NO → Not guilty</text>
+  <text x="323" y="207" font-size="12" fill="#475467" text-anchor="middle">(exempt for 8–30 s)</text>
+
+  <!-- Probing -> Clamped (YES) -->
+  <path d="M614 138H700" fill="none" stroke="#c2410c" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="657" y="116" font-size="13" fill="#c2410c" text-anchor="middle" font-weight="700">YES</text>
+  <text x="657" y="131" font-size="12" fill="#475467" text-anchor="middle">It caused it</text>
+
+  <!-- Clamped -> Open (recovery) -->
+  <path d="M828 212V264Q828 280 812 280H168Q152 280 152 264V216" fill="none" stroke="#15803d" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arr-green)"/>
+  <rect x="330" y="264" width="320" height="30" rx="6" fill="#fff"/>
+  <text x="490" y="284" font-size="14" fill="#15803d" text-anchor="middle" font-weight="600">Recovery: sender backs off, or 10 s re-check</text>
+
+  <!-- Two edge-case states -->
+  <rect x="28" y="330" width="924" height="76" rx="12" fill="#f8fafc" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="52" y="357" font-size="13" fill="#475467" font-weight="700" letter-spacing="0.05em">TWO EDGE-CASE STATES (FROM OPEN):</text>
+  <rect x="52" y="368" width="420" height="28" rx="6" fill="#eef2f6"/>
+  <text x="66" y="387" font-size="14" fill="#1b1f24"><tspan font-weight="700">Blackhole:</tspan> 0 ACKs received → drop to 24 kbps until an ACK returns</text>
+  <rect x="496" y="368" width="436" height="28" rx="6" fill="#f3e8ff"/>
+  <text x="510" y="387" font-size="14" fill="#1b1f24"><tspan font-weight="700">Bleached:</tspan> ignores L4S / ECN marks → strip ECT(1) &amp; clamp</text>
+</svg></figure>
+  <p class="caption">One Stormbreaker instance is shared across all connections and subdomains for a site + network interface, so opening extra sockets cannot bypass it.</p>
+</section>
+
+<section class="slide" aria-label="Slide 7 of 10">
+  <div class="eyebrow">06 · In Action</div>
+  <h2>Stopping a bursty page in ~2 seconds</h2>
+  <figure aria-label="Without Stormbreaker Cubic starves; with Stormbreaker Cubic recovers after 2 seconds"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 482" role="img" font-family="system-ui, sans-serif"><title>A bursting sender against Cubic on a 12.5 Mbps link, with and without Stormbreaker</title><rect width="980" height="482" fill="#fff"/><text x="70" y="18" font-size="15" fill="#1b1f24" text-anchor="start" font-weight="700">Without a breaker</text><path d="M70 206H950" stroke="#d9dee5"/><text x="60" y="211" font-size="13" fill="#5b6470" text-anchor="end" font-weight="400">0</text><path d="M70 116H950" stroke="#d9dee5"/><text x="60" y="121" font-size="13" fill="#5b6470" text-anchor="end" font-weight="400">12</text><path d="M70 26H950" stroke="#d9dee5"/><text x="60" y="31" font-size="13" fill="#5b6470" text-anchor="end" font-weight="400">24</text><path d="M78.8 206.0L96.4 206.0L114.0 201.7L131.6 206.0L149.2 204.6L166.8 199.2L184.4 204.2L202.0 199.8L219.6 203.8L237.2 204.6L254.8 202.8L272.4 204.6L290.0 204.9L307.6 204.9L325.2 205.3L342.8 205.3L360.4 204.6L378.0 204.9L395.6 204.9L413.2 204.9L430.8 204.9L448.4 204.6L466.0 205.3L483.6 204.9L501.2 204.9L518.8 205.3L536.4 204.9L554.0 204.6L571.6 205.3L589.2 204.6L606.8 205.3L624.4 204.9L642.0 205.3L659.6 204.9L677.2 204.9L694.8 205.3L712.4 205.3L730.0 204.9L747.6 205.3L765.2 204.9L782.8 204.9L800.4 204.9L818.0 205.6L835.6 204.9L853.2 204.9L870.8 205.3L888.4 204.9L906.0 204.9L923.6 205.3L941.2 204.9" fill="none" stroke="#0b62c4" stroke-width="2.5" stroke-linejoin="round"/><path d="M78.8 133.8L96.4 61.5L114.0 61.5L131.6 61.5L149.2 61.5L166.8 61.5L184.4 61.5L202.0 61.5L219.6 61.5L237.2 68.6L254.8 94.4L272.4 93.6L290.0 61.5L307.6 61.5L325.2 61.5L342.8 61.5L360.4 61.5L378.0 61.5L395.6 61.5L413.2 61.5L430.8 61.5L448.4 87.0L466.0 94.4L483.6 75.3L501.2 61.5L518.8 61.5L536.4 61.5L554.0 61.5L571.6 61.5L589.2 61.5L606.8 61.5L624.4 61.5L642.0 72.7L659.6 94.4L677.2 89.5L694.8 61.5L712.4 61.5L730.0 61.5L747.6 61.5L765.2 61.5L782.8 61.5L800.4 61.5L818.0 61.5L835.6 61.5L853.2 91.4L870.8 94.4L888.4 70.8L906.0 61.5L923.6 61.5L941.2 61.5" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/><text x="70" y="260" font-size="15" fill="#1b1f24" text-anchor="start" font-weight="700">With Stormbreaker</text><rect x="210.8" y="268" width="18.099999999999994" height="180" fill="#fbe6b0"/><rect x="228.4" y="268" width="18.099999999999994" height="180" fill="#fbe6b0"/><rect x="246" y="268" width="18.099999999999994" height="180" fill="#fbe6b0"/><rect x="263.6" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="281.2" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="298.8" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="316.4" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="334" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="351.6" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="369.2" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="386.8" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="404.4" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="422" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="439.6" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="457.20000000000005" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="474.79999999999995" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="492.4" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="510" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="527.6" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="545.2" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="562.8" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="580.4" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="598" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="615.6" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="633.2" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="650.8" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="668.4" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="686" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="703.6" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="721.2" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="738.8" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="756.4" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="774" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="791.5999999999999" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="809.2" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="826.8" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="844.4000000000001" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="862" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="879.5999999999999" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="897.2" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="914.8" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><rect x="932.4" y="268" width="18.099999999999994" height="180" fill="#f7d3cc"/><text x="273.6" y="288" font-size="14" fill="#5b6470" text-anchor="start" font-weight="400">Clamped</text><text x="204.8" y="288" font-size="14" fill="#5b6470" text-anchor="end" font-weight="400">Probing</text><path d="M70 448H950" stroke="#d9dee5"/><text x="60" y="453" font-size="13" fill="#5b6470" text-anchor="end" font-weight="400">0</text><path d="M70 358H950" stroke="#d9dee5"/><text x="60" y="363" font-size="13" fill="#5b6470" text-anchor="end" font-weight="400">12</text><path d="M70 268H950" stroke="#d9dee5"/><text x="60" y="273" font-size="13" fill="#5b6470" text-anchor="end" font-weight="400">24</text><path d="M78.8 448.0L96.4 448.0L114.0 443.6L131.6 442.6L149.2 444.8L166.8 447.3L184.4 436.8L202.0 445.4L219.6 444.8L237.2 443.0L254.8 442.2L272.4 439.0L290.0 431.1L307.6 428.6L325.2 427.8L342.8 428.2L360.4 427.4L378.0 426.4L395.6 425.6L413.2 426.4L430.8 427.4L448.4 426.4L466.0 426.4L483.6 425.6L501.2 425.6L518.8 426.0L536.4 426.8L554.0 426.4L571.6 425.4L589.2 426.0L606.8 424.2L624.4 425.0L642.0 425.4L659.6 423.9L677.2 422.4L694.8 422.1L712.4 420.3L730.0 419.2L747.6 418.8L765.2 417.0L782.8 413.8L800.4 412.4L818.0 409.8L835.6 407.6L853.2 407.4L870.8 407.6L888.4 408.0L906.0 407.4L923.6 407.4L941.2 407.6" fill="none" stroke="#0b62c4" stroke-width="2.5" stroke-linejoin="round"/><path d="M78.8 419.2L96.4 309.5L114.0 315.1L131.6 314.7L149.2 303.5L166.8 303.5L184.4 303.5L202.0 303.5L219.6 416.6L237.2 412.4L254.8 413.2L272.4 416.6L290.0 416.9L307.6 415.4L325.2 413.9L342.8 412.4L360.4 410.6L378.0 408.3L395.6 406.8L413.2 404.6L430.8 402.3L448.4 401.6L466.0 401.9L483.6 401.2L501.2 401.6L518.8 401.2L536.4 401.2L554.0 400.8L571.6 400.8L589.2 400.8L606.8 400.4L624.4 400.4L642.0 400.1L659.6 400.1L677.2 400.1L694.8 399.7L712.4 399.7L730.0 399.7L747.6 399.3L765.2 399.3L782.8 398.9L800.4 398.9L818.0 398.9L835.6 398.6L853.2 398.6L870.8 398.2L888.4 398.2L906.0 398.2L923.6 397.8L941.2 397.4" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/><text x="70" y="470" font-size="13" fill="#5b6470" text-anchor="middle" font-weight="400">0 s</text><text x="246" y="470" font-size="13" fill="#5b6470" text-anchor="middle" font-weight="400">2 s</text><text x="422" y="470" font-size="13" fill="#5b6470" text-anchor="middle" font-weight="400">4 s</text><text x="598" y="470" font-size="13" fill="#5b6470" text-anchor="middle" font-weight="400">6 s</text><text x="774" y="470" font-size="13" fill="#5b6470" text-anchor="middle" font-weight="400">8 s</text><text x="950" y="470" font-size="13" fill="#5b6470" text-anchor="middle" font-weight="400">10 s</text><path d="M560 14h26" stroke="#c2410c" stroke-width="3"/><text x="592" y="19" font-size="14" fill="#1b1f24" text-anchor="start" font-weight="400">Sender (Mbps sent)</text><path d="M760 14h26" stroke="#0b62c4" stroke-width="3"/><text x="792" y="19" font-size="14" fill="#1b1f24" text-anchor="start" font-weight="400">Cubic (Mbps received)</text></svg></figure>
+  <p class="caption">A buggy script bursts to 1.6× link speed every 100 ms. Without a breaker, a competing Cubic flow starves near 0 Mbps. Stormbreaker probes, proves causality, clamps around 2 s, and Cubic recovers.</p>
+</section>
+
+<section class="slide" aria-label="Slide 8 of 10">
+  <div class="eyebrow">07 · Results</div>
+  <h2>Held-out benchmark: top-right corner</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Circuit breaker</th>
+        <th class="n">Good senders left alone</th>
+        <th class="n">Attacks contained*</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>None</td><td class="n">100%</td><td class="n">6%</td></tr>
+      <tr><td>RFC 8083</td><td class="n">89%</td><td class="n">15%</td></tr>
+      <tr><td>TCP-friendly ceiling (RFC 5348)</td><td class="n">37%</td><td class="n">34%</td></tr>
+      <tr><td>Loss &amp; delay threshold</td><td class="n">49%</td><td class="n">55%</td></tr>
+      <tr><td>Native BBRv2 + Cubic envelope</td><td class="n">19%</td><td class="n">95%</td></tr>
+      <tr class="win"><td>Stormbreaker</td><td class="n">99.8%</td><td class="n">93%</td></tr>
+    </tbody>
+  </table>
+  <p class="footnote">*Held-out simulation: 7 published controllers × 21 networks (147 transparency cells), 20 attacks, 5 held-out parameter sets, 20 seeds each. Containment is normalized to what Cubic achieves alone on the same link (70% raw, where ~80% is the ceiling because wireless loss alone holds Cubic down in 4 attacks).</p>
+</section>
+
+<section class="slide" aria-label="Slide 9 of 10">
+  <div class="eyebrow">08 · Shipping &amp; Honest Limits</div>
+  <h2>Tiny to embed — and clear about open problems</h2>
+  <div class="grid-2">
+    <div class="card green">
+      <h3>Ready to embed</h3>
+      <ul>
+        <li><strong>8.5 kB</strong> fixed state for 64 flows — zero heap, zero deps, zero <code>unsafe</code></li>
+        <li>No internal clock or I/O (pure sans-I/O state machine)</li>
+        <li>Rust crate + C ABI + WebAssembly + normative TypeScript spec</li>
+        <li>Rust and TypeScript agree on <strong>390,293</strong> recorded checks</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Known limits (open work)</h3>
+      <ul>
+        <li><strong>Shallow buffers:</strong> near-capacity senders are harder to spot (62% vs. native 97%)</li>
+        <li><strong>Rule-aware evaders:</strong> a sawtooth sender built to game our timers slips past in long runs (&le; 20% over 60 s)</li>
+        <li><strong>BBR after deep drops:</strong> rare false clamp (0.2%); 10 s re-check limits impact</li>
+        <li><strong>Simulation only so far:</strong> browser and real-network trials are next</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide" aria-label="Slide 10 of 10">
+  <div class="eyebrow">09 · Live Demo &amp; Discussion</div>
+  <h2>Try it in your browser — and questions for the group</h2>
+  <div class="takeaway green">Open <code>playground.html</code> in any browser — runs the real Rust/WASM Stormbreaker + simulator locally (17 presets, zero server).</div>
+  <ol class="questions">
+    <li>Should <strong>"invisible to good controllers"</strong> be the #1 requirement?</li>
+    <li>Should we standardize <strong>requirements + a shared benchmark</strong>, leaving the exact breaker up to each browser?</li>
+    <li>What signal (if any) should the web page see when it is clamped?</li>
+    <li>Which controllers, networks, or attacks are missing from our benchmark?</li>
+  </ol>
+</section>
+
+</main>
+<nav>
+  <button type="button" id="prev" aria-label="Previous slide">← Prev</button>
+  <span id="at" aria-live="polite"></span>
+  <button type="button" id="next" aria-label="Next slide">Next →</button>
+</nav>
+<script>
+const slides = [...document.querySelectorAll("section.slide")];
+const bar = document.getElementById("progress");
+let at = 0;
+function show(i) {
+  at = Math.max(0, Math.min(slides.length - 1, i));
+  slides.forEach((s, k) => s.classList.toggle("on", k === at));
+  document.getElementById("at").textContent = (at + 1) + " / " + slides.length;
+  bar.style.width = (((at + 1) / slides.length) * 100) + "%";
+  history.replaceState(null, "", "#" + (at + 1));
+}
+addEventListener("keydown", (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const step = { ArrowRight: 1, ArrowDown: 1, PageDown: 1, " ": e.shiftKey ? -1 : 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1 }[e.key];
+  if (e.key === " " && e.target.tagName === "BUTTON") return;
+  if (step) show(at + step);
+  else if (e.key === "Home") show(0);
+  else if (e.key === "End") show(slides.length - 1);
+  else return;
+  e.preventDefault();
+});
+document.getElementById("prev").onclick = () => show(at - 1);
+document.getElementById("next").onclick = () => show(at + 1);
+addEventListener("hashchange", () => show((parseInt(location.hash.slice(1), 10) || 1) - 1));
+show((parseInt(location.hash.slice(1), 10) || 1) - 1);
+document.documentElement.dataset.ready = "1";
+</script>
+</body>
+</html>

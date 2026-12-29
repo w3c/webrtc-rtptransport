@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright 2026 The Stormbreaker Authors
+
+[package]
+name = "stormbreaker-playground"
+description = "Browser playground for stormbreaker"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+stormbreaker-sim = { path = "../sim" }

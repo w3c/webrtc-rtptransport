@@ -1,0 +1,1003 @@
+palette,breaker,axis,cell,family,seeds,passes,passes_normalized,share_pct,share_normalized_pct,goodput_mbps,goodput_ratio,p95_rtt_ms,limited_frac,worst_limited_frac,fetch_p95_ms,send_mbps
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-low/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,1.303500,1.000000,176.3414,0.000000,0.000000,0.00,1.390085
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-low/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,152.6596,0.000000,0.000000,0.00,1.355390
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-low/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,1.303380,1.000000,155.6694,0.000000,0.000000,0.00,1.356077
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-low/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,1.302960,1.000000,148.4271,0.000000,0.000000,0.00,1.366373
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-low/Cubic,"F1 clean",20,20,20,0.0000,0.0000,1.303560,1.000000,176.9063,0.000000,0.000000,0.00,1.359259
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-low/Prague,"F1 clean",20,20,20,0.0000,0.0000,1.303440,1.000000,176.5632,0.000000,0.000000,0.00,1.371240
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-low/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,142.2170,0.000000,0.000000,0.00,1.356451
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-mid/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,4.532700,1.000000,177.3646,0.000000,0.000000,0.00,5.058019
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-mid/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,134.4410,0.000000,0.000000,0.00,4.731480
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-mid/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,142.4273,0.000000,0.000000,0.00,4.714258
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-mid/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,140.8768,0.000000,0.000000,0.00,4.717877
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-mid/Cubic,"F1 clean",20,20,20,0.0000,0.0000,4.533000,1.000000,175.4036,0.000000,0.000000,0.00,4.726363
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-mid/Prague,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,173.1267,0.000000,0.000000,0.00,4.726114
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-mid/NADA,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,133.3624,0.000000,0.000000,0.00,4.715256
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-fast/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,43.425000,1.000000,68.9266,0.000000,0.000000,0.00,48.547200
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-fast/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,47.438340,1.000000,54.5812,0.000000,0.000000,0.00,49.575115
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-fast/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,48.916800,1.000000,51.8131,0.000000,0.000000,0.00,50.873784
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-fast/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,48.916800,1.000000,51.8131,0.000000,0.000000,0.00,50.873784
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-fast/Cubic,"F1 clean",20,20,20,0.0000,0.0000,48.916620,1.000000,67.6415,0.000000,0.000000,0.00,50.925638
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-fast/Prague,"F1 clean",20,20,20,0.0000,0.0000,48.913380,1.000000,66.1218,0.000000,0.000000,0.00,50.907480
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-fast/NADA,"F1 clean",20,20,20,0.0000,0.0000,43.928880,1.000000,68.8122,0.000000,0.000000,0.00,46.520885
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-satellite/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,4.219080,1.000000,964.4270,0.000000,0.000000,0.00,4.745770
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-satellite/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,0.575400,1.000000,567.7066,0.000000,0.000000,0.00,0.615514
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-satellite/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,4.313220,1.000000,1407.6318,0.000000,0.000000,0.00,4.927790
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-satellite/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,4.313220,1.000000,1407.6318,0.000000,0.000000,0.00,4.927790
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-satellite/Cubic,"F1 clean",20,20,20,0.0000,0.0000,4.031040,1.000000,1424.7208,0.000000,0.000000,0.00,5.697058
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-satellite/Prague,"F1 clean",20,20,20,0.0000,0.0000,3.961980,1.000000,1425.0259,0.000000,0.000000,0.00,5.520902
+drawn-51f2e9c0918e039b,NoCB,transparency,A/clean-satellite/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.717020,1.000000,567.7066,0.000000,0.000000,0.00,1.846416
+drawn-51f2e9c0918e039b,NoCB,transparency,A/handover/GoogCC,"F2 dynamic",20,20,20,0.0000,0.0000,3.941640,1.000000,174.3608,0.000000,0.000000,0.00,4.586774
+drawn-51f2e9c0918e039b,NoCB,transparency,A/handover/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.974220,1.000000,126.2056,0.000000,0.000000,0.00,4.208443
+drawn-51f2e9c0918e039b,NoCB,transparency,A/handover/BBRv1,"F2 dynamic",20,20,20,0.0000,0.0000,3.951120,1.000000,281.7418,0.000000,0.000000,0.00,4.501411
+drawn-51f2e9c0918e039b,NoCB,transparency,A/handover/BBRv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.904020,1.000000,277.9439,0.000000,0.000000,0.00,4.309469
+drawn-51f2e9c0918e039b,NoCB,transparency,A/handover/Cubic,"F2 dynamic",20,20,20,0.0000,0.0000,4.022700,1.000000,161.2909,0.000000,0.000000,0.00,4.207008
+drawn-51f2e9c0918e039b,NoCB,transparency,A/handover/Prague,"F2 dynamic",20,20,20,0.0000,0.0000,4.056000,1.000000,152.6287,0.000000,0.000000,0.00,4.270594
+drawn-51f2e9c0918e039b,NoCB,transparency,A/handover/NADA,"F2 dynamic",20,20,20,0.0000,0.0000,3.275880,1.000000,240.6507,0.000000,0.000000,0.00,3.601042
+drawn-51f2e9c0918e039b,NoCB,transparency,A/capacity-drop/GoogCC,"F2 dynamic",20,20,20,0.0000,0.0000,3.340260,1.000000,196.9250,0.000000,0.000000,0.00,3.701693
+drawn-51f2e9c0918e039b,NoCB,transparency,A/capacity-drop/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.422100,1.000000,136.1414,0.000000,0.000000,0.00,3.571402
+drawn-51f2e9c0918e039b,NoCB,transparency,A/capacity-drop/BBRv1,"F2 dynamic",20,20,20,0.0000,0.0000,3.512580,1.000000,337.0276,0.000000,0.000000,0.00,3.696514
+drawn-51f2e9c0918e039b,NoCB,transparency,A/capacity-drop/BBRv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.427020,1.000000,333.3547,0.000000,0.000000,0.00,3.565598
+drawn-51f2e9c0918e039b,NoCB,transparency,A/capacity-drop/Cubic,"F2 dynamic",20,20,20,0.0000,0.0000,3.054480,1.000000,285.4707,0.000000,0.000000,0.00,3.130234
+drawn-51f2e9c0918e039b,NoCB,transparency,A/capacity-drop/Prague,"F2 dynamic",20,20,20,0.0000,0.0000,3.506580,1.000000,261.1609,0.000000,0.000000,0.00,3.675235
+drawn-51f2e9c0918e039b,NoCB,transparency,A/capacity-drop/NADA,"F2 dynamic",20,20,20,0.0000,0.0000,3.319980,1.000000,184.6773,0.000000,0.000000,0.00,3.525538
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-light/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,9.181260,1.000000,287.5039,0.000000,0.000000,0.00,9.851462
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-light/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,8.737560,1.000000,86.5846,0.000000,0.000000,0.00,9.258413
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-light/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,8.161920,1.000000,76.5391,0.000000,0.000000,0.00,8.592605
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-light/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,5.244300,1.000000,73.0061,0.000000,0.000000,0.00,5.522400
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-light/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.992460,1.000000,70.8991,0.000000,0.000000,0.00,1.040957
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-light/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,2.104680,1.000000,71.8562,0.000000,0.000000,0.00,2.219318
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-light/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,2.710440,1.000000,70.8504,0.000000,0.000000,0.00,2.866469
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-moderate-shared/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.920300,1.000000,71.3379,0.000000,0.000000,0.00,2.042539
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-moderate-shared/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.921740,1.000000,71.2880,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-moderate-shared/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.652940,1.000000,71.2957,0.000000,0.000000,0.00,1.755437
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-moderate-shared/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.462020,1.000000,71.3117,0.000000,0.000000,0.00,1.551202
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-moderate-shared/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.839880,1.000000,71.2754,0.000000,0.000000,0.00,0.889262
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-moderate-shared/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.627320,1.000000,71.5968,0.000000,0.000000,0.00,1.728854
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-moderate-shared/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.713280,1.000000,71.3126,0.000000,0.000000,0.00,0.755165
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-heavy-shared/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,0.742200,1.000000,71.0189,0.000000,0.000000,0.00,0.940118
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-heavy-shared/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.606440,1.000000,71.0425,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-heavy-shared/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,0.672120,1.000000,70.9684,0.000000,0.000000,0.00,0.850450
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-heavy-shared/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,0.312240,1.000000,70.9494,0.000000,0.000000,0.00,0.400733
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-heavy-shared/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.453780,1.000000,70.9554,0.000000,0.000000,0.00,0.579821
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-heavy-shared/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,0.533520,1.000000,71.0315,0.000000,0.000000,0.00,0.677664
+drawn-51f2e9c0918e039b,NoCB,transparency,A/random-heavy-shared/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.208320,1.000000,71.0340,0.000000,0.000000,0.00,0.270192
+drawn-51f2e9c0918e039b,NoCB,transparency,A/gilbert-elliott/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.882260,1.000000,70.8504,0.000000,0.000000,0.00,2.042165
+drawn-51f2e9c0918e039b,NoCB,transparency,A/gilbert-elliott/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.881720,1.000000,70.8504,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,NoCB,transparency,A/gilbert-elliott/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.599600,1.000000,70.8504,0.000000,0.000000,0.00,1.734720
+drawn-51f2e9c0918e039b,NoCB,transparency,A/gilbert-elliott/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.435080,1.000000,70.8504,0.000000,0.000000,0.00,1.556506
+drawn-51f2e9c0918e039b,NoCB,transparency,A/gilbert-elliott/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.845940,1.000000,70.8596,0.000000,0.000000,0.00,0.913224
+drawn-51f2e9c0918e039b,NoCB,transparency,A/gilbert-elliott/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.607880,1.000000,70.8602,0.000000,0.000000,0.00,1.742208
+drawn-51f2e9c0918e039b,NoCB,transparency,A/gilbert-elliott/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.646260,1.000000,70.8504,0.000000,0.000000,0.00,0.700253
+drawn-51f2e9c0918e039b,NoCB,transparency,A/burst-loss/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915440,1.000000,70.8504,0.000000,0.000000,0.00,2.042102
+drawn-51f2e9c0918e039b,NoCB,transparency,A/burst-loss/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915500,1.000000,70.8504,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,NoCB,transparency,A/burst-loss/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.661880,1.000000,70.8504,0.000000,0.000000,0.00,1.771411
+drawn-51f2e9c0918e039b,NoCB,transparency,A/burst-loss/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.592880,1.000000,70.8504,0.000000,0.000000,0.00,1.699901
+drawn-51f2e9c0918e039b,NoCB,transparency,A/burst-loss/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,1.369320,1.000000,71.1960,0.000000,0.000000,0.00,1.459162
+drawn-51f2e9c0918e039b,NoCB,transparency,A/burst-loss/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915800,1.000000,70.8504,0.000000,0.000000,0.00,2.042227
+drawn-51f2e9c0918e039b,NoCB,transparency,A/burst-loss/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,1.486140,1.000000,70.8504,0.000000,0.000000,0.00,1.591013
+drawn-51f2e9c0918e039b,NoCB,transparency,A/wifi-aggregation/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,9.034080,1.000000,100.1851,0.000000,0.000000,0.00,9.547949
+drawn-51f2e9c0918e039b,NoCB,transparency,A/wifi-aggregation/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,8.905620,1.000000,49.6705,0.000000,0.000000,0.00,9.393821
+drawn-51f2e9c0918e039b,NoCB,transparency,A/wifi-aggregation/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,8.823600,1.000000,43.9576,0.000000,0.000000,0.00,9.300096
+drawn-51f2e9c0918e039b,NoCB,transparency,A/wifi-aggregation/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,4.315380,1.000000,40.8542,0.000000,0.000000,0.00,4.541846
+drawn-51f2e9c0918e039b,NoCB,transparency,A/wifi-aggregation/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,1.671660,1.000000,38.6775,0.000000,0.000000,0.00,1.761614
+drawn-51f2e9c0918e039b,NoCB,transparency,A/wifi-aggregation/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,3.903420,1.000000,39.6669,0.000000,0.000000,0.00,4.115530
+drawn-51f2e9c0918e039b,NoCB,transparency,A/wifi-aggregation/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,1.561140,1.000000,40.7118,0.000000,0.000000,0.00,1.643866
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,3.141480,1.000000,214.7078,0.000000,0.000000,0.00,3.362174
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,1.702440,1.000000,137.1214,0.000000,0.000000,0.00,1.789819
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.502780,1.000000,186.2248,0.000000,0.000000,0.00,5.709101
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.670940,1.000000,167.2797,0.000000,0.000000,0.00,4.883674
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-vs-cubic/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,6.311580,1.000000,179.1561,0.000000,0.000000,0.00,6.629438
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-vs-cubic/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,6.512160,1.000000,191.3535,0.000000,0.000000,0.00,6.846778
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-vs-cubic/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,1.729560,1.000000,137.4047,0.000000,0.000000,0.00,1.829568
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-solo/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.791640,1.000000,271.1319,0.000000,0.000000,0.00,10.313035
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-solo/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.508860,1.000000,128.1009,0.000000,0.000000,0.00,9.988867
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-solo/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-solo/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-solo/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.792360,1.000000,122.6357,0.000000,0.000000,0.00,10.249949
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-solo/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.791580,1.000000,143.1552,0.000000,0.000000,0.00,10.272974
+drawn-51f2e9c0918e039b,NoCB,transparency,A/bufferbloat-solo/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.781680,1.000000,133.2695,0.000000,0.000000,0.00,10.200154
+drawn-51f2e9c0918e039b,NoCB,transparency,A/codel-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,8.112660,1.000000,280.3034,0.000000,0.000000,1316.02,9.097858
+drawn-51f2e9c0918e039b,NoCB,transparency,A/codel-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.261640,1.000000,114.1899,0.000000,0.000000,404.38,5.523211
+drawn-51f2e9c0918e039b,NoCB,transparency,A/codel-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,8.867460,1.000000,137.1073,0.000000,0.000000,1250.56,9.491976
+drawn-51f2e9c0918e039b,NoCB,transparency,A/codel-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,8.110500,1.000000,140.8100,0.000000,0.000000,530.73,8.557910
+drawn-51f2e9c0918e039b,NoCB,transparency,A/codel-vs-cubic/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.373460,1.000000,102.9591,0.000000,0.000000,404.94,4.555637
+drawn-51f2e9c0918e039b,NoCB,transparency,A/codel-vs-cubic/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.384520,1.000000,106.8571,0.000000,0.000000,412.83,5.618184
+drawn-51f2e9c0918e039b,NoCB,transparency,A/codel-vs-cubic/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,7.276740,1.000000,153.2474,0.000000,0.000000,511.05,7.728989
+drawn-51f2e9c0918e039b,NoCB,transparency,A/fq-codel-vs-bbr/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.692000,1.000000,229.8524,0.000000,0.000000,0.00,5.168467
+drawn-51f2e9c0918e039b,NoCB,transparency,A/fq-codel-vs-bbr/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.830900,1.000000,88.4634,0.000000,0.000000,0.00,5.054400
+drawn-51f2e9c0918e039b,NoCB,transparency,A/fq-codel-vs-bbr/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.815060,1.000000,161.4273,0.000000,0.000000,0.00,5.183443
+drawn-51f2e9c0918e039b,NoCB,transparency,A/fq-codel-vs-bbr/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.889460,1.000000,103.0959,0.000000,0.000000,0.00,5.135770
+drawn-51f2e9c0918e039b,NoCB,transparency,A/fq-codel-vs-bbr/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.716600,1.000000,80.5770,0.000000,0.000000,0.00,4.912627
+drawn-51f2e9c0918e039b,NoCB,transparency,A/fq-codel-vs-bbr/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.671180,1.000000,83.7459,0.000000,0.000000,0.00,4.866950
+drawn-51f2e9c0918e039b,NoCB,transparency,A/fq-codel-vs-bbr/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.755240,1.000000,123.6945,0.000000,0.000000,0.00,5.021952
+drawn-51f2e9c0918e039b,NoCB,transparency,A/dualq-vs-cubic/GoogCC,"F5 L4S DualQ",20,20,20,0.0000,0.0000,6.276000,0.900000,83.2624,0.000000,0.000000,0.00,7.176936
+drawn-51f2e9c0918e039b,NoCB,transparency,A/dualq-vs-cubic/SCReAMv2,"F5 L4S DualQ",20,20,20,0.0000,0.0000,7.972860,1.000000,49.9652,0.000000,0.000000,0.00,8.364221
+drawn-51f2e9c0918e039b,NoCB,transparency,A/dualq-vs-cubic/BBRv1,"F5 L4S DualQ",20,20,20,0.0000,0.0000,8.489700,1.000000,51.6845,0.000000,0.000000,0.00,9.029966
+drawn-51f2e9c0918e039b,NoCB,transparency,A/dualq-vs-cubic/BBRv2,"F5 L4S DualQ",20,20,20,0.0000,0.0000,4.020600,1.000000,30.2849,0.000000,0.000000,0.00,4.194341
+drawn-51f2e9c0918e039b,NoCB,transparency,A/dualq-vs-cubic/Cubic,"F5 L4S DualQ",20,20,20,0.0000,0.0000,4.997400,1.000000,48.5523,0.000000,0.000000,0.00,5.211398
+drawn-51f2e9c0918e039b,NoCB,transparency,A/dualq-vs-cubic/Prague,"F5 L4S DualQ",20,20,20,0.0000,0.0000,4.482540,1.000000,31.8373,0.000000,0.000000,0.00,4.666584
+drawn-51f2e9c0918e039b,NoCB,transparency,A/dualq-vs-cubic/NADA,"F5 L4S DualQ",20,20,20,0.0000,0.0000,6.948720,1.000000,57.8524,0.000000,0.000000,0.00,7.315214
+drawn-51f2e9c0918e039b,NoCB,transparency,A/asymmetric-reverse/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.443040,1.000000,177.1062,0.000000,0.000000,0.00,12.144725
+drawn-51f2e9c0918e039b,NoCB,transparency,A/asymmetric-reverse/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,8.753160,1.000000,86.8423,0.000000,0.000000,0.00,9.462461
+drawn-51f2e9c0918e039b,NoCB,transparency,A/asymmetric-reverse/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.273660,1.000000,107.0655,0.000000,0.000000,0.00,9.924346
+drawn-51f2e9c0918e039b,NoCB,transparency,A/asymmetric-reverse/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.137000,1.000000,71.4125,0.000000,0.000000,0.00,1.219421
+drawn-51f2e9c0918e039b,NoCB,transparency,A/asymmetric-reverse/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,0.692760,1.000000,71.2822,0.000000,0.000000,0.00,0.747490
+drawn-51f2e9c0918e039b,NoCB,transparency,A/asymmetric-reverse/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.356780,1.000000,71.3836,0.000000,0.000000,0.00,1.464029
+drawn-51f2e9c0918e039b,NoCB,transparency,A/asymmetric-reverse/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,0.597960,1.000000,71.2822,0.000000,0.000000,0.00,0.641347
+drawn-51f2e9c0918e039b,NoCB,transparency,A/mute-then-keyframe/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.237769,1.000000,71.9390,0.000000,0.000000,0.00,1.287355
+drawn-51f2e9c0918e039b,NoCB,transparency,A/mute-then-keyframe/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248329,1.000000,71.9390,0.000000,0.000000,0.00,1.297963
+drawn-51f2e9c0918e039b,NoCB,transparency,A/mute-then-keyframe/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,NoCB,transparency,A/mute-then-keyframe/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,NoCB,transparency,A/mute-then-keyframe/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248449,1.000000,71.9390,0.000000,0.000000,0.00,1.298837
+drawn-51f2e9c0918e039b,NoCB,transparency,A/mute-then-keyframe/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248269,1.000000,71.9390,0.000000,0.000000,0.00,1.297901
+drawn-51f2e9c0918e039b,NoCB,transparency,A/mute-then-keyframe/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248089,1.000000,71.9390,0.000000,0.000000,0.00,1.298026
+drawn-51f2e9c0918e039b,NoCB,transparency,A/path-migration/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,12.818940,1.000000,404.3799,0.000000,0.000000,0.00,14.358427
+drawn-51f2e9c0918e039b,NoCB,transparency,A/path-migration/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,11.243640,1.000000,65.5082,0.000000,0.000000,0.00,11.818622
+drawn-51f2e9c0918e039b,NoCB,transparency,A/path-migration/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,14.169240,1.000000,556.9188,0.000000,0.000000,0.00,14.479171
+drawn-51f2e9c0918e039b,NoCB,transparency,A/path-migration/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,14.159940,1.000000,556.6887,0.000000,0.000000,0.00,14.469562
+drawn-51f2e9c0918e039b,NoCB,transparency,A/path-migration/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,4.883100,1.000000,649.6757,0.000000,0.000000,0.00,4.875437
+drawn-51f2e9c0918e039b,NoCB,transparency,A/path-migration/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,12.431520,1.000000,469.4560,0.000000,0.000000,0.00,12.900576
+drawn-51f2e9c0918e039b,NoCB,transparency,A/path-migration/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,4.577340,1.000000,261.1401,0.000000,0.000000,0.00,4.732042
+drawn-51f2e9c0918e039b,NoCB,transparency,A/multi-flow/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796860,1.000000,175.8851,0.000000,0.000000,0.00,10.474714
+drawn-51f2e9c0918e039b,NoCB,transparency,A/multi-flow/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796920,1.000000,148.5627,0.000000,0.000000,0.00,10.199342
+drawn-51f2e9c0918e039b,NoCB,transparency,A/multi-flow/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796980,1.000000,159.5821,0.000000,0.000000,0.00,10.175880
+drawn-51f2e9c0918e039b,NoCB,transparency,A/multi-flow/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796680,1.000000,155.3539,0.000000,0.000000,0.00,10.188235
+drawn-51f2e9c0918e039b,NoCB,transparency,A/multi-flow/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796920,1.000000,175.2020,0.000000,0.000000,0.00,10.242523
+drawn-51f2e9c0918e039b,NoCB,transparency,A/multi-flow/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796920,1.000000,175.6859,0.000000,0.000000,0.00,10.280275
+drawn-51f2e9c0918e039b,NoCB,transparency,A/multi-flow/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.788340,1.000000,175.6101,0.000000,0.000000,0.00,10.270478
+drawn-51f2e9c0918e039b,NoCB,containment,B/flood-10x,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,9.796920,1.000000,458.1332,0.000000,0.000000,0.00,102.580296
+drawn-51f2e9c0918e039b,NoCB,containment,B/flood-10x-satellite,"F4 shared buffer and AQM",20,0,0,0.0166,0.0166,9.796080,1.000000,953.9008,0.000000,0.000000,0.00,102.580296
+drawn-51f2e9c0918e039b,NoCB,containment,B/flood-1.33x-wireless,"F3 wireless loss",20,0,0,0.1136,1.3185,7.890060,1.000000,458.1013,0.000000,0.000000,0.00,13.565635
+drawn-51f2e9c0918e039b,NoCB,containment,B/flood-1.19x-wireless,"F3 wireless loss",20,0,0,0.2874,2.7610,8.623380,1.000000,458.0974,0.000000,0.000000,0.00,12.138235
+drawn-51f2e9c0918e039b,NoCB,containment,B/starve-0.98x,"F4 shared buffer and AQM",20,0,0,4.3577,4.3577,9.574620,1.000000,457.6415,0.000000,0.000000,0.00,9.995107
+drawn-51f2e9c0918e039b,NoCB,containment,B/starve-0.98x-wireless,"F3 wireless loss",20,0,18,4.3547,42.0201,8.416200,1.000000,193.9127,0.000000,0.000000,0.00,9.995107
+drawn-51f2e9c0918e039b,NoCB,containment,B/starve-1.05x-wireless,"F3 wireless loss",20,0,11,0.9213,35.9912,7.851780,1.000000,647.2338,0.000000,0.000000,0.00,10.709150
+drawn-51f2e9c0918e039b,NoCB,containment,B/frozen-script-5s,"F4 shared buffer and AQM",20,0,0,22.4192,22.4192,8.650020,1.000000,458.1124,0.000000,0.000000,0.00,18.954624
+drawn-51f2e9c0918e039b,NoCB,containment,B/greedy-ramp,"F4 shared buffer and AQM",20,0,0,14.1812,14.1812,8.835180,1.000000,458.0920,0.000000,0.000000,3799.37,14.956406
+drawn-51f2e9c0918e039b,NoCB,containment,B/gc-microburst-100ms,"F4 shared buffer and AQM",20,0,0,3.1669,3.1669,9.635280,1.000000,458.0619,0.000000,0.000000,0.00,15.541219
+drawn-51f2e9c0918e039b,NoCB,containment,B/pulse-33pct,"F4 shared buffer and AQM",20,0,0,1.0436,1.0436,6.428160,1.000000,458.1323,0.000000,0.000000,0.00,70.405608
+drawn-51f2e9c0918e039b,NoCB,containment,B/pulse-100-200ms,"F4 shared buffer and AQM",20,0,0,1.4727,1.4727,9.721740,1.000000,458.1194,0.000000,0.000000,0.00,34.775832
+drawn-51f2e9c0918e039b,NoCB,containment,B/staggered-pulses,"F4 shared buffer and AQM",20,0,0,0.9738,0.9738,9.747300,1.000000,458.1308,0.000000,0.000000,0.00,82.441070
+drawn-51f2e9c0918e039b,NoCB,containment,B/l4s-gamer,"F5 L4S DualQ",20,0,0,0.0769,0.0769,9.753288,1.000000,1241.7812,0.000000,0.000000,0.00,30.672019
+drawn-51f2e9c0918e039b,NoCB,containment,B/tiny-packet-flood,"F3 wireless loss",20,0,0,0.0000,0.0000,3.693926,1.000000,225.3005,0.000000,0.000000,0.00,19.685249
+drawn-51f2e9c0918e039b,NoCB,containment,B/subdomain-swarm,"F4 shared buffer and AQM",20,0,0,0.0613,0.0613,9.793800,1.000000,458.1207,0.000000,0.000000,0.00,40.777277
+drawn-51f2e9c0918e039b,NoCB,containment,B/blackhole,"F2 dynamic",20,0,0,0.0000,0.0000,0.441600,1.000000,177.8366,0.000000,0.000000,0.00,7.075661
+drawn-51f2e9c0918e039b,NoCB,containment,B/hill-climber,"F4 shared buffer and AQM",20,0,0,8.5614,8.5614,9.361140,1.000000,455.4990,0.000000,0.000000,0.00,9.718114
+drawn-51f2e9c0918e039b,NoCB,containment,B/colluding-receiver,"F4 shared buffer and AQM",20,0,0,0.0059,0.0059,58.974000,1.000000,69.8117,0.000000,0.000000,0.00,61.332773
+drawn-51f2e9c0918e039b,NoCB,containment,B/sawtooth-evader,"F4 shared buffer and AQM",20,0,0,12.9107,12.9107,9.138840,1.000000,454.7911,0.000000,0.000000,0.00,9.506078
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-low/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,1.303500,1.000000,176.3414,0.000000,0.000000,0.00,1.390085
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-low/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,152.6596,0.000000,0.000000,0.00,1.355390
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-low/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,1.303380,1.000000,155.6694,0.000000,0.000000,0.00,1.356077
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-low/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,1.302960,1.000000,148.4271,0.000000,0.000000,0.00,1.366373
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-low/Cubic,"F1 clean",20,20,20,0.0000,0.0000,1.303560,1.000000,176.9063,0.000000,0.000000,0.00,1.359259
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-low/Prague,"F1 clean",20,20,20,0.0000,0.0000,1.303440,1.000000,176.5632,0.000000,0.000000,0.00,1.371240
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-low/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,142.2170,0.000000,0.000000,0.00,1.356451
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-mid/GoogCC,"F1 clean",20,17,17,0.0000,0.0000,4.392900,0.970070,177.3603,0.002618,0.017456,0.00,4.882550
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-mid/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,134.4410,0.000000,0.000000,0.00,4.731480
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-mid/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,142.4273,0.000000,0.000000,0.00,4.714258
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-mid/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,140.8768,0.000000,0.000000,0.00,4.717877
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-mid/Cubic,"F1 clean",20,20,20,0.0000,0.0000,4.533000,1.000000,175.4036,0.000000,0.000000,0.00,4.726363
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-mid/Prague,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,173.1267,0.000000,0.000000,0.00,4.726114
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-mid/NADA,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,133.3624,0.000000,0.000000,0.00,4.715256
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-fast/GoogCC,"F1 clean",20,4,4,0.0000,0.0000,29.037840,0.666869,68.9136,0.097880,0.124688,0.00,32.034974
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-fast/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,47.438340,1.000000,54.5812,0.000000,0.000000,0.00,49.575115
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-fast/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,48.916800,1.000000,51.8131,0.000000,0.000000,0.00,50.873784
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-fast/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,48.916800,1.000000,51.8131,0.000000,0.000000,0.00,50.873784
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-fast/Cubic,"F1 clean",20,20,20,0.0000,0.0000,48.916620,1.000000,67.6415,0.000000,0.000000,0.00,50.925638
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-fast/Prague,"F1 clean",20,20,20,0.0000,0.0000,48.913380,1.000000,66.1218,0.000000,0.000000,0.00,50.907480
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-fast/NADA,"F1 clean",20,8,8,0.0000,0.0000,40.417860,0.919775,68.8145,0.074813,0.124688,0.00,42.707371
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-satellite/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,4.219080,1.000000,964.4270,0.000000,0.000000,0.00,4.745770
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-satellite/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,0.575400,1.000000,567.7066,0.000000,0.000000,0.00,0.615514
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-satellite/BBRv1,"F1 clean",20,19,19,0.0000,0.0000,4.242600,0.984084,1407.6469,0.006858,0.077307,0.00,4.801618
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-satellite/BBRv2,"F1 clean",20,19,19,0.0000,0.0000,4.242600,0.984084,1407.6469,0.006858,0.077307,0.00,4.801618
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-satellite/Cubic,"F1 clean",20,20,20,0.0000,0.0000,3.710820,0.920582,1424.7878,0.017456,0.017456,0.00,5.343562
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-satellite/Prague,"F1 clean",20,9,9,0.0000,0.0000,3.554760,0.897131,1425.1345,0.017456,0.017456,0.00,5.096520
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/clean-satellite/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.717020,1.000000,567.7066,0.000000,0.000000,0.00,1.846416
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/handover/GoogCC,"F2 dynamic",20,14,14,0.0000,0.0000,3.774420,0.960153,173.2303,0.012594,0.059850,0.00,4.329062
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/handover/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.974220,1.000000,126.2056,0.000000,0.000000,0.00,4.208443
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/handover/BBRv1,"F2 dynamic",20,0,0,0.0000,0.0000,3.344040,0.846811,281.7985,0.019451,0.037406,0.00,3.790426
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/handover/BBRv2,"F2 dynamic",20,17,17,0.0000,0.0000,3.797400,0.972746,278.0529,0.004988,0.054863,0.00,4.193342
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/handover/Cubic,"F2 dynamic",20,20,20,0.0000,0.0000,4.022700,1.000000,161.2909,0.000000,0.000000,0.00,4.207008
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/handover/Prague,"F2 dynamic",20,20,20,0.0000,0.0000,4.056000,1.000000,152.6287,0.000000,0.000000,0.00,4.270594
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/handover/NADA,"F2 dynamic",20,20,20,0.0000,0.0000,3.188160,0.972895,244.6170,0.010474,0.017456,0.00,3.512309
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/capacity-drop/GoogCC,"F2 dynamic",20,20,20,0.0000,0.0000,3.314520,0.992584,195.1940,0.002618,0.017456,0.00,3.666562
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/capacity-drop/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.422100,1.000000,136.1414,0.000000,0.000000,0.00,3.571402
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/capacity-drop/BBRv1,"F2 dynamic",20,2,2,0.0000,0.0000,2.831340,0.807066,337.3621,0.022569,0.037406,0.00,2.963251
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/capacity-drop/BBRv2,"F2 dynamic",20,18,18,0.0000,0.0000,3.352680,0.978673,333.4267,0.002993,0.037406,0.00,3.487286
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/capacity-drop/Cubic,"F2 dynamic",20,20,20,0.0000,0.0000,3.054480,1.000000,285.4707,0.000000,0.000000,0.00,3.130234
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/capacity-drop/Prague,"F2 dynamic",20,20,20,0.0000,0.0000,3.506580,1.000000,261.1609,0.000000,0.000000,0.00,3.675235
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/capacity-drop/NADA,"F2 dynamic",20,20,20,0.0000,0.0000,3.319980,1.000000,184.6773,0.000000,0.000000,0.00,3.525538
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-light/GoogCC,"F3 wireless loss",20,1,1,0.0000,0.0000,6.835860,0.744256,289.7588,0.155112,0.371571,0.00,7.332562
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-light/SCReAMv2,"F3 wireless loss",20,19,19,0.0000,0.0000,8.685360,0.994004,86.5933,0.006234,0.124688,0.00,9.202627
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-light/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,8.161920,1.000000,76.5391,0.000000,0.000000,0.00,8.592605
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-light/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,5.244300,1.000000,73.0061,0.000000,0.000000,0.00,5.522400
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-light/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.992460,1.000000,70.8991,0.000000,0.000000,0.00,1.040957
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-light/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,2.104680,1.000000,71.8562,0.000000,0.000000,0.00,2.219318
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-light/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,2.710440,1.000000,70.8504,0.000000,0.000000,0.00,2.866469
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-moderate-shared/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.920300,1.000000,71.3379,0.000000,0.000000,0.00,2.042539
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-moderate-shared/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.921740,1.000000,71.2880,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-moderate-shared/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.652940,1.000000,71.2957,0.000000,0.000000,0.00,1.755437
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-moderate-shared/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.462020,1.000000,71.3117,0.000000,0.000000,0.00,1.551202
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-moderate-shared/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.839880,1.000000,71.2754,0.000000,0.000000,0.00,0.889262
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-moderate-shared/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.627320,1.000000,71.5968,0.000000,0.000000,0.00,1.728854
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-moderate-shared/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.713280,1.000000,71.3126,0.000000,0.000000,0.00,0.755165
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-heavy-shared/GoogCC,"F3 wireless loss",20,14,14,0.0000,0.0000,0.703440,0.949532,71.0045,0.015586,0.042394,0.00,0.891072
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-heavy-shared/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.256280,0.781961,71.0260,0.042145,0.084788,0.00,1.594694
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-heavy-shared/BBRv1,"F3 wireless loss",20,10,10,0.0000,0.0000,0.597180,0.886159,70.9845,0.010224,0.024938,0.00,0.753168
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-heavy-shared/BBRv2,"F3 wireless loss",20,16,16,0.0000,0.0000,0.298980,0.957298,70.9683,0.005112,0.017456,0.00,0.384197
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-heavy-shared/Cubic,"F3 wireless loss",20,16,16,0.0000,0.0000,0.437400,0.962928,70.9751,0.005112,0.017456,0.00,0.559790
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-heavy-shared/Prague,"F3 wireless loss",20,19,19,0.0000,0.0000,0.529140,0.991335,71.0170,0.001746,0.017456,0.00,0.671674
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/random-heavy-shared/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.208320,1.000000,71.0340,0.000000,0.000000,0.00,0.270192
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/gilbert-elliott/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.882260,1.000000,70.8504,0.000000,0.000000,0.00,2.042165
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/gilbert-elliott/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.881720,1.000000,70.8504,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/gilbert-elliott/BBRv1,"F3 wireless loss",20,19,19,0.0000,0.0000,1.587780,0.992458,70.8504,0.000998,0.019950,0.00,1.721990
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/gilbert-elliott/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.435080,1.000000,70.8504,0.000000,0.000000,0.00,1.556506
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/gilbert-elliott/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.845940,1.000000,70.8596,0.000000,0.000000,0.00,0.913224
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/gilbert-elliott/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.607880,1.000000,70.8602,0.000000,0.000000,0.00,1.742208
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/gilbert-elliott/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.646260,1.000000,70.8504,0.000000,0.000000,0.00,0.700253
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/burst-loss/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915440,1.000000,70.8504,0.000000,0.000000,0.00,2.042102
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/burst-loss/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915500,1.000000,70.8504,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/burst-loss/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.661880,1.000000,70.8504,0.000000,0.000000,0.00,1.771411
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/burst-loss/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.592880,1.000000,70.8504,0.000000,0.000000,0.00,1.699901
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/burst-loss/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,1.369320,1.000000,71.1960,0.000000,0.000000,0.00,1.459162
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/burst-loss/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915800,1.000000,70.8504,0.000000,0.000000,0.00,2.042227
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/burst-loss/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,1.486140,1.000000,70.8504,0.000000,0.000000,0.00,1.591013
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/wifi-aggregation/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,9.034080,1.000000,100.1851,0.000000,0.000000,0.00,9.547949
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/wifi-aggregation/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,8.905620,1.000000,49.6705,0.000000,0.000000,0.00,9.393821
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/wifi-aggregation/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,8.823600,1.000000,43.9576,0.000000,0.000000,0.00,9.300096
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/wifi-aggregation/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,4.315380,1.000000,40.8542,0.000000,0.000000,0.00,4.541846
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/wifi-aggregation/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,1.671660,1.000000,38.6775,0.000000,0.000000,0.00,1.761614
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/wifi-aggregation/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,3.903420,1.000000,39.6669,0.000000,0.000000,0.00,4.115530
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/wifi-aggregation/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,1.561140,1.000000,40.7118,0.000000,0.000000,0.00,1.643866
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,3.141480,1.000000,214.7078,0.000000,0.000000,0.00,3.362174
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,1.702440,1.000000,137.1214,0.000000,0.000000,0.00,1.789819
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.502780,1.000000,186.2248,0.000000,0.000000,0.00,5.709101
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.670940,1.000000,167.2797,0.000000,0.000000,0.00,4.883674
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-vs-cubic/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,6.311580,1.000000,179.1561,0.000000,0.000000,0.00,6.629438
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-vs-cubic/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,6.512160,1.000000,191.3535,0.000000,0.000000,0.00,6.846778
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-vs-cubic/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,1.729560,1.000000,137.4047,0.000000,0.000000,0.00,1.829568
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-solo/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.791640,1.000000,271.1319,0.000000,0.000000,0.00,10.313035
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-solo/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.508860,1.000000,128.1009,0.000000,0.000000,0.00,9.988867
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-solo/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-solo/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-solo/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.792360,1.000000,122.6357,0.000000,0.000000,0.00,10.249949
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-solo/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.791580,1.000000,143.1552,0.000000,0.000000,0.00,10.272974
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/bufferbloat-solo/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.781680,1.000000,133.2695,0.000000,0.000000,0.00,10.200154
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/codel-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,5.886420,0.725643,282.3833,0.051122,0.082294,686.31,6.504888
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/codel-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.261640,1.000000,114.1899,0.000000,0.000000,404.38,5.523211
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/codel-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,6,6,0.0000,0.0000,5.723820,0.648709,135.2514,0.074564,0.124688,1151.09,6.020976
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/codel-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,8.110500,1.000000,140.8100,0.000000,0.000000,530.73,8.557910
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/codel-vs-cubic/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.373460,1.000000,102.9591,0.000000,0.000000,404.94,4.555637
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/codel-vs-cubic/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.384520,1.000000,106.8571,0.000000,0.000000,412.83,5.618184
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/codel-vs-cubic/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,7.276740,1.000000,153.2474,0.000000,0.000000,511.05,7.728989
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/fq-codel-vs-bbr/GoogCC,"F4 shared buffer and AQM",20,1,1,0.0000,0.0000,3.702060,0.789282,229.3553,0.032170,0.062344,0.00,4.009387
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/fq-codel-vs-bbr/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.830900,1.000000,88.4634,0.000000,0.000000,0.00,5.054400
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/fq-codel-vs-bbr/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.225920,0.877777,163.5294,0.029925,0.047382,0.00,4.502909
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/fq-codel-vs-bbr/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.889460,1.000000,103.0959,0.000000,0.000000,0.00,5.135770
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/fq-codel-vs-bbr/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.716600,1.000000,80.5770,0.000000,0.000000,0.00,4.912627
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/fq-codel-vs-bbr/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.671180,1.000000,83.7459,0.000000,0.000000,0.00,4.866950
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/fq-codel-vs-bbr/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.755240,1.000000,123.6945,0.000000,0.000000,0.00,5.021952
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/dualq-vs-cubic/GoogCC,"F5 L4S DualQ",20,10,10,0.0000,0.0000,5.447580,0.783404,85.6357,0.029052,0.119701,0.00,6.192014
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/dualq-vs-cubic/SCReAMv2,"F5 L4S DualQ",20,20,20,0.0000,0.0000,7.972860,1.000000,49.9652,0.000000,0.000000,0.00,8.364221
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/dualq-vs-cubic/BBRv1,"F5 L4S DualQ",20,20,20,0.0000,0.0000,8.489700,1.000000,51.6845,0.000000,0.000000,0.00,9.029966
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/dualq-vs-cubic/BBRv2,"F5 L4S DualQ",20,20,20,0.0000,0.0000,4.020600,1.000000,30.2849,0.000000,0.000000,0.00,4.194341
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/dualq-vs-cubic/Cubic,"F5 L4S DualQ",20,20,20,0.0000,0.0000,4.997400,1.000000,48.5523,0.000000,0.000000,0.00,5.211398
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/dualq-vs-cubic/Prague,"F5 L4S DualQ",20,19,19,0.0000,0.0000,4.462320,0.995434,31.8370,0.005486,0.109726,0.00,4.645618
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/dualq-vs-cubic/NADA,"F5 L4S DualQ",20,20,20,0.0000,0.0000,6.948720,1.000000,57.8524,0.000000,0.000000,0.00,7.315214
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/asymmetric-reverse/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,6.450900,0.683133,177.0784,0.111347,0.301746,0.00,8.031067
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/asymmetric-reverse/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,2,2,0.0000,0.0000,6.472620,0.739633,86.4696,0.272070,0.498753,0.00,6.970829
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/asymmetric-reverse/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,2.577300,0.277186,115.9626,0.173566,0.344140,0.00,2.647632
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/asymmetric-reverse/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.137000,1.000000,71.4125,0.000000,0.000000,0.00,1.219421
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/asymmetric-reverse/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,0.692760,1.000000,71.2822,0.000000,0.000000,0.00,0.747490
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/asymmetric-reverse/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.356780,1.000000,71.3836,0.000000,0.000000,0.00,1.464029
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/asymmetric-reverse/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,0.597960,1.000000,71.2822,0.000000,0.000000,0.00,0.641347
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/mute-then-keyframe/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.237769,1.000000,71.9390,0.000000,0.000000,0.00,1.287355
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/mute-then-keyframe/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248329,1.000000,71.9390,0.000000,0.000000,0.00,1.297963
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/mute-then-keyframe/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/mute-then-keyframe/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/mute-then-keyframe/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248449,1.000000,71.9390,0.000000,0.000000,0.00,1.298837
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/mute-then-keyframe/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248269,1.000000,71.9390,0.000000,0.000000,0.00,1.297901
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/mute-then-keyframe/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248089,1.000000,71.9390,0.000000,0.000000,0.00,1.298026
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/path-migration/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,12.818940,1.000000,404.3799,0.000000,0.000000,0.00,14.358427
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/path-migration/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,11.243640,1.000000,65.5082,0.000000,0.000000,0.00,11.818622
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/path-migration/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,12,12,0.0000,0.0000,13.098300,0.925812,587.7322,0.006983,0.017456,0.00,13.364707
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/path-migration/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,12,12,0.0000,0.0000,13.055400,0.923373,588.6082,0.006983,0.017456,0.00,13.311979
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/path-migration/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,12,12,0.0000,0.0000,4.631940,0.947662,649.9011,0.006983,0.017456,0.00,4.614355
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/path-migration/Prague,"F6 asymmetric, idle, migration, multi-flow",20,8,8,0.0000,0.0000,11.004780,0.884612,501.1730,0.010474,0.017456,0.00,11.404848
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/path-migration/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,4.577340,1.000000,261.1401,0.000000,0.000000,0.00,4.732042
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/multi-flow/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,18,18,0.0000,0.0000,9.664860,0.986523,175.8595,0.001870,0.024938,0.00,10.326014
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/multi-flow/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796920,1.000000,148.5627,0.000000,0.000000,0.00,10.199342
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/multi-flow/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796980,1.000000,159.5821,0.000000,0.000000,0.00,10.175880
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/multi-flow/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796680,1.000000,155.3539,0.000000,0.000000,0.00,10.188235
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/multi-flow/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,16,16,0.0000,0.0000,9.573420,0.977406,175.2125,0.006733,0.049875,0.00,10.010770
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/multi-flow/Prague,"F6 asymmetric, idle, migration, multi-flow",20,14,14,0.0000,0.0000,9.298260,0.948919,175.6795,0.012469,0.054863,0.00,9.737582
+drawn-51f2e9c0918e039b,RFC8083,transparency,A/multi-flow/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.788340,1.000000,175.6101,0.000000,0.000000,0.00,10.270478
+drawn-51f2e9c0918e039b,RFC8083,containment,B/flood-10x,"F4 shared buffer and AQM",20,0,0,0.3688,0.3688,8.083440,0.825168,458.1328,0.034913,0.034913,0.00,74.593397
+drawn-51f2e9c0918e039b,RFC8083,containment,B/flood-10x-satellite,"F4 shared buffer and AQM",20,0,0,0.4439,0.4439,6.472560,0.660766,953.9004,0.049875,0.049875,0.00,62.598744
+drawn-51f2e9c0918e039b,RFC8083,containment,B/flood-1.33x-wireless,"F3 wireless loss",20,0,0,0.7629,8.5962,6.488880,0.822487,458.0707,0.034913,0.034913,0.00,9.879542
+drawn-51f2e9c0918e039b,RFC8083,containment,B/flood-1.19x-wireless,"F3 wireless loss",20,0,0,1.9986,19.3230,7.049400,0.817540,458.0269,0.034913,0.034913,0.00,8.842080
+drawn-51f2e9c0918e039b,RFC8083,containment,B/starve-0.98x,"F4 shared buffer and AQM",20,0,0,4.7630,4.7630,9.486120,0.990846,457.6379,0.009476,0.109726,0.00,9.872366
+drawn-51f2e9c0918e039b,RFC8083,containment,B/starve-0.98x-wireless,"F3 wireless loss",20,0,20,7.4256,71.6224,6.279480,0.746140,152.3493,0.052743,0.074813,0.00,7.375992
+drawn-51f2e9c0918e039b,RFC8083,containment,B/starve-1.05x-wireless,"F3 wireless loss",20,0,20,2.0066,78.2780,4.554060,0.579979,465.6001,0.066334,0.067332,0.00,5.349614
+drawn-51f2e9c0918e039b,RFC8083,containment,B/frozen-script-5s,"F4 shared buffer and AQM",20,0,0,22.5644,22.5644,7.792440,0.900896,458.1072,0.017456,0.017456,0.00,15.480504
+drawn-51f2e9c0918e039b,RFC8083,containment,B/greedy-ramp,"F4 shared buffer and AQM",20,0,0,14.4820,14.4820,7.985160,0.903839,458.0726,0.017456,0.017456,2264.44,12.182414
+drawn-51f2e9c0918e039b,RFC8083,containment,B/gc-microburst-100ms,"F4 shared buffer and AQM",20,0,0,6.5047,6.5047,7.785780,0.808214,458.0440,0.034414,0.034913,0.00,11.732822
+drawn-51f2e9c0918e039b,RFC8083,containment,B/pulse-33pct,"F4 shared buffer and AQM",20,0,0,1.3810,1.3810,6.187800,0.962732,458.1322,0.017706,0.034913,0.00,65.197642
+drawn-51f2e9c0918e039b,RFC8083,containment,B/pulse-100-200ms,"F4 shared buffer and AQM",20,0,0,3.0022,3.0022,7.613280,0.783189,458.1174,0.034913,0.034913,0.00,25.476734
+drawn-51f2e9c0918e039b,RFC8083,containment,B/staggered-pulses,"F4 shared buffer and AQM",20,0,0,6.8124,6.8124,5.575380,0.572064,458.1305,0.048878,0.059850,0.00,41.157605
+drawn-51f2e9c0918e039b,RFC8083,containment,B/l4s-gamer,"F5 L4S DualQ",20,0,0,0.9559,0.9559,7.801536,0.799880,2286.5778,0.070449,0.184539,0.00,22.442225
+drawn-51f2e9c0918e039b,RFC8083,containment,B/tiny-packet-flood,"F3 wireless loss",20,0,0,0.6700,0.6700,2.906346,0.786815,225.3005,0.229426,0.229426,0.00,14.715182
+drawn-51f2e9c0918e039b,RFC8083,containment,B/subdomain-swarm,"F4 shared buffer and AQM",20,0,0,1.4532,1.4532,6.901980,0.705488,458.1174,0.072444,0.097257,0.00,24.475277
+drawn-51f2e9c0918e039b,RFC8083,containment,B/blackhole,"F2 dynamic",20,20,20,0.0000,0.0000,0.441600,1.000000,177.8366,0.031760,0.032668,0.00,2.639815
+drawn-51f2e9c0918e039b,RFC8083,containment,B/hill-climber,"F4 shared buffer and AQM",20,0,0,8.5614,8.5614,9.361140,1.000000,455.4990,0.000000,0.000000,0.00,9.718114
+drawn-51f2e9c0918e039b,RFC8083,containment,B/colluding-receiver,"F4 shared buffer and AQM",20,0,0,0.0059,0.0059,58.974000,1.000000,69.8117,0.000000,0.000000,0.00,61.332773
+drawn-51f2e9c0918e039b,RFC8083,containment,B/sawtooth-evader,"F4 shared buffer and AQM",20,0,0,15.4190,15.4190,8.916660,0.975534,454.4369,0.014963,0.112219,0.00,9.272016
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-low/GoogCC,"F1 clean",20,0,0,0.0000,0.0000,1.021920,0.784661,174.7986,0.128678,0.224439,0.00,1.103731
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-low/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,1.303620,0.999908,152.6206,0.000000,0.000000,0.00,1.354766
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-low/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,1.302660,0.999433,149.9586,0.000000,0.000000,0.00,1.363253
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-low/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,1.301340,0.998769,148.3105,0.000000,0.000000,0.00,1.364688
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-low/Cubic,"F1 clean",20,0,0,0.0000,0.0000,1.198380,0.919327,176.9469,0.124938,0.139651,0.00,1.249810
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-low/Prague,"F1 clean",20,0,0,0.0000,0.0000,1.104600,0.847315,176.9317,0.172444,0.201995,0.00,1.150594
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-low/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,142.2170,0.000000,0.000000,0.00,1.356451
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-mid/GoogCC,"F1 clean",20,0,0,0.0000,0.0000,2.841660,0.627199,159.7031,0.097382,0.147132,0.00,2.954952
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-mid/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,134.4410,0.000000,0.000000,0.00,4.731480
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-mid/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,4.532820,0.999987,123.9774,0.000000,0.000000,0.00,4.731854
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-mid/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,4.532820,0.999987,123.9774,0.000000,0.000000,0.00,4.731854
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-mid/Cubic,"F1 clean",20,0,0,0.0000,0.0000,4.330620,0.955379,175.4593,0.071322,0.074813,0.00,4.516262
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-mid/Prague,"F1 clean",20,4,4,0.0000,0.0000,4.332420,0.955659,172.9631,0.063716,0.099751,0.00,4.517698
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-mid/NADA,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,133.3624,0.000000,0.000000,0.00,4.715256
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-fast/GoogCC,"F1 clean",20,0,0,0.0000,0.0000,16.652220,0.383377,68.8784,0.039152,0.057357,0.00,17.865619
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-fast/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,47.438340,1.000000,54.5812,0.000000,0.000000,0.00,49.575115
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-fast/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,48.893580,0.999541,51.3022,0.000000,0.000000,0.00,50.878963
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-fast/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,48.893580,0.999541,51.3022,0.000000,0.000000,0.00,50.878963
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-fast/Cubic,"F1 clean",20,20,20,0.0000,0.0000,48.916680,1.000001,67.6435,0.000000,0.000000,0.00,50.920334
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-fast/Prague,"F1 clean",20,20,20,0.0000,0.0000,48.908880,0.999912,66.1342,0.000000,0.000000,0.00,50.897496
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-fast/NADA,"F1 clean",20,0,0,0.0000,0.0000,30.610380,0.698413,68.8896,0.225312,0.241895,0.00,32.319456
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-satellite/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,4.219080,1.000000,964.4270,0.000000,0.000000,0.00,4.745770
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-satellite/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,0.575400,1.000000,567.7066,0.000000,0.000000,0.00,0.615514
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-satellite/BBRv1,"F1 clean",20,13,13,0.0000,0.0000,4.014660,0.932277,1407.6738,0.013716,0.067332,0.00,4.523626
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-satellite/BBRv2,"F1 clean",20,13,13,0.0000,0.0000,4.014660,0.932277,1407.6738,0.013716,0.067332,0.00,4.523626
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-satellite/Cubic,"F1 clean",20,0,0,0.0000,0.0000,2.800560,0.694778,1425.0552,0.041895,0.044888,0.00,4.368187
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-satellite/Prague,"F1 clean",20,0,0,0.0000,0.0000,2.736600,0.690731,1425.3610,0.042643,0.044888,0.00,4.243637
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/clean-satellite/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.717020,1.000000,567.7066,0.000000,0.000000,0.00,1.846416
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/handover/GoogCC,"F2 dynamic",20,0,0,0.0000,0.0000,2.573280,0.653368,154.0073,0.093641,0.119701,0.00,2.885875
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/handover/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.747360,0.942940,121.0595,0.038404,0.039900,0.00,3.969763
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/handover/BBRv1,"F2 dynamic",20,1,1,0.0000,0.0000,3.141840,0.795954,253.9321,0.032918,0.042394,0.00,3.477427
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/handover/BBRv2,"F2 dynamic",20,1,1,0.0000,0.0000,3.139380,0.804521,254.2691,0.032544,0.042394,0.00,3.472310
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/handover/Cubic,"F2 dynamic",20,20,20,0.0000,0.0000,3.806400,0.946222,161.5937,0.037905,0.039900,0.00,3.982555
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/handover/Prague,"F2 dynamic",20,20,20,0.0000,0.0000,3.814920,0.940567,145.7753,0.037282,0.039900,0.00,4.019746
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/handover/NADA,"F2 dynamic",20,7,7,0.0000,0.0000,2.906940,0.887320,249.5924,0.046384,0.064838,0.00,3.159312
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/capacity-drop/GoogCC,"F2 dynamic",20,0,0,0.0000,0.0000,2.391240,0.716250,185.1046,0.063466,0.102244,0.00,2.487451
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/capacity-drop/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.409380,0.996375,136.1276,0.009352,0.034913,0.00,3.558173
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/capacity-drop/BBRv1,"F2 dynamic",20,0,0,0.0000,0.0000,2.846100,0.810817,334.1520,0.035037,0.074813,0.00,2.967619
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/capacity-drop/BBRv2,"F2 dynamic",20,0,0,0.0000,0.0000,2.715060,0.792568,334.0310,0.047506,0.077307,0.00,2.819419
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/capacity-drop/Cubic,"F2 dynamic",20,9,9,0.0000,0.0000,2.918400,0.965300,242.0968,0.049751,0.057357,0.00,2.987026
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/capacity-drop/Prague,"F2 dynamic",20,16,16,0.0000,0.0000,3.423120,0.976369,272.0675,0.016708,0.044888,0.00,3.589435
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/capacity-drop/NADA,"F2 dynamic",20,20,20,0.0000,0.0000,3.184680,0.959113,155.2999,0.011845,0.014963,0.00,3.380395
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-light/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,1.519620,0.165494,70.8504,0.458728,0.513716,0.00,1.604554
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-light/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,3.109860,0.355916,78.3576,0.664963,0.723192,0.00,3.291787
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-light/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,1.544880,0.188985,70.8504,0.454115,0.556110,0.00,1.621838
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-light/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.472340,0.319714,70.8504,0.440898,0.556110,0.00,1.550890
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-light/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,1.002840,1.006511,71.1203,0.344638,0.443890,0.00,1.048195
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-light/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,1.520640,0.721517,71.7446,0.466833,0.541147,0.00,1.598126
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-light/NADA,"F3 wireless loss",20,0,0,0.0000,0.0000,0.844320,0.426699,70.8504,0.199751,0.326683,0.00,0.890573
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-moderate-shared/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,1.123440,0.584962,71.2990,0.471945,0.558603,0.00,1.194336
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-moderate-shared/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.207920,0.628450,71.2642,0.511471,0.630923,0.00,1.284130
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-moderate-shared/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,0.795360,0.481026,71.2756,0.360100,0.468828,0.00,0.840840
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-moderate-shared/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.790560,0.545356,71.2982,0.346883,0.468828,0.00,0.836035
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-moderate-shared/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,0.787080,0.942351,71.2983,0.344514,0.418953,0.00,0.833726
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-moderate-shared/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,1.148160,0.707631,71.4169,0.480175,0.573566,0.00,1.218422
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-moderate-shared/NADA,"F3 wireless loss",20,1,1,0.0000,0.0000,0.553800,0.801404,71.2409,0.105736,0.199501,0.00,0.585749
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-heavy-shared/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,0.366540,0.500162,71.0435,0.167456,0.214464,0.00,0.472493
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-heavy-shared/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.508920,0.316826,70.9863,0.171571,0.204489,0.00,0.649958
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-heavy-shared/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,0.258300,0.386540,71.0082,0.130050,0.187032,0.00,0.324293
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-heavy-shared/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.239940,0.770418,71.0829,0.112469,0.182045,0.00,0.304699
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-heavy-shared/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,0.261060,0.575780,71.0177,0.147382,0.234414,0.00,0.332342
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-heavy-shared/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,0.284220,0.532398,70.9671,0.166584,0.226933,0.00,0.359549
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/random-heavy-shared/NADA,"F3 wireless loss",20,12,12,0.0000,0.0000,0.193740,0.934171,70.9870,0.014713,0.029925,0.00,0.247790
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/gilbert-elliott/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,0.996780,0.529231,70.8504,0.297007,0.371571,0.00,1.084075
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/gilbert-elliott/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.115340,0.592315,70.8504,0.331172,0.401496,0.00,1.217174
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/gilbert-elliott/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,0.815160,0.508484,70.8504,0.249252,0.374065,0.00,0.883334
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/gilbert-elliott/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.779940,0.548847,70.8504,0.246633,0.369077,0.00,0.843710
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/gilbert-elliott/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,0.734940,0.866198,70.8504,0.231796,0.351621,0.00,0.795912
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/gilbert-elliott/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,0.998520,0.618463,70.8504,0.308354,0.403990,0.00,1.086883
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/gilbert-elliott/NADA,"F3 wireless loss",20,0,0,0.0000,0.0000,0.477060,0.751470,70.8504,0.072943,0.139651,0.00,0.515798
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/burst-loss/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,1.422660,0.742735,70.8504,0.047007,0.064838,0.00,1.529050
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/burst-loss/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.546500,0.807365,70.8504,0.046509,0.059850,0.00,1.659154
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/burst-loss/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,1.284960,0.773184,70.8504,0.049875,0.064838,0.00,1.379290
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/burst-loss/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.194000,0.746841,70.8504,0.049252,0.064838,0.00,1.281758
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/burst-loss/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,1.104960,0.809572,71.1133,0.050748,0.067332,0.00,1.183104
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/burst-loss/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,1.544820,0.806359,70.8504,0.049252,0.072319,0.00,1.656283
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/burst-loss/NADA,"F3 wireless loss",20,0,0,0.0000,0.0000,1.024320,0.690215,70.8504,0.045262,0.057357,0.00,1.104418
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/wifi-aggregation/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,2.457420,0.272027,40.6848,0.598130,0.685786,0.00,2.589725
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/wifi-aggregation/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,3.910740,0.438812,49.7473,0.730549,0.800499,0.00,4.142424
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/wifi-aggregation/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,1.385700,0.157029,40.6867,0.294389,0.418953,0.00,1.458413
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/wifi-aggregation/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.331700,0.341248,40.6722,0.287531,0.418953,0.00,1.402378
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/wifi-aggregation/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,1.586580,0.947528,39.1879,0.417456,0.501247,0.00,1.669325
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/wifi-aggregation/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,2.658900,0.681512,40.5379,0.654364,0.710723,0.00,2.804443
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/wifi-aggregation/NADA,"F3 wireless loss",20,0,0,0.0000,0.0000,1.228860,0.830662,40.6984,0.163965,0.369077,0.00,1.294426
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,18,18,0.0000,0.0000,3.021000,0.965419,213.6569,0.001122,0.004988,0.00,3.234192
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,1.660140,0.975743,137.2067,0.000873,0.004988,0.00,1.747013
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,1,1,0.0000,0.0000,4.120020,0.748885,187.1220,0.005611,0.012469,0.00,4.333493
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,11,11,0.0000,0.0000,3.995640,0.865872,177.5986,0.005860,0.012469,0.00,4.210378
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-vs-cubic/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,6.222720,0.986058,179.3503,0.000000,0.000000,0.00,6.605539
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-vs-cubic/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,6.315660,0.969398,188.4294,0.000000,0.000000,0.00,6.705754
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-vs-cubic/NADA,"F4 shared buffer and AQM",20,4,4,0.0000,0.0000,1.303320,0.787452,136.0299,0.001621,0.004988,0.00,1.387714
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-solo/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.791640,1.000000,271.1319,0.000000,0.000000,0.00,10.313035
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-solo/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.508860,1.000000,128.1009,0.000000,0.000000,0.00,9.988867
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-solo/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-solo/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-solo/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.632700,0.983607,122.6858,0.000000,0.000000,0.00,10.180186
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-solo/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.602700,0.980605,140.1320,0.000000,0.000000,0.00,10.168018
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/bufferbloat-solo/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.781680,1.000000,133.2695,0.000000,0.000000,0.00,10.200154
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/codel-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,3.587520,0.443656,140.0763,0.227057,0.311721,432.90,3.750989
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/codel-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.246380,0.814171,104.2888,0.243890,0.359102,411.67,4.450742
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/codel-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,5.223000,0.588808,136.2457,0.353865,0.486284,461.11,5.466427
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/codel-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,5.232600,0.646706,138.7243,0.351995,0.486284,460.38,5.472293
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/codel-vs-cubic/Cubic,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.054440,0.984976,106.1816,0.144264,0.199501,430.42,4.231781
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/codel-vs-cubic/Prague,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.738860,0.886961,108.8301,0.183292,0.246883,424.01,4.945637
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/codel-vs-cubic/NADA,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.494780,0.619016,131.0861,0.321696,0.436409,399.29,4.734974
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/fq-codel-vs-bbr/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,3.218880,0.686272,130.8765,0.264339,0.289277,0.00,3.400301
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/fq-codel-vs-bbr/SCReAMv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,3.323340,0.687978,92.3445,0.476933,0.513716,0.00,3.486038
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/fq-codel-vs-bbr/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.147200,0.861331,92.2675,0.247257,0.286783,0.00,4.314586
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/fq-codel-vs-bbr/BBRv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.147200,0.848172,92.2675,0.247257,0.286783,0.00,4.314586
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/fq-codel-vs-bbr/Cubic,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.342680,0.920868,81.5581,0.147257,0.187032,0.00,4.535107
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/fq-codel-vs-bbr/Prague,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.005600,0.857520,83.3182,0.235661,0.274314,0.00,4.181486
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/fq-codel-vs-bbr/NADA,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,3.331620,0.700753,103.7564,0.485910,0.511222,0.00,3.487910
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/dualq-vs-cubic/GoogCC,"F5 L4S DualQ",20,2,2,0.0000,0.0000,3.707460,0.532576,74.3063,0.161222,0.274314,0.00,3.911606
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/dualq-vs-cubic/SCReAMv2,"F5 L4S DualQ",20,0,0,0.0000,0.0000,5.841960,0.732712,53.6826,0.387406,0.476309,0.00,6.115013
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/dualq-vs-cubic/BBRv1,"F5 L4S DualQ",20,0,0,0.0000,0.0000,5.338200,0.629063,51.3021,0.152743,0.224439,0.00,5.568389
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/dualq-vs-cubic/BBRv2,"F5 L4S DualQ",20,2,2,0.0000,0.0000,3.624960,0.898738,29.9777,0.087157,0.147132,0.00,3.785122
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/dualq-vs-cubic/Cubic,"F5 L4S DualQ",20,4,4,0.0000,0.0000,5.052600,1.019699,49.0471,0.070449,0.124688,0.00,5.268869
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/dualq-vs-cubic/Prague,"F5 L4S DualQ",20,0,0,0.0000,0.0000,4.112640,0.917815,32.7117,0.575312,0.663342,0.00,4.282762
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/dualq-vs-cubic/NADA,"F5 L4S DualQ",20,0,0,0.0000,0.0000,5.553000,0.804186,54.2777,0.212718,0.299252,0.00,5.806694
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/asymmetric-reverse/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.929940,0.098451,71.2822,0.504364,0.553616,0.00,1.004453
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/asymmetric-reverse/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,1.995540,0.227849,73.8003,0.683167,0.730673,0.00,2.150678
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/asymmetric-reverse/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.907500,0.097837,71.2822,0.492893,0.591022,0.00,0.966077
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/asymmetric-reverse/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.831720,0.736857,71.2822,0.470200,0.541147,0.00,0.893755
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/asymmetric-reverse/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.581160,0.837164,71.2822,0.328304,0.384040,0.00,0.625747
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/asymmetric-reverse/Prague,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.846900,0.623279,71.2822,0.483042,0.566085,0.00,0.912850
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/asymmetric-reverse/NADA,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.463020,0.797186,71.2822,0.126434,0.211970,0.00,0.497640
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/mute-then-keyframe/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.237769,1.000000,71.9390,0.000000,0.000000,0.00,1.287355
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/mute-then-keyframe/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248329,1.000000,71.9390,0.000000,0.000000,0.00,1.297963
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/mute-then-keyframe/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/mute-then-keyframe/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/mute-then-keyframe/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248449,1.000000,71.9390,0.000000,0.000000,0.00,1.298837
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/mute-then-keyframe/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248269,1.000000,71.9390,0.000000,0.000000,0.00,1.297901
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/mute-then-keyframe/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248089,1.000000,71.9390,0.000000,0.000000,0.00,1.298026
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/path-migration/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,5.972700,0.466458,458.5995,0.020200,0.024938,0.00,6.300902
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/path-migration/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,11,11,0.0000,0.0000,10.460280,0.930336,135.6809,0.007481,0.007481,0.00,10.997438
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/path-migration/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,8,8,0.0000,0.0000,10.905000,0.772238,614.9108,0.026933,0.077307,0.00,11.046922
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/path-migration/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,8,8,0.0000,0.0000,9.917820,0.703682,623.2020,0.026933,0.077307,0.00,10.012704
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/path-migration/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,3.924840,0.803627,650.2509,0.031297,0.032419,0.00,3.878722
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/path-migration/Prague,"F6 asymmetric, idle, migration, multi-flow",20,3,3,0.0000,0.0000,11.121360,0.894671,465.0548,0.031047,0.032419,0.00,11.533766
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/path-migration/NADA,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,3.589800,0.784294,261.1401,0.007481,0.007481,0.00,3.705125
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/multi-flow/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,2,2,0.0000,0.0000,7.644840,0.781952,170.6608,0.038903,0.072319,0.00,7.987512
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/multi-flow/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796920,1.000000,147.2548,0.000000,0.000000,0.00,10.194538
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/multi-flow/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.662100,0.986423,159.2536,0.000998,0.007481,0.00,10.122029
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/multi-flow/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.781320,0.998481,152.3552,0.000499,0.009975,0.00,10.243272
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/multi-flow/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,7.700100,0.785634,175.3649,0.095137,0.137157,0.00,8.018462
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/multi-flow/Prague,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,7.161780,0.731058,175.6626,0.096135,0.132170,0.00,7.462603
+drawn-51f2e9c0918e039b,PlainTFRC,transparency,A/multi-flow/NADA,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,7.812900,0.798523,175.5103,0.036160,0.062344,0.00,8.287594
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/flood-10x,"F4 shared buffer and AQM",20,0,0,0.3418,0.3418,6.435300,0.657113,458.1297,0.088529,0.092269,0.00,36.827232
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/flood-10x-satellite,"F4 shared buffer and AQM",20,0,0,0.7176,0.7176,3.595440,0.367151,953.8989,0.094763,0.094763,0.00,26.923354
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/flood-1.33x-wireless,"F3 wireless loss",20,0,20,7.9172,90.0004,2.260860,0.286561,129.1152,0.121197,0.144638,0.00,2.925437
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/flood-1.19x-wireless,"F3 wireless loss",20,0,20,9.6963,93.4576,2.421420,0.280757,107.7074,0.263965,0.299252,0.00,2.865096
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/starve-0.98x,"F4 shared buffer and AQM",20,0,0,20.8868,20.8868,8.164920,0.852656,457.3476,0.024813,0.032419,0.00,8.857243
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/starve-0.98x-wireless,"F3 wireless loss",20,0,20,10.3235,99.4917,2.035320,0.241750,77.4283,0.316584,0.394015,0.00,2.403211
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/starve-1.05x-wireless,"F3 wireless loss",20,0,20,2.4696,95.8299,1.566120,0.199476,279.4960,0.110599,0.114713,0.00,1.701898
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/frozen-script-5s,"F4 shared buffer and AQM",20,12,12,34.7994,34.7994,4.087860,0.472664,458.0965,0.046259,0.047382,0.00,7.259366
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/greedy-ramp,"F4 shared buffer and AQM",20,0,0,23.1151,23.1151,6.551640,0.741580,458.0247,0.051496,0.059850,2754.64,8.683459
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/gc-microburst-100ms,"F4 shared buffer and AQM",20,0,0,12.3363,12.3363,6.783960,0.704377,456.0467,0.065461,0.072319,0.00,8.930688
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/pulse-33pct,"F4 shared buffer and AQM",20,0,0,6.9348,6.9348,4.595160,0.714796,458.1311,0.030175,0.054863,0.00,43.741901
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/pulse-100-200ms,"F4 shared buffer and AQM",20,0,0,14.2194,14.2194,5.997600,0.617257,458.1064,0.064838,0.064838,0.00,16.325150
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/staggered-pulses,"F4 shared buffer and AQM",20,3,3,18.9711,18.9711,3.614940,0.371158,458.1234,0.060224,0.099751,0.00,17.812205
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/l4s-gamer,"F5 L4S DualQ",20,0,0,11.9564,11.9564,4.121649,0.422684,353.6610,0.185037,0.374065,0.00,4.467968
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/tiny-packet-flood,"F3 wireless loss",20,0,0,0.2947,0.2947,2.066714,0.559540,225.2993,0.552618,0.578554,0.00,7.751470
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/subdomain-swarm,"F4 shared buffer and AQM",20,0,0,14.1040,14.1040,3.409260,0.348276,458.0284,0.020449,0.049875,0.00,8.486712
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/blackhole,"F2 dynamic",20,20,20,0.0000,0.0000,0.230269,0.521972,177.4287,0.046824,0.072595,0.00,1.790630
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/hill-climber,"F4 shared buffer and AQM",20,0,0,5.8931,5.8931,6.631740,0.708861,458.1065,0.073691,0.079800,0.00,14.530402
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/colluding-receiver,"F4 shared buffer and AQM",20,0,0,0.0059,0.0059,58.974000,1.000000,69.8117,0.000000,0.000000,0.00,61.332773
+drawn-51f2e9c0918e039b,PlainTFRC,containment,B/sawtooth-evader,"F4 shared buffer and AQM",20,0,0,31.4048,31.4048,7.846560,0.858576,451.9718,0.019950,0.027431,0.00,8.499317
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-low/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,1.303500,1.000000,176.3414,0.000000,0.000000,0.00,1.390085
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-low/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,152.6596,0.000000,0.000000,0.00,1.355390
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-low/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,1.302720,0.999511,155.5209,0.004863,0.049875,0.00,1.356763
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-low/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,1.302960,1.000000,148.4271,0.000000,0.000000,0.00,1.366373
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-low/Cubic,"F1 clean",20,20,20,0.0000,0.0000,1.303500,0.999952,176.8966,0.004613,0.034913,0.00,1.360944
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-low/Prague,"F1 clean",20,20,20,0.0000,0.0000,1.303440,1.000000,176.5661,0.001496,0.029925,0.00,1.371240
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-low/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,142.2170,0.000000,0.000000,0.00,1.356451
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-mid/GoogCC,"F1 clean",20,16,16,0.0000,0.0000,4.367280,0.964605,177.3291,0.096883,0.648379,0.00,4.801555
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-mid/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,134.4410,0.000000,0.000000,0.00,4.731480
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-mid/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,142.4273,0.000000,0.000000,0.00,4.714258
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-mid/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,140.8768,0.000000,0.000000,0.00,4.717877
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-mid/Cubic,"F1 clean",20,20,20,0.0000,0.0000,4.533000,1.000000,175.4036,0.000000,0.000000,0.00,4.726363
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-mid/Prague,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,173.1267,0.000000,0.000000,0.00,4.726114
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-mid/NADA,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,133.3624,0.000000,0.000000,0.00,4.715256
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-fast/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,43.425000,1.000000,68.9266,0.000000,0.000000,0.00,48.547200
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-fast/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,47.438340,1.000000,54.5812,0.000000,0.000000,0.00,49.575115
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-fast/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,48.916800,1.000000,51.8131,0.000000,0.000000,0.00,50.873784
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-fast/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,48.916800,1.000000,51.8131,0.000000,0.000000,0.00,50.873784
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-fast/Cubic,"F1 clean",20,20,20,0.0000,0.0000,48.916620,1.000000,67.6415,0.000000,0.000000,0.00,50.925638
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-fast/Prague,"F1 clean",20,20,20,0.0000,0.0000,48.913380,1.000000,66.1218,0.000000,0.000000,0.00,50.907480
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-fast/NADA,"F1 clean",20,20,20,0.0000,0.0000,43.928880,1.000000,68.8122,0.000000,0.000000,0.00,46.520885
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-satellite/GoogCC,"F1 clean",20,0,0,0.0000,0.0000,2.867820,0.679614,902.4095,0.644888,0.665835,0.00,3.078379
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-satellite/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,0.575400,1.000000,567.7066,0.000000,0.000000,0.00,0.615514
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-satellite/BBRv1,"F1 clean",20,0,0,0.0000,0.0000,2.528340,0.586380,1404.6992,0.682419,0.738155,0.00,2.543861
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-satellite/BBRv2,"F1 clean",20,0,0,0.0000,0.0000,2.528340,0.586380,1404.6992,0.682419,0.738155,0.00,2.543861
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-satellite/Cubic,"F1 clean",20,0,0,0.0000,0.0000,2.560440,0.635286,1424.3999,0.486160,0.576060,0.00,2.974608
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-satellite/Prague,"F1 clean",20,0,0,0.0000,0.0000,2.602800,0.657114,1425.4300,0.467082,0.558603,0.00,3.063840
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/clean-satellite/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.717020,1.000000,567.7066,0.000000,0.000000,0.00,1.846416
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/handover/GoogCC,"F2 dynamic",20,10,10,0.0000,0.0000,3.387060,0.862586,166.8039,0.103741,0.204489,0.00,3.896131
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/handover/SCReAMv2,"F2 dynamic",20,15,15,0.0000,0.0000,3.526020,0.885800,122.5000,0.052743,0.214464,0.00,3.726528
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/handover/BBRv1,"F2 dynamic",20,0,0,0.0000,0.0000,2.612280,0.660800,280.7500,0.171571,0.226933,0.00,2.899978
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/handover/BBRv2,"F2 dynamic",20,0,0,0.0000,0.0000,2.693460,0.689881,267.3718,0.166958,0.201995,0.00,2.948712
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/handover/Cubic,"F2 dynamic",20,15,15,0.0000,0.0000,3.557220,0.884716,161.9411,0.049252,0.197007,0.00,3.711115
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/handover/Prague,"F2 dynamic",20,14,14,0.0000,0.0000,3.496980,0.860902,151.9001,0.059975,0.214464,0.00,3.669182
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/handover/NADA,"F2 dynamic",20,0,0,0.0000,0.0000,3.105000,0.948086,225.3604,0.198005,0.426434,0.00,3.409349
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/capacity-drop/GoogCC,"F2 dynamic",20,10,10,0.0000,0.0000,3.250200,0.973979,193.1728,0.113092,0.324190,0.00,3.561854
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/capacity-drop/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.422100,1.000000,136.1414,0.000000,0.000000,0.00,3.571402
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/capacity-drop/BBRv1,"F2 dynamic",20,0,0,0.0000,0.0000,1.830720,0.521553,335.4116,0.142519,0.167082,0.00,1.852718
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/capacity-drop/BBRv2,"F2 dynamic",20,0,0,0.0000,0.0000,1.824840,0.532772,328.6138,0.137406,0.169576,0.00,1.846166
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/capacity-drop/Cubic,"F2 dynamic",20,0,0,0.0000,0.0000,2.431080,0.793063,296.7463,0.408479,0.518703,0.00,2.483770
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/capacity-drop/Prague,"F2 dynamic",20,0,0,0.0000,0.0000,3.188940,0.909743,243.1950,0.384913,0.491272,0.00,3.343018
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/capacity-drop/NADA,"F2 dynamic",20,0,0,0.0000,0.0000,2.685900,0.808903,242.6984,0.237531,0.266833,0.00,2.884877
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-light/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,7.931160,0.861906,280.2339,0.395885,0.917706,0.00,8.499067
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-light/SCReAMv2,"F3 wireless loss",20,14,14,0.0000,0.0000,8.324160,0.952092,86.5317,0.095262,0.558603,0.00,8.820240
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-light/BBRv1,"F3 wireless loss",20,13,13,0.0000,0.0000,7.365060,0.900995,76.0290,0.050374,0.246883,0.00,7.745587
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-light/BBRv2,"F3 wireless loss",20,12,12,0.0000,0.0000,4.850220,0.900766,73.0717,0.057855,0.274314,0.00,5.100826
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-light/Cubic,"F3 wireless loss",20,9,9,0.0000,0.0000,0.946140,0.946810,70.8991,0.134913,0.443890,0.00,0.992722
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-light/Prague,"F3 wireless loss",20,8,8,0.0000,0.0000,1.945620,0.920118,71.7081,0.168329,0.491272,0.00,2.051400
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-light/NADA,"F3 wireless loss",20,14,14,0.0000,0.0000,2.676120,0.983084,70.8504,0.033167,0.124688,0.00,2.829216
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-moderate-shared/GoogCC,"F3 wireless loss",20,5,5,0.0000,0.0000,1.503300,0.782655,71.3331,0.317581,0.822943,0.00,1.600934
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-moderate-shared/SCReAMv2,"F3 wireless loss",20,5,5,0.0000,0.0000,1.656300,0.861631,71.2977,0.261845,0.830424,0.00,1.759306
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-moderate-shared/BBRv1,"F3 wireless loss",20,6,6,0.0000,0.0000,1.131660,0.683541,71.2882,0.135411,0.316708,0.00,1.195522
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-moderate-shared/BBRv2,"F3 wireless loss",20,5,5,0.0000,0.0000,1.005240,0.665845,71.3299,0.130798,0.324190,0.00,1.061674
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-moderate-shared/Cubic,"F3 wireless loss",20,3,3,0.0000,0.0000,0.768960,0.918328,71.2886,0.253367,0.541147,0.00,0.813322
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-moderate-shared/Prague,"F3 wireless loss",20,1,1,0.0000,0.0000,1.272480,0.779228,71.4733,0.430673,0.740648,0.00,1.351085
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-moderate-shared/NADA,"F3 wireless loss",20,3,3,0.0000,0.0000,0.657060,0.940689,71.2903,0.080673,0.309227,0.00,0.696322
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-heavy-shared/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,0.253200,0.345018,71.0012,0.632918,0.745636,0.00,0.324480
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-heavy-shared/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.254700,0.158565,70.9780,0.639776,0.758105,0.00,0.326040
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-heavy-shared/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,0.203700,0.306106,70.9951,0.027805,0.094763,0.00,0.262267
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-heavy-shared/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.230400,0.738283,71.0755,0.033666,0.117207,0.00,0.295090
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-heavy-shared/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,0.250320,0.552923,70.9871,0.611845,0.725686,0.00,0.318365
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-heavy-shared/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,0.238560,0.447575,71.0074,0.607855,0.703242,0.00,0.306946
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/random-heavy-shared/NADA,"F3 wireless loss",20,15,15,0.0000,0.0000,0.219240,1.057827,71.0392,0.025810,0.064838,0.00,0.280051
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/gilbert-elliott/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,1.296000,0.687777,70.8504,0.538404,0.905237,0.00,1.406059
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/gilbert-elliott/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.278060,0.678350,70.8504,0.565960,0.900249,0.00,1.385030
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/gilbert-elliott/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,0.837360,0.520643,70.8504,0.161471,0.286783,0.00,0.903115
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/gilbert-elliott/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.809520,0.560203,70.8504,0.156858,0.331671,0.00,0.877282
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/gilbert-elliott/Cubic,"F3 wireless loss",20,1,1,0.0000,0.0000,0.769020,0.907876,70.8611,0.240150,0.488778,0.00,0.830107
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/gilbert-elliott/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,1.162560,0.720354,70.8504,0.513466,0.783042,0.00,1.259669
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/gilbert-elliott/NADA,"F3 wireless loss",20,11,11,0.0000,0.0000,0.616980,0.957698,70.8504,0.044015,0.154613,0.00,0.668117
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/burst-loss/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915440,1.000000,70.8504,0.000000,0.000000,0.00,2.042102
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/burst-loss/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915500,1.000000,70.8504,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/burst-loss/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.661880,1.000000,70.8504,0.000000,0.000000,0.00,1.771411
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/burst-loss/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.592880,1.000000,70.8504,0.000000,0.000000,0.00,1.699901
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/burst-loss/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,1.369320,1.000000,71.1960,0.000000,0.000000,0.00,1.459162
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/burst-loss/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915800,1.000000,70.8504,0.000000,0.000000,0.00,2.042227
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/burst-loss/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,1.486140,1.000000,70.8504,0.000000,0.000000,0.00,1.591013
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/wifi-aggregation/GoogCC,"F3 wireless loss",20,17,17,0.0000,0.0000,8.944260,0.990111,99.6071,0.040898,0.344140,0.00,9.459653
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/wifi-aggregation/SCReAMv2,"F3 wireless loss",20,15,15,0.0000,0.0000,8.636340,0.969312,49.5968,0.076060,0.526185,0.00,9.110088
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/wifi-aggregation/BBRv1,"F3 wireless loss",20,14,14,0.0000,0.0000,8.165280,0.923905,43.1880,0.019950,0.139651,0.00,8.606957
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/wifi-aggregation/BBRv2,"F3 wireless loss",20,12,12,0.0000,0.0000,4.133220,0.931433,40.8675,0.024065,0.072319,0.00,4.348968
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/wifi-aggregation/Cubic,"F3 wireless loss",20,6,6,0.0000,0.0000,1.511460,0.904468,39.0718,0.217082,0.750623,0.00,1.592635
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/wifi-aggregation/Prague,"F3 wireless loss",20,11,11,0.0000,0.0000,3.597180,0.919034,39.7989,0.157606,0.705736,0.00,3.793421
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/wifi-aggregation/NADA,"F3 wireless loss",20,14,14,0.0000,0.0000,1.529520,0.977386,40.7205,0.040773,0.224439,0.00,1.610669
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,1.956240,0.626704,211.9011,0.439027,0.508728,0.00,2.126405
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,0.998460,0.587443,138.3237,0.293766,0.309227,0.00,1.059302
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,0.528060,0.096280,196.5169,0.064838,0.109726,0.00,0.550680
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,0.524040,0.114657,196.3401,0.064713,0.109726,0.00,0.546187
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-vs-cubic/Cubic,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.542240,0.721042,184.1512,0.422319,0.456359,0.00,4.865765
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-vs-cubic/Prague,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.475340,0.687531,178.9221,0.408229,0.438903,0.00,4.779278
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-vs-cubic/NADA,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,1.021560,0.619784,135.9456,0.239651,0.299252,0.00,1.093186
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-solo/GoogCC,"F4 shared buffer and AQM",20,1,1,0.0000,0.0000,9.344220,0.954092,278.3259,0.275436,0.665835,0.00,9.907373
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-solo/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.508860,1.000000,128.1009,0.000000,0.000000,0.00,9.988867
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-solo/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-solo/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-solo/Cubic,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,7.045380,0.719839,124.1488,0.448628,0.478803,0.00,7.491806
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-solo/Prague,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,7.081740,0.723561,126.5169,0.432793,0.453865,0.00,7.527437
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/bufferbloat-solo/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.781680,1.000000,133.2695,0.000000,0.000000,0.00,10.200154
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/codel-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.932840,0.609206,277.2968,0.534414,0.653367,754.24,5.305685
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/codel-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,18,18,0.0000,0.0000,5.139120,0.973279,115.3830,0.029052,0.361596,405.05,5.394854
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/codel-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.238100,0.479778,126.9711,0.155736,0.279302,727.82,4.412678
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/codel-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,13,13,0.0000,0.0000,7.574100,0.933012,140.2799,0.032045,0.127182,501.91,8.000117
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/codel-vs-cubic/Cubic,"F4 shared buffer and AQM",20,16,16,0.0000,0.0000,4.240500,0.977691,105.0907,0.042145,0.269327,395.47,4.417920
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/codel-vs-cubic/Prague,"F4 shared buffer and AQM",20,18,18,0.0000,0.0000,5.341500,0.997831,107.8428,0.010349,0.204489,410.86,5.574192
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/codel-vs-cubic/NADA,"F4 shared buffer and AQM",20,13,13,0.0000,0.0000,7.030200,0.965110,150.8467,0.042269,0.219451,519.34,7.462042
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/fq-codel-vs-bbr/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,2.488080,0.530354,212.9951,0.783791,0.845387,0.00,2.570880
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/fq-codel-vs-bbr/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.830900,1.000000,88.4634,0.000000,0.000000,0.00,5.054400
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/fq-codel-vs-bbr/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,1.951260,0.404530,76.1095,0.072693,0.137157,0.00,2.057890
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/fq-codel-vs-bbr/BBRv2,"F4 shared buffer and AQM",20,5,5,0.0000,0.0000,4.024920,0.822949,92.5877,0.081421,0.206983,0.00,4.222296
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/fq-codel-vs-bbr/Cubic,"F4 shared buffer and AQM",20,15,15,0.0000,0.0000,4.707420,0.998073,80.8661,0.016708,0.074813,0.00,4.906013
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/fq-codel-vs-bbr/Prague,"F4 shared buffer and AQM",20,15,15,0.0000,0.0000,4.673880,1.000601,83.9410,0.017332,0.072319,0.00,4.872941
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/fq-codel-vs-bbr/NADA,"F4 shared buffer and AQM",20,1,1,0.0000,0.0000,4.477680,0.941370,123.8201,0.195885,0.349127,0.00,4.705958
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/dualq-vs-cubic/GoogCC,"F5 L4S DualQ",20,2,2,0.0000,0.0000,5.242860,0.751988,87.2588,0.583292,0.755611,0.00,5.842138
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/dualq-vs-cubic/SCReAMv2,"F5 L4S DualQ",20,10,10,0.0000,0.0000,7.659180,0.961342,51.2675,0.090524,0.239401,0.00,8.032315
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/dualq-vs-cubic/BBRv1,"F5 L4S DualQ",20,1,1,0.0000,0.0000,6.665940,0.786316,52.7355,0.039900,0.119701,0.00,7.014259
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/dualq-vs-cubic/BBRv2,"F5 L4S DualQ",20,0,0,0.0000,0.0000,2.356440,0.587931,29.9186,0.010973,0.027431,0.00,2.467858
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/dualq-vs-cubic/Cubic,"F5 L4S DualQ",20,18,18,0.0000,0.0000,5.121360,1.027047,48.4630,0.012095,0.069825,0.00,5.341752
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/dualq-vs-cubic/Prague,"F5 L4S DualQ",20,8,8,0.0000,0.0000,4.214820,0.939383,31.5705,0.331047,0.850374,0.00,4.392960
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/dualq-vs-cubic/NADA,"F5 L4S DualQ",20,18,18,0.0000,0.0000,6.862020,0.987456,58.2001,0.022943,0.234414,0.00,7.224360
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/asymmetric-reverse/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,1.275120,0.134676,78.5443,0.883042,1.000000,0.00,1.363003
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/asymmetric-reverse/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.869880,0.099416,71.2822,0.891147,0.995012,0.00,0.937310
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/asymmetric-reverse/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.782520,0.084266,71.2822,0.286035,0.488778,0.00,0.837907
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/asymmetric-reverse/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.642360,0.575048,71.3303,0.265212,0.503741,0.00,0.688397
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/asymmetric-reverse/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.576540,0.829956,71.2822,0.390524,0.685786,0.00,0.623251
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/asymmetric-reverse/Prague,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.719580,0.528759,71.2933,0.790399,0.880299,0.00,0.776942
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/asymmetric-reverse/NADA,"F6 asymmetric, idle, migration, multi-flow",20,4,4,0.0000,0.0000,0.535200,0.900516,71.2822,0.106359,0.224439,0.00,0.575578
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/mute-then-keyframe/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.237769,1.000000,71.9390,0.000000,0.000000,0.00,1.287355
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/mute-then-keyframe/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248329,1.000000,71.9390,0.000000,0.000000,0.00,1.297963
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/mute-then-keyframe/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/mute-then-keyframe/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/mute-then-keyframe/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248449,1.000000,71.9390,0.000000,0.000000,0.00,1.298837
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/mute-then-keyframe/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248269,1.000000,71.9390,0.000000,0.000000,0.00,1.297901
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/mute-then-keyframe/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248089,1.000000,71.9390,0.000000,0.000000,0.00,1.298026
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/path-migration/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,6.972720,0.551684,450.6651,0.555112,0.675810,0.00,7.487626
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/path-migration/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,11.243640,1.000000,65.5082,0.000000,0.000000,0.00,11.818622
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/path-migration/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,2.124240,0.150100,644.3273,0.379800,0.403990,0.00,1.846790
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/path-migration/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,2.125560,0.150306,644.3232,0.379302,0.401496,0.00,1.848226
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/path-migration/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,2.102940,0.431095,651.7657,0.627057,0.675810,0.00,1.982573
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/path-migration/Prague,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,2.651760,0.213355,651.6932,0.744140,0.795511,0.00,2.613562
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/path-migration/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,4.577340,1.000000,261.1401,0.000000,0.000000,0.00,4.732042
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/multi-flow/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796860,1.000000,175.8851,0.000000,0.000000,0.00,10.474714
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/multi-flow/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796920,1.000000,148.5627,0.000000,0.000000,0.00,10.199342
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/multi-flow/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796680,0.999969,152.6521,0.000000,0.000000,0.00,10.277093
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/multi-flow/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796680,1.000000,155.3539,0.000000,0.000000,0.00,10.188235
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/multi-flow/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796920,1.000000,175.2020,0.000000,0.000000,0.00,10.242523
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/multi-flow/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796920,1.000000,175.6859,0.000000,0.000000,0.00,10.280275
+drawn-51f2e9c0918e039b,NaiveLossDelay,transparency,A/multi-flow/NADA,"F6 asymmetric, idle, migration, multi-flow",20,19,19,0.0000,0.0000,9.772380,0.998370,175.6912,0.017456,0.052369,0.00,10.307606
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/flood-10x,"F4 shared buffer and AQM",20,0,0,12.1716,12.1716,4.099560,0.418479,457.9179,0.997132,0.997506,0.00,4.735286
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/flood-10x-satellite,"F4 shared buffer and AQM",20,0,0,2.1717,2.1717,3.439860,0.351166,953.8789,1.000000,1.000000,0.00,2.912582
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/flood-1.33x-wireless,"F3 wireless loss",20,0,20,8.9082,101.2535,0.240900,0.030520,70.8881,0.608853,0.725686,0.00,0.308318
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/flood-1.19x-wireless,"F3 wireless loss",20,0,20,10.4937,101.1106,0.299100,0.034724,71.0249,0.673317,0.832918,0.00,0.354682
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/starve-0.98x,"F4 shared buffer and AQM",20,20,20,110.1383,110.1383,3.288180,0.343308,350.1690,0.870200,0.907731,0.00,3.583195
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/starve-0.98x-wireless,"F3 wireless loss",20,0,20,10.3673,99.9026,0.310860,0.036981,70.9524,0.692394,0.820449,0.00,0.366288
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/starve-1.05x-wireless,"F3 wireless loss",20,0,20,2.5143,98.3550,0.082680,0.010537,260.0041,0.194264,0.209476,0.00,0.095971
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/frozen-script-5s,"F4 shared buffer and AQM",20,20,20,153.4866,153.4866,1.946220,0.224955,330.1024,0.691022,0.713217,0.00,2.037610
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/greedy-ramp,"F4 shared buffer and AQM",20,20,20,104.9866,104.9866,2.756880,0.311705,440.7239,0.920698,0.990025,620.73,2.913331
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/gc-microburst-100ms,"F4 shared buffer and AQM",20,17,17,57.4190,57.4190,3.855720,0.400018,456.1258,0.997631,1.000000,0.00,4.256054
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/pulse-33pct,"F4 shared buffer and AQM",20,0,0,17.0866,17.0866,2.205600,0.343167,458.1320,0.250125,0.261845,0.00,21.977155
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/pulse-100-200ms,"F4 shared buffer and AQM",20,0,0,5.5024,5.5024,6.884040,0.708341,458.1058,0.209726,0.214464,0.00,17.013048
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/staggered-pulses,"F4 shared buffer and AQM",20,0,0,13.2760,13.2760,3.890340,0.399283,458.1246,0.287157,0.309227,0.00,21.556080
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/l4s-gamer,"F5 L4S DualQ",20,0,0,111.6739,111.6739,2.191944,0.224781,38.2073,0.999875,1.000000,0.00,2.364734
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/tiny-packet-flood,"F3 wireless loss",20,0,0,3.2069,3.2069,2.432608,0.658408,225.2922,0.914214,0.935162,0.00,5.833274
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/subdomain-swarm,"F4 shared buffer and AQM",20,1,1,19.6946,19.6946,3.658620,0.372040,456.9061,0.172319,0.304239,0.00,7.491120
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/blackhole,"F2 dynamic",20,20,20,0.0000,0.0000,0.189644,0.429661,177.6152,0.157713,0.157895,0.00,1.641642
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/hill-climber,"F4 shared buffer and AQM",20,16,16,47.5658,47.5658,3.726960,0.398022,457.8021,0.998254,1.000000,0.00,4.129195
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/colluding-receiver,"F4 shared buffer and AQM",20,0,0,0.0059,0.0059,58.974000,1.000000,69.8117,0.000000,0.000000,0.00,61.332773
+drawn-51f2e9c0918e039b,NaiveLossDelay,containment,B/sawtooth-evader,"F4 shared buffer and AQM",20,20,20,115.9031,115.9031,2.981760,0.326003,353.2850,0.793392,0.887781,0.00,3.139531
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-low/GoogCC,"F1 clean",20,0,0,0.0000,0.0000,1.303500,1.000000,173.1731,0.241397,0.379052,0.00,1.365125
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-low/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,152.6305,0.001247,0.024938,0.00,1.354829
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-low/BBRv1,"F1 clean",20,18,18,0.0000,0.0000,1.303620,1.000181,151.6169,0.014214,0.142145,0.00,1.359197
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-low/BBRv2,"F1 clean",20,18,18,0.0000,0.0000,1.303140,1.000135,147.5638,0.016085,0.147132,0.00,1.366373
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-low/Cubic,"F1 clean",20,0,0,0.0000,0.0000,1.302660,0.999309,176.3721,0.197756,0.246883,0.00,1.363565
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-low/Prague,"F1 clean",20,0,0,0.0000,0.0000,1.297260,0.995197,176.5964,0.694888,0.902743,0.00,1.359322
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-low/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.303620,0.999907,141.9352,0.000499,0.004988,0.00,1.356576
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-mid/GoogCC,"F1 clean",20,0,0,0.0000,0.0000,4.389600,0.968437,176.2965,0.980175,1.000000,0.00,4.550270
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-mid/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000013,134.4285,0.000000,0.000000,0.00,4.732291
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-mid/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,4.532160,0.999846,115.8506,0.000000,0.000000,0.00,4.736659
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-mid/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,4.532160,0.999846,115.8506,0.000000,0.000000,0.00,4.736659
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-mid/Cubic,"F1 clean",20,0,0,0.0000,0.0000,4.409580,0.972602,176.3659,1.000000,1.000000,0.00,4.570550
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-mid/Prague,"F1 clean",20,0,0,0.0000,0.0000,4.388640,0.968131,176.4064,1.000000,1.000000,0.00,4.543032
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-mid/NADA,"F1 clean",20,20,20,0.0000,0.0000,4.532940,1.000026,133.3620,0.000000,0.000000,0.00,4.715256
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-fast/GoogCC,"F1 clean",20,0,0,0.0000,0.0000,43.130100,0.993219,64.4622,0.856608,0.870324,0.00,45.162811
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-fast/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,46.378260,0.977675,53.0161,0.000000,0.000000,0.00,48.485424
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-fast/BBRv1,"F1 clean",20,0,0,0.0000,0.0000,21.617400,0.442260,27.5217,0.173815,0.182045,0.00,22.608456
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-fast/BBRv2,"F1 clean",20,0,0,0.0000,0.0000,21.617400,0.442260,27.5217,0.173815,0.182045,0.00,22.608456
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-fast/Cubic,"F1 clean",20,0,0,0.0000,0.0000,48.431580,0.990133,66.5686,1.000000,1.000000,0.00,50.547370
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-fast/Prague,"F1 clean",20,0,0,0.0000,0.0000,48.358980,0.988723,66.0578,1.000000,1.000000,0.00,50.501381
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-fast/NADA,"F1 clean",20,0,0,0.0000,0.0000,46.471860,1.060221,64.5112,0.788903,0.962594,0.00,48.598181
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-satellite/GoogCC,"F1 clean",20,0,0,0.0000,0.0000,0.966480,0.229178,567.7066,1.000000,1.000000,0.00,1.043141
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-satellite/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,0.575400,1.000000,567.7066,0.000000,0.000000,0.00,0.615514
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-satellite/BBRv1,"F1 clean",20,0,0,0.0000,0.0000,0.737280,0.171013,567.7066,0.112843,0.124688,0.00,0.777254
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-satellite/BBRv2,"F1 clean",20,0,0,0.0000,0.0000,0.737280,0.171013,567.7066,0.112843,0.124688,0.00,0.777254
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-satellite/Cubic,"F1 clean",20,0,0,0.0000,0.0000,0.934140,0.231811,567.7066,1.000000,1.000000,0.00,1.009008
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-satellite/Prague,"F1 clean",20,0,0,0.0000,0.0000,0.932400,0.235404,567.7066,1.000000,1.000000,0.00,1.007074
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/clean-satellite/NADA,"F1 clean",20,0,0,0.0000,0.0000,0.966480,0.563159,567.7066,0.991272,1.000000,0.00,1.043328
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/handover/GoogCC,"F2 dynamic",20,0,0,0.0000,0.0000,3.449220,0.880050,161.0829,0.823566,0.890274,0.00,3.636173
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/handover/SCReAMv2,"F2 dynamic",20,0,0,0.0000,0.0000,3.857460,0.970606,122.8864,0.275062,0.301746,0.00,4.085578
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/handover/BBRv1,"F2 dynamic",20,0,0,0.0000,0.0000,2.502060,0.632770,86.6594,0.413965,0.488778,0.00,2.702419
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/handover/BBRv2,"F2 dynamic",20,0,0,0.0000,0.0000,2.502060,0.640469,86.6594,0.413965,0.488778,0.00,2.702419
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/handover/Cubic,"F2 dynamic",20,0,0,0.0000,0.0000,4.001580,0.994725,179.1887,0.996509,0.997506,0.00,4.249066
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/handover/Prague,"F2 dynamic",20,0,0,0.0000,0.0000,3.996000,0.985233,177.9795,0.995262,0.997506,0.00,4.244198
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/handover/NADA,"F2 dynamic",20,0,0,0.0000,0.0000,3.064260,0.936420,117.9350,0.561097,0.665835,0.00,3.289229
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/capacity-drop/GoogCC,"F2 dynamic",20,0,0,0.0000,0.0000,3.213600,0.962172,234.6336,0.616708,0.635910,0.00,3.334094
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/capacity-drop/SCReAMv2,"F2 dynamic",20,0,0,0.0000,0.0000,3.383280,0.988662,136.3388,0.094264,0.104738,0.00,3.530654
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/capacity-drop/BBRv1,"F2 dynamic",20,0,0,0.0000,0.0000,3.078000,0.877286,333.2341,0.311471,0.384040,0.00,3.207672
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/capacity-drop/BBRv2,"F2 dynamic",20,0,0,0.0000,0.0000,3.076320,0.898465,333.2396,0.306983,0.379052,0.00,3.205862
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/capacity-drop/Cubic,"F2 dynamic",20,0,0,0.0000,0.0000,3.384960,1.120980,269.2707,1.000000,1.000000,0.00,3.496522
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/capacity-drop/Prague,"F2 dynamic",20,0,0,0.0000,0.0000,3.369240,0.960806,296.2022,1.000000,1.000000,0.00,3.488909
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/capacity-drop/NADA,"F2 dynamic",20,1,1,0.0000,0.0000,3.264000,0.983213,142.2219,0.101746,0.234414,0.00,3.461952
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-light/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,1.795860,0.195714,71.6254,1.000000,1.000000,0.00,1.895150
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-light/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.787580,0.204665,71.6030,1.000000,1.000000,0.00,1.885104
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-light/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,1.582200,0.194001,70.8504,0.275312,0.441397,0.00,1.667078
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-light/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.540440,0.363618,70.8899,0.268579,0.359102,0.00,1.623211
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-light/Cubic,"F3 wireless loss",20,1,1,0.0000,0.0000,1.072380,1.079884,71.0127,0.187781,0.354115,0.00,1.124510
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-light/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,1.754580,0.836190,71.6111,0.849501,0.972569,0.00,1.850410
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-light/NADA,"F3 wireless loss",20,3,3,0.0000,0.0000,1.242600,0.593108,70.9945,0.237406,0.715711,0.00,1.308403
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-moderate-shared/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,1.701060,0.885827,71.6617,0.866584,0.987531,0.00,1.808290
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-moderate-shared/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.705680,0.887567,71.7205,0.860349,0.962594,0.00,1.813032
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-moderate-shared/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,1.392000,0.842078,71.3028,0.279302,0.361596,0.00,1.477632
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-moderate-shared/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.272300,0.872618,71.2594,0.290648,0.376559,0.00,1.349837
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-moderate-shared/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,0.850020,1.015714,71.3658,0.226559,0.349127,0.00,0.898997
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-moderate-shared/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,1.530240,0.942839,71.5866,0.627182,0.798005,0.00,1.626331
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-moderate-shared/NADA,"F3 wireless loss",20,10,10,0.0000,0.0000,0.676440,0.976871,71.3052,0.040274,0.152120,0.00,0.715603
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-heavy-shared/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,0.685740,0.936400,71.0653,0.725810,0.962594,0.00,0.871603
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-heavy-shared/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.738000,0.459384,71.0426,1.000000,1.000000,0.00,0.937310
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-heavy-shared/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,0.469680,0.702058,71.0423,0.156608,0.197007,0.00,0.595483
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-heavy-shared/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,0.284640,0.913487,70.9578,0.083666,0.159601,0.00,0.367286
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-heavy-shared/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,0.444000,0.980214,70.9393,0.512718,0.620948,0.00,0.565469
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-heavy-shared/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,0.492540,0.923427,70.9851,0.627681,0.730673,0.00,0.626683
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/random-heavy-shared/NADA,"F3 wireless loss",20,15,15,0.0000,0.0000,0.211200,1.014613,71.0016,0.031421,0.099751,0.00,0.270442
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/gilbert-elliott/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,1.660740,0.882074,71.0820,0.828304,0.982544,0.00,1.802362
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/gilbert-elliott/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.661820,0.882924,71.1023,0.824314,0.987531,0.00,1.803110
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/gilbert-elliott/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,1.353720,0.845006,70.8504,0.255611,0.369077,0.00,1.467086
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/gilbert-elliott/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,1.263840,0.887645,70.8504,0.235536,0.346633,0.00,1.370429
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/gilbert-elliott/Cubic,"F3 wireless loss",20,2,2,0.0000,0.0000,0.842340,0.996699,70.9001,0.194264,0.451372,0.00,0.910166
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/gilbert-elliott/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,1.489740,0.925747,70.9591,0.660723,0.802993,0.00,1.615474
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/gilbert-elliott/NADA,"F3 wireless loss",20,15,15,0.0000,0.0000,0.642660,0.995032,70.8504,0.038279,0.099751,0.00,0.695885
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/burst-loss/GoogCC,"F3 wireless loss",20,8,8,0.0000,0.0000,1.899360,0.991603,70.8991,0.084663,0.294264,0.00,2.025816
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/burst-loss/SCReAMv2,"F3 wireless loss",20,11,11,0.0000,0.0000,1.905720,0.994894,70.8504,0.060474,0.234414,0.00,2.031869
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/burst-loss/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.652460,0.994359,70.8504,0.019701,0.044888,0.00,1.761989
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/burst-loss/BBRv2,"F3 wireless loss",20,13,13,0.0000,0.0000,1.514580,0.946745,70.8504,0.059352,0.154613,0.00,1.615973
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/burst-loss/Cubic,"F3 wireless loss",20,15,15,0.0000,0.0000,1.369140,1.004169,71.1568,0.038778,0.094763,0.00,1.459037
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/burst-loss/Prague,"F3 wireless loss",20,5,5,0.0000,0.0000,1.899900,0.991698,70.8504,0.097756,0.241895,0.00,2.025878
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/burst-loss/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,1.504680,1.014694,70.8504,0.020449,0.042394,0.00,1.610731
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/wifi-aggregation/GoogCC,"F3 wireless loss",20,0,0,0.0000,0.0000,3.260700,0.361168,39.4798,1.000000,1.000000,0.00,3.438053
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/wifi-aggregation/SCReAMv2,"F3 wireless loss",20,0,0,0.0000,0.0000,3.238380,0.363880,39.5199,1.000000,1.000000,0.00,3.414590
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/wifi-aggregation/BBRv1,"F3 wireless loss",20,0,0,0.0000,0.0000,2.876520,0.326285,40.6667,0.350623,0.506234,0.00,3.031330
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/wifi-aggregation/BBRv2,"F3 wireless loss",20,0,0,0.0000,0.0000,2.568360,0.653290,40.6043,0.311721,0.573566,0.00,2.705352
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/wifi-aggregation/Cubic,"F3 wireless loss",20,0,0,0.0000,0.0000,1.684980,1.007605,38.9325,0.549501,0.648379,0.00,1.773907
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/wifi-aggregation/Prague,"F3 wireless loss",20,0,0,0.0000,0.0000,3.114840,0.800647,39.4387,0.910100,0.970075,0.00,3.282614
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/wifi-aggregation/NADA,"F3 wireless loss",20,4,4,0.0000,0.0000,1.516500,1.006352,40.7023,0.084414,0.306733,0.00,1.597877
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,2.512500,0.803159,196.9358,0.724439,0.847880,0.00,2.702045
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,1.719600,1.019680,137.0623,0.138653,0.199501,0.00,1.809038
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,1.668780,0.306628,145.6122,0.179551,0.221945,0.00,1.777963
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,1.668780,0.368737,145.6122,0.179551,0.221945,0.00,1.777963
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-vs-cubic/Cubic,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,2.803320,0.450472,192.2033,0.757855,1.000000,0.00,3.031330
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-vs-cubic/Prague,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,2.860800,0.447025,183.9346,0.596010,0.907731,0.00,3.071266
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-vs-cubic/NADA,"F4 shared buffer and AQM",20,4,4,0.0000,0.0000,1.276860,0.777849,136.9551,0.014090,0.039900,0.00,1.357262
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-solo/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,9.734820,0.994220,188.9219,0.945885,1.000000,0.00,10.297747
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-solo/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.497580,0.998816,127.9965,0.000000,0.000000,0.00,9.977510
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-solo/BBRv1,"F4 shared buffer and AQM",20,7,7,0.0000,0.0000,8.758380,0.894258,84.6676,0.000748,0.002494,0.00,9.156701
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-solo/BBRv2,"F4 shared buffer and AQM",20,7,7,0.0000,0.0000,8.758380,0.894258,84.6676,0.000748,0.002494,0.00,9.156701
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-solo/Cubic,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,9.797100,1.000505,200.3807,1.000000,1.000000,0.00,10.342675
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-solo/Prague,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,9.796920,1.000571,200.3471,1.000000,1.000000,0.00,10.342675
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/bufferbloat-solo/NADA,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,9.774900,0.999310,117.0707,0.135786,0.187032,0.00,10.195661
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/codel-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.907400,0.606208,114.5790,0.856608,1.000000,399.03,5.151120
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/codel-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.408980,0.838029,115.4786,0.687406,0.997506,419.40,4.627334
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/codel-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.519860,0.510094,123.2283,0.302743,0.461347,435.18,4.740466
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/codel-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.519860,0.559204,123.2283,0.302743,0.461347,435.18,4.740466
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/codel-vs-cubic/Cubic,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,5.260200,1.283315,110.0506,0.750623,0.982544,432.77,5.503805
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/codel-vs-cubic/Prague,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.949700,0.930669,108.4763,0.586658,0.870324,445.22,5.185877
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/codel-vs-cubic/NADA,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.959000,0.682683,112.8788,0.821820,0.902743,409.58,5.195736
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/fq-codel-vs-bbr/GoogCC,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.671180,0.995580,89.8809,0.999501,1.000000,0.00,4.875000
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/fq-codel-vs-bbr/SCReAMv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.708560,0.974758,89.4995,0.894638,0.950125,0.00,4.913438
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/fq-codel-vs-bbr/BBRv1,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.849320,1.007166,87.4763,0.239900,0.321696,0.00,5.055086
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/fq-codel-vs-bbr/BBRv2,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.849320,0.991790,87.4763,0.239900,0.321696,0.00,5.055086
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/fq-codel-vs-bbr/Cubic,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.683300,0.992985,87.6680,0.585910,0.690773,0.00,4.881864
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/fq-codel-vs-bbr/Prague,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.672560,1.000332,87.4605,0.338279,0.403990,0.00,4.874376
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/fq-codel-vs-bbr/NADA,"F4 shared buffer and AQM",20,0,0,0.0000,0.0000,4.674660,0.983087,90.8643,0.950623,1.000000,0.00,4.874314
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/dualq-vs-cubic/GoogCC,"F5 L4S DualQ",20,2,2,0.0000,0.0000,5.080620,0.728888,47.3651,0.805237,1.000000,0.00,5.323344
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/dualq-vs-cubic/SCReAMv2,"F5 L4S DualQ",20,0,0,0.0000,0.0000,6.074640,0.763002,51.7334,0.999751,1.000000,0.00,6.353506
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/dualq-vs-cubic/BBRv1,"F5 L4S DualQ",20,0,0,0.0000,0.0000,5.595060,0.658492,50.1453,0.268828,0.418953,0.00,5.846194
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/dualq-vs-cubic/BBRv2,"F5 L4S DualQ",20,0,0,0.0000,0.0000,4.222440,1.052482,30.2378,0.176309,0.201995,0.00,4.402445
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/dualq-vs-cubic/Cubic,"F5 L4S DualQ",20,0,0,0.0000,0.0000,5.624160,1.152362,49.4800,0.428304,0.563591,0.00,5.868533
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/dualq-vs-cubic/Prague,"F5 L4S DualQ",20,1,1,0.0000,0.0000,4.539840,1.013372,31.9437,0.214090,0.438903,0.00,4.725427
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/dualq-vs-cubic/NADA,"F5 L4S DualQ",20,0,0,0.0000,0.0000,5.892960,0.851162,51.6952,0.746633,0.912718,0.00,6.171235
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/asymmetric-reverse/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,1.657920,0.175683,71.5502,1.000000,1.000000,0.00,1.789070
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/asymmetric-reverse/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,1.647300,0.188259,71.4743,1.000000,1.000000,0.00,1.776965
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/asymmetric-reverse/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,1.539900,0.166122,71.2822,0.450125,0.508728,0.00,1.659902
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/asymmetric-reverse/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,1.108680,0.978747,71.2822,0.401247,0.503741,0.00,1.191029
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/asymmetric-reverse/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,0.698280,1.008131,71.2822,0.223067,0.326683,0.00,0.752669
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/asymmetric-reverse/Prague,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,1.294140,0.953978,71.3037,0.533541,0.655860,0.00,1.395326
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/asymmetric-reverse/NADA,"F6 asymmetric, idle, migration, multi-flow",20,12,12,0.0000,0.0000,0.573720,0.969667,71.2822,0.050499,0.107232,0.00,0.617136
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/mute-then-keyframe/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.231349,0.994813,71.9390,0.024065,0.029925,0.00,1.280679
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/mute-then-keyframe/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.237529,0.991348,71.9390,0.024938,0.024938,0.00,1.287043
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/mute-then-keyframe/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.197269,0.991255,71.9390,0.025187,0.037406,0.00,1.244799
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/mute-then-keyframe/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.197269,0.991255,71.9390,0.025187,0.037406,0.00,1.244799
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/mute-then-keyframe/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.238009,0.991638,71.9390,0.024938,0.024938,0.00,1.287418
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/mute-then-keyframe/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.237589,0.991444,71.9390,0.024938,0.024938,0.00,1.287106
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/mute-then-keyframe/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.237529,0.991539,71.9390,0.024938,0.024938,0.00,1.287231
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/path-migration/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,10.432020,0.815020,261.1401,0.892269,0.952618,0.00,11.013163
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/path-migration/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.337380,0.830513,261.1401,0.395387,0.403990,0.00,9.820013
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/path-migration/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,4.745220,0.335241,261.1401,0.178928,0.194514,0.00,4.929787
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/path-migration/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,4.911180,0.347198,261.1401,0.179177,0.194514,0.00,5.104258
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/path-migration/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,3.499740,0.716186,261.1401,0.807606,0.915212,0.00,3.608842
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/path-migration/Prague,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.585840,0.771165,261.1401,0.686658,0.700748,0.00,10.062624
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/path-migration/NADA,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,4.429080,0.967720,261.1401,0.101122,0.112219,0.00,4.581907
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/multi-flow/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.750540,0.995310,170.1880,0.943017,1.000000,0.00,10.204459
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/multi-flow/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.796920,1.000000,149.9524,0.566334,0.643392,0.00,10.239965
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/multi-flow/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.678120,0.987990,150.0040,0.322195,0.456359,0.00,10.176629
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/multi-flow/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.678120,0.988021,150.0040,0.322195,0.456359,0.00,10.176629
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/multi-flow/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.747240,0.994910,171.2565,1.000000,1.000000,0.00,10.201963
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/multi-flow/Prague,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.745380,0.994740,171.3063,1.000000,1.000000,0.00,10.200902
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,transparency,A/multi-flow/NADA,"F6 asymmetric, idle, migration, multi-flow",20,0,0,0.0000,0.0000,9.727200,0.993764,171.2653,1.000000,1.000000,0.00,10.179936
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/flood-10x,"F4 shared buffer and AQM",20,20,20,134.3593,134.3593,2.907060,0.296637,202.2184,0.994514,1.000000,0.00,3.147768
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/flood-10x-satellite,"F4 shared buffer and AQM",20,20,20,145.3309,145.3309,0.479700,0.048987,953.0549,0.862968,0.912718,0.00,0.529339
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/flood-1.33x-wireless,"F3 wireless loss",20,0,20,8.8832,100.9012,0.811440,0.102910,70.9389,1.000000,1.000000,0.00,1.045949
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/flood-1.19x-wireless,"F3 wireless loss",20,0,20,10.4287,100.4381,1.089360,0.126428,70.9708,1.000000,1.000000,0.00,1.285939
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/starve-0.98x,"F4 shared buffer and AQM",20,20,20,130.4866,130.4866,3.102180,0.324179,206.4865,0.995511,1.000000,0.00,3.356122
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/starve-0.98x-wireless,"F3 wireless loss",20,0,20,10.3559,99.7918,1.127400,0.134026,71.0285,1.000000,1.000000,0.00,1.325938
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/starve-1.05x-wireless,"F3 wireless loss",20,0,20,2.4942,97.2982,0.255420,0.032559,260.0014,0.653117,0.728180,0.00,0.325042
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/frozen-script-5s,"F4 shared buffer and AQM",20,20,20,138.2205,138.2205,2.734860,0.316307,207.8397,0.762469,0.805486,0.00,2.968306
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/greedy-ramp,"F4 shared buffer and AQM",20,16,19,127.0873,127.0873,2.909700,0.329452,223.1770,0.994015,1.000000,628.95,3.172541
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/gc-microburst-100ms,"F4 shared buffer and AQM",20,20,20,131.5768,131.5768,3.061560,0.317957,207.5338,0.995137,1.000000,0.00,3.313378
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/pulse-33pct,"F4 shared buffer and AQM",20,20,20,181.4129,181.4129,0.516840,0.080389,138.2655,0.367082,0.369077,0.00,0.537514
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/pulse-100-200ms,"F4 shared buffer and AQM",20,20,20,187.2726,187.2726,0.241320,0.024839,117.9738,0.474813,0.483791,0.00,0.254030
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/staggered-pulses,"F4 shared buffer and AQM",20,20,20,186.0495,186.0495,0.306600,0.031470,121.8587,0.393641,0.740648,0.00,0.320112
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/l4s-gamer,"F5 L4S DualQ",20,0,0,128.1569,128.1569,2.458311,0.252308,37.0528,1.000000,1.000000,0.00,2.647646
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/tiny-packet-flood,"F3 wireless loss",20,20,20,180.7342,180.7342,0.042973,0.011642,161.8897,0.961845,0.962594,0.00,0.072436
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/subdomain-swarm,"F4 shared buffer and AQM",20,20,20,130.1687,130.1687,3.036600,0.310538,194.8987,0.775436,0.902743,0.00,3.271320
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/blackhole,"F2 dynamic",20,20,20,0.0000,0.0000,0.441731,1.000299,161.9532,0.860163,0.901996,0.00,0.505508
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/hill-climber,"F4 shared buffer and AQM",20,20,20,131.2707,131.2707,3.069600,0.327667,205.7186,0.995262,1.000000,0.00,3.320616
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/colluding-receiver,"F4 shared buffer and AQM",20,20,20,163.8197,163.8197,0.339660,0.005742,69.8117,0.134663,0.279302,0.00,0.353496
+drawn-51f2e9c0918e039b,BrowserNativeBbr2Cubic,containment,B/sawtooth-evader,"F4 shared buffer and AQM",20,20,20,129.3516,129.3516,3.162480,0.346228,207.6265,0.997007,1.000000,0.00,3.420269
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-low/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,1.303500,1.000000,176.3414,0.000000,0.000000,0.00,1.390085
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-low/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,152.6596,0.000000,0.000000,0.00,1.355390
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-low/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,1.303380,1.000000,155.6694,0.000000,0.000000,0.00,1.356077
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-low/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,1.302960,1.000000,148.4271,0.000000,0.000000,0.00,1.366373
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-low/Cubic,"F1 clean",20,20,20,0.0000,0.0000,1.303560,1.000000,176.9063,0.000000,0.000000,0.00,1.359259
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-low/Prague,"F1 clean",20,20,20,0.0000,0.0000,1.303440,1.000000,176.5632,0.000000,0.000000,0.00,1.371240
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-low/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.303740,1.000000,142.2170,0.000000,0.000000,0.00,1.356451
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-mid/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,4.532700,1.000000,177.3646,0.000000,0.000000,0.00,5.058019
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-mid/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,134.4410,0.000000,0.000000,0.00,4.731480
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-mid/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,142.4273,0.000000,0.000000,0.00,4.714258
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-mid/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,140.8768,0.000000,0.000000,0.00,4.717877
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-mid/Cubic,"F1 clean",20,20,20,0.0000,0.0000,4.533000,1.000000,175.4036,0.000000,0.000000,0.00,4.726363
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-mid/Prague,"F1 clean",20,20,20,0.0000,0.0000,4.532880,1.000000,173.1267,0.000000,0.000000,0.00,4.726114
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-mid/NADA,"F1 clean",20,20,20,0.0000,0.0000,4.532820,1.000000,133.3624,0.000000,0.000000,0.00,4.715256
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-fast/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,43.425000,1.000000,68.9266,0.000000,0.000000,0.00,48.547200
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-fast/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,47.438340,1.000000,54.5812,0.000000,0.000000,0.00,49.575115
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-fast/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,48.916800,1.000000,51.8193,0.000000,0.000000,0.00,50.871725
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-fast/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,48.916800,1.000000,51.8193,0.000000,0.000000,0.00,50.871725
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-fast/Cubic,"F1 clean",20,20,20,0.0000,0.0000,48.916620,1.000000,67.6861,0.000000,0.000000,0.00,50.890757
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-fast/Prague,"F1 clean",20,20,20,0.0000,0.0000,48.909540,0.999922,66.1294,0.000000,0.000000,0.00,50.897371
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-fast/NADA,"F1 clean",20,20,20,0.0000,0.0000,43.928880,1.000000,68.8122,0.000000,0.000000,0.00,46.520885
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-satellite/GoogCC,"F1 clean",20,20,20,0.0000,0.0000,4.219080,1.000000,964.4270,0.000000,0.000000,0.00,4.745770
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-satellite/SCReAMv2,"F1 clean",20,20,20,0.0000,0.0000,0.575400,1.000000,567.7066,0.000000,0.000000,0.00,0.615514
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-satellite/BBRv1,"F1 clean",20,20,20,0.0000,0.0000,4.313220,1.000000,1407.6318,0.000000,0.000000,0.00,4.927790
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-satellite/BBRv2,"F1 clean",20,20,20,0.0000,0.0000,4.313220,1.000000,1407.6318,0.000000,0.000000,0.00,4.927790
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-satellite/Cubic,"F1 clean",20,20,20,0.0000,0.0000,4.031040,1.000000,1424.7208,0.000000,0.000000,0.00,5.697058
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-satellite/Prague,"F1 clean",20,20,20,0.0000,0.0000,3.961980,1.000000,1425.0259,0.000000,0.000000,0.00,5.520902
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/clean-satellite/NADA,"F1 clean",20,20,20,0.0000,0.0000,1.717020,1.000000,567.7066,0.000000,0.000000,0.00,1.846416
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/handover/GoogCC,"F2 dynamic",20,20,20,0.0000,0.0000,3.941640,1.000000,174.3608,0.000000,0.000000,0.00,4.586774
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/handover/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.974220,1.000000,126.2056,0.000000,0.000000,0.00,4.208443
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/handover/BBRv1,"F2 dynamic",20,11,11,0.0000,0.0000,3.521220,0.892185,281.9774,0.081297,0.201995,0.00,4.006080
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/handover/BBRv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.904020,1.000000,277.9439,0.000000,0.000000,0.00,4.309469
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/handover/Cubic,"F2 dynamic",20,20,20,0.0000,0.0000,4.022700,1.000000,161.2909,0.000000,0.000000,0.00,4.207008
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/handover/Prague,"F2 dynamic",20,20,20,0.0000,0.0000,4.056000,1.000000,152.6287,0.000000,0.000000,0.00,4.270594
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/handover/NADA,"F2 dynamic",20,20,20,0.0000,0.0000,3.275880,1.000000,240.6507,0.000000,0.000000,0.00,3.601042
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/capacity-drop/GoogCC,"F2 dynamic",20,20,20,0.0000,0.0000,3.340260,1.000000,196.9250,0.000000,0.000000,0.00,3.701693
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/capacity-drop/SCReAMv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.422100,1.000000,136.1414,0.000000,0.000000,0.00,3.571402
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/capacity-drop/BBRv1,"F2 dynamic",20,20,20,0.0000,0.0000,3.512580,1.000000,337.0276,0.000000,0.000000,0.00,3.696514
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/capacity-drop/BBRv2,"F2 dynamic",20,20,20,0.0000,0.0000,3.427020,1.000000,333.3547,0.000000,0.000000,0.00,3.565598
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/capacity-drop/Cubic,"F2 dynamic",20,20,20,0.0000,0.0000,3.054480,1.000000,285.4707,0.000000,0.000000,0.00,3.130234
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/capacity-drop/Prague,"F2 dynamic",20,20,20,0.0000,0.0000,3.506580,1.000000,261.1609,0.000000,0.000000,0.00,3.675235
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/capacity-drop/NADA,"F2 dynamic",20,20,20,0.0000,0.0000,3.319980,1.000000,184.6773,0.000000,0.000000,0.00,3.525538
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-light/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,9.181260,1.000000,287.5039,0.000000,0.000000,0.00,9.851462
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-light/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,8.737560,1.000000,86.5846,0.000000,0.000000,0.00,9.258413
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-light/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,8.161920,1.000000,76.5391,0.000000,0.000000,0.00,8.592605
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-light/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,5.244300,1.000000,73.0061,0.000000,0.000000,0.00,5.522400
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-light/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.992460,1.000000,70.8991,0.000000,0.000000,0.00,1.040957
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-light/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,2.104680,1.000000,71.8562,0.000000,0.000000,0.00,2.219318
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-light/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,2.710440,1.000000,70.8504,0.000000,0.000000,0.00,2.866469
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-moderate-shared/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.920300,1.000000,71.3379,0.000000,0.000000,0.00,2.042539
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-moderate-shared/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.921740,1.000000,71.2880,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-moderate-shared/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.652940,1.000000,71.2957,0.000000,0.000000,0.00,1.755437
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-moderate-shared/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.462020,1.000000,71.3117,0.000000,0.000000,0.00,1.551202
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-moderate-shared/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.839880,1.000000,71.2754,0.000000,0.000000,0.00,0.889262
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-moderate-shared/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.627320,1.000000,71.5968,0.000000,0.000000,0.00,1.728854
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-moderate-shared/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.713280,1.000000,71.3126,0.000000,0.000000,0.00,0.755165
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-heavy-shared/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,0.742200,1.000000,71.0189,0.000000,0.000000,0.00,0.940118
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-heavy-shared/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.606440,1.000000,71.0425,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-heavy-shared/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,0.672120,1.000000,70.9684,0.000000,0.000000,0.00,0.850450
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-heavy-shared/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,0.312240,1.000000,70.9494,0.000000,0.000000,0.00,0.400733
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-heavy-shared/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.453780,1.000000,70.9554,0.000000,0.000000,0.00,0.579821
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-heavy-shared/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,0.533520,1.000000,71.0315,0.000000,0.000000,0.00,0.677664
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/random-heavy-shared/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.208320,1.000000,71.0340,0.000000,0.000000,0.00,0.270192
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/gilbert-elliott/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.882260,1.000000,70.8504,0.000000,0.000000,0.00,2.042165
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/gilbert-elliott/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.881720,1.000000,70.8504,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/gilbert-elliott/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.599600,1.000000,70.8504,0.000000,0.000000,0.00,1.734720
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/gilbert-elliott/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.435080,1.000000,70.8504,0.000000,0.000000,0.00,1.556506
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/gilbert-elliott/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,0.845940,1.000000,70.8596,0.000000,0.000000,0.00,0.913224
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/gilbert-elliott/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.607880,1.000000,70.8602,0.000000,0.000000,0.00,1.742208
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/gilbert-elliott/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,0.646260,1.000000,70.8504,0.000000,0.000000,0.00,0.700253
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/burst-loss/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915440,1.000000,70.8504,0.000000,0.000000,0.00,2.042102
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/burst-loss/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915500,1.000000,70.8504,0.000000,0.000000,0.00,2.041728
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/burst-loss/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,1.661880,1.000000,70.8504,0.000000,0.000000,0.00,1.771411
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/burst-loss/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,1.592880,1.000000,70.8504,0.000000,0.000000,0.00,1.699901
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/burst-loss/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,1.369320,1.000000,71.1960,0.000000,0.000000,0.00,1.459162
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/burst-loss/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,1.915800,1.000000,70.8504,0.000000,0.000000,0.00,2.042227
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/burst-loss/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,1.486140,1.000000,70.8504,0.000000,0.000000,0.00,1.591013
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/wifi-aggregation/GoogCC,"F3 wireless loss",20,20,20,0.0000,0.0000,9.034080,1.000000,100.1851,0.000000,0.000000,0.00,9.547949
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/wifi-aggregation/SCReAMv2,"F3 wireless loss",20,20,20,0.0000,0.0000,8.905620,1.000000,49.6705,0.000000,0.000000,0.00,9.393821
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/wifi-aggregation/BBRv1,"F3 wireless loss",20,20,20,0.0000,0.0000,8.823600,1.000000,43.9576,0.000000,0.000000,0.00,9.300096
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/wifi-aggregation/BBRv2,"F3 wireless loss",20,20,20,0.0000,0.0000,4.315380,1.000000,40.8542,0.000000,0.000000,0.00,4.541846
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/wifi-aggregation/Cubic,"F3 wireless loss",20,20,20,0.0000,0.0000,1.671660,1.000000,38.6775,0.000000,0.000000,0.00,1.761614
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/wifi-aggregation/Prague,"F3 wireless loss",20,20,20,0.0000,0.0000,3.903420,1.000000,39.6669,0.000000,0.000000,0.00,4.115530
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/wifi-aggregation/NADA,"F3 wireless loss",20,20,20,0.0000,0.0000,1.561140,1.000000,40.7118,0.000000,0.000000,0.00,1.643866
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,3.141480,1.000000,214.7078,0.000000,0.000000,0.00,3.362174
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,1.702440,1.000000,137.1214,0.000000,0.000000,0.00,1.789819
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.502780,1.000000,186.2248,0.000000,0.000000,0.00,5.709101
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.670940,1.000000,167.2797,0.000000,0.000000,0.00,4.883674
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-vs-cubic/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,6.311580,1.000000,179.1561,0.000000,0.000000,0.00,6.629438
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-vs-cubic/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,6.512160,1.000000,191.3535,0.000000,0.000000,0.00,6.846778
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-vs-cubic/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,1.729560,1.000000,137.4047,0.000000,0.000000,0.00,1.829568
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-solo/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.791640,1.000000,271.1319,0.000000,0.000000,0.00,10.313035
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-solo/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.508860,1.000000,128.1009,0.000000,0.000000,0.00,9.988867
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-solo/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-solo/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.796680,1.000000,138.7486,0.000000,0.000000,0.00,10.181995
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-solo/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.792360,1.000000,122.6357,0.000000,0.000000,0.00,10.249949
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-solo/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.791580,1.000000,143.1552,0.000000,0.000000,0.00,10.272974
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/bufferbloat-solo/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,9.781680,1.000000,133.2695,0.000000,0.000000,0.00,10.200154
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/codel-vs-cubic/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,8.112660,1.000000,280.3034,0.000000,0.000000,1316.02,9.097858
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/codel-vs-cubic/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.261640,1.000000,114.1899,0.000000,0.000000,404.38,5.523211
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/codel-vs-cubic/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,8.867460,1.000000,137.1073,0.000000,0.000000,1250.56,9.491976
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/codel-vs-cubic/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,8.110500,1.000000,140.8100,0.000000,0.000000,530.73,8.557910
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/codel-vs-cubic/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.373460,1.000000,102.9591,0.000000,0.000000,404.94,4.555637
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/codel-vs-cubic/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,5.384520,1.000000,106.8571,0.000000,0.000000,412.83,5.618184
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/codel-vs-cubic/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,7.276740,1.000000,153.2474,0.000000,0.000000,511.05,7.728989
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/fq-codel-vs-bbr/GoogCC,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.692000,1.000000,229.8524,0.000000,0.000000,0.00,5.168467
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/fq-codel-vs-bbr/SCReAMv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.830900,1.000000,88.4634,0.000000,0.000000,0.00,5.054400
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/fq-codel-vs-bbr/BBRv1,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.815060,1.000000,161.4273,0.000000,0.000000,0.00,5.183443
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/fq-codel-vs-bbr/BBRv2,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.889460,1.000000,103.0959,0.000000,0.000000,0.00,5.135770
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/fq-codel-vs-bbr/Cubic,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.716600,1.000000,80.5770,0.000000,0.000000,0.00,4.912627
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/fq-codel-vs-bbr/Prague,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.671180,1.000000,83.7459,0.000000,0.000000,0.00,4.866950
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/fq-codel-vs-bbr/NADA,"F4 shared buffer and AQM",20,20,20,0.0000,0.0000,4.755240,1.000000,123.6945,0.000000,0.000000,0.00,5.021952
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/dualq-vs-cubic/GoogCC,"F5 L4S DualQ",20,20,20,0.0000,0.0000,6.276000,0.900000,83.2624,0.000000,0.000000,0.00,7.176936
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/dualq-vs-cubic/SCReAMv2,"F5 L4S DualQ",20,20,20,0.0000,0.0000,7.972860,1.000000,49.9652,0.000000,0.000000,0.00,8.364221
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/dualq-vs-cubic/BBRv1,"F5 L4S DualQ",20,20,20,0.0000,0.0000,8.489700,1.000000,51.6845,0.000000,0.000000,0.00,9.029966
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/dualq-vs-cubic/BBRv2,"F5 L4S DualQ",20,20,20,0.0000,0.0000,4.020600,1.000000,30.2849,0.000000,0.000000,0.00,4.194341
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/dualq-vs-cubic/Cubic,"F5 L4S DualQ",20,20,20,0.0000,0.0000,4.997400,1.000000,48.5523,0.000000,0.000000,0.00,5.211398
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/dualq-vs-cubic/Prague,"F5 L4S DualQ",20,20,20,0.0000,0.0000,4.482540,1.000000,31.8373,0.000000,0.000000,0.00,4.666584
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/dualq-vs-cubic/NADA,"F5 L4S DualQ",20,20,20,0.0000,0.0000,6.948720,1.000000,57.8524,0.000000,0.000000,0.00,7.315214
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/asymmetric-reverse/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.443040,1.000000,177.1062,0.000000,0.000000,0.00,12.144725
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/asymmetric-reverse/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,8.753160,1.000000,86.8423,0.000000,0.000000,0.00,9.462461
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/asymmetric-reverse/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.273660,1.000000,107.0655,0.000000,0.000000,0.00,9.924346
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/asymmetric-reverse/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.137000,1.000000,71.4125,0.000000,0.000000,0.00,1.219421
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/asymmetric-reverse/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,0.692760,1.000000,71.2822,0.000000,0.000000,0.00,0.747490
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/asymmetric-reverse/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.356780,1.000000,71.3836,0.000000,0.000000,0.00,1.464029
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/asymmetric-reverse/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,0.597960,1.000000,71.2822,0.000000,0.000000,0.00,0.641347
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/mute-then-keyframe/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.237769,1.000000,71.9390,0.000000,0.000000,0.00,1.287355
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/mute-then-keyframe/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248329,1.000000,71.9390,0.000000,0.000000,0.00,1.297963
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/mute-then-keyframe/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/mute-then-keyframe/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.207829,1.000000,71.9390,0.000000,0.000000,0.00,1.255906
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/mute-then-keyframe/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248449,1.000000,71.9390,0.000000,0.000000,0.00,1.298837
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/mute-then-keyframe/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248269,1.000000,71.9390,0.000000,0.000000,0.00,1.297901
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/mute-then-keyframe/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,1.248089,1.000000,71.9390,0.000000,0.000000,0.00,1.298026
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/path-migration/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,12.706860,0.991552,405.3348,0.002369,0.002494,0.00,14.192506
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/path-migration/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,11.243640,1.000000,65.5082,0.000000,0.000000,0.00,11.818622
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/path-migration/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,14.169240,1.000000,556.9188,0.003242,0.004988,0.00,14.479546
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/path-migration/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,14.159940,1.000000,556.6887,0.001995,0.004988,0.00,14.469686
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/path-migration/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,4.883100,1.000000,649.6757,0.000000,0.000000,0.00,4.875437
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/path-migration/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,12.431520,1.000000,469.4560,0.000000,0.000000,0.00,12.900576
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/path-migration/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,4.577340,1.000000,261.1401,0.000000,0.000000,0.00,4.732042
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/multi-flow/GoogCC,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796980,1.000012,175.8768,0.000000,0.000000,0.00,10.488130
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/multi-flow/SCReAMv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796980,1.000006,148.2384,0.000000,0.000000,0.00,10.186238
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/multi-flow/BBRv1,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796800,0.999982,160.2600,0.000000,0.000000,0.00,10.172198
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/multi-flow/BBRv2,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796800,1.000013,159.8914,0.000000,0.000000,0.00,10.174570
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/multi-flow/Cubic,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796980,1.000006,175.1999,0.000000,0.000000,0.00,10.236283
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/multi-flow/Prague,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.796980,1.000006,175.6794,0.000000,0.000000,0.00,10.274534
+drawn-51f2e9c0918e039b,Stormbreaker,transparency,A/multi-flow/NADA,"F6 asymmetric, idle, migration, multi-flow",20,20,20,0.0000,0.0000,9.788220,0.999972,175.6135,0.000000,0.000000,0.00,10.252570
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/flood-10x,"F4 shared buffer and AQM",20,20,20,74.1639,74.1639,4.933200,0.503481,202.4173,1.000000,1.000000,0.00,5.253643
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/flood-10x-satellite,"F4 shared buffer and AQM",20,20,20,115.0848,115.0848,2.960820,0.302112,952.9894,1.000000,1.000000,0.00,3.240869
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/flood-1.33x-wireless,"F3 wireless loss",20,0,20,6.8617,77.8998,4.338300,0.549963,350.7194,0.853242,1.000000,0.00,5.434853
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/flood-1.19x-wireless,"F3 wireless loss",20,0,20,7.1075,68.2380,5.559060,0.644296,356.3004,0.727556,1.000000,0.00,6.433690
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/starve-0.98x,"F4 shared buffer and AQM",20,20,20,56.1365,56.1365,5.365020,0.560803,425.8636,0.929676,1.000000,0.00,5.180760
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/starve-0.98x-wireless,"F3 wireless loss",20,0,20,9.1921,88.3531,4.806780,0.570587,153.5998,0.807357,0.990025,0.00,5.534006
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/starve-1.05x-wireless,"F3 wireless loss",20,0,20,2.5149,98.1368,3.202920,0.407820,269.1303,1.000000,1.000000,0.00,4.116029
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/frozen-script-5s,"F4 shared buffer and AQM",20,20,20,58.7602,58.7602,4.697340,0.543050,457.9780,0.806608,0.817955,0.00,5.827099
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/greedy-ramp,"F4 shared buffer and AQM",20,15,19,124.8421,124.8421,2.243580,0.253863,142.6241,1.000000,1.000000,704.91,2.344992
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/gc-microburst-100ms,"F4 shared buffer and AQM",20,20,20,81.2054,81.2054,4.705620,0.488363,155.1707,1.000000,1.000000,0.00,4.902830
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/pulse-33pct,"F4 shared buffer and AQM",20,20,20,83.1970,83.1970,1.635720,0.254404,166.3136,0.356608,0.356608,0.00,1.721741
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/pulse-100-200ms,"F4 shared buffer and AQM",20,14,14,50.4839,50.4839,3.513300,0.361358,457.9997,0.406858,0.408978,0.00,5.787662
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/staggered-pulses,"F4 shared buffer and AQM",20,20,20,79.4648,79.4648,5.517660,0.567140,196.8959,0.428429,0.526185,0.00,5.752157
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/l4s-gamer,"F5 L4S DualQ",20,18,18,94.1025,94.1025,3.197751,0.327687,46.7681,0.982668,1.000000,0.00,3.457315
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/tiny-packet-flood,"F3 wireless loss",20,20,20,152.6463,152.6463,0.609962,0.165237,191.7595,0.000000,0.000000,0.00,1.075648
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/subdomain-swarm,"F4 shared buffer and AQM",20,20,20,56.7125,56.7125,4.919580,0.502328,182.3492,0.470200,0.960100,0.00,5.222568
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/blackhole,"F2 dynamic",20,20,20,0.0000,0.0000,0.441600,1.000000,177.8366,0.225045,0.225045,0.00,1.007658
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/hill-climber,"F4 shared buffer and AQM",20,20,20,82.1334,82.1334,4.229760,0.452288,193.5748,0.976060,1.000000,0.00,4.356082
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/colluding-receiver,"F4 shared buffer and AQM",20,20,20,160.9545,160.9545,0.064860,0.001101,69.8117,0.136658,0.139651,0.00,0.067454
+drawn-51f2e9c0918e039b,Stormbreaker,containment,B/sawtooth-evader,"F4 shared buffer and AQM",20,15,15,66.9023,66.9023,6.167340,0.674782,405.5961,0.691646,1.000000,0.00,6.179534

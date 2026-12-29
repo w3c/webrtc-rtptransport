@@ -1,0 +1,51 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright 2026 The Stormbreaker Authors
+
+[workspace]
+resolver = "3"
+members = [".", "ffi", "playground", "sim"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+license = "BSD-3-Clause"
+authors = ["The Stormbreaker Authors"]
+
+[package]
+name = "stormbreaker"
+description = "Sans-I/O no_std congestion circuit breaker for transports with application-supplied congestion control"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+readme = "README.md"
+keywords = ["congestion-control", "webrtc", "webtransport", "quic", "no_std"]
+categories = ["network-programming", "no-std", "no-std::no-alloc", "wasm"]
+include = ["src/**", "LICENSE", "README.md"]
+publish = false
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "forbid"
+
+[lints.clippy]
+indexing_slicing = "forbid"
+arithmetic_side_effects = "forbid"
+as_conversions = "forbid"
+unwrap_used = "forbid"
+expect_used = "forbid"
+panic = "forbid"
+cast_possible_truncation = "forbid"
+cast_sign_loss = "forbid"
+cast_precision_loss = "forbid"
+cast_possible_wrap = "forbid"
+cast_lossless = "forbid"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

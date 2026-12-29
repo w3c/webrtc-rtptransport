@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright 2026 The Stormbreaker Authors
+
+[package]
+name = "stormbreaker-sim"
+description = "Packet-level simulator and benchmark for congestion circuit breakers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+stormbreaker = { path = ".." }

@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright 2026 The Stormbreaker Authors
+
+[package]
+name = "stormbreaker-ffi"
+description = "C ABI for stormbreaker, for native engines and WebAssembly"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+stormbreaker = { path = ".." }

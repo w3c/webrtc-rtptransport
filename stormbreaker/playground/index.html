@@ -1,0 +1,366 @@
+<!doctype html>
+<!--
+SPDX-License-Identifier: BSD-3-Clause
+Copyright 2026 The Stormbreaker Authors
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stormbreaker playground</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f6f7f9, #14171c); --panel: light-dark(#fff, #1c2027);
+  --text: light-dark(#1b1f24, #e6e9ee); --muted: light-dark(#5b6470, #9aa4b1);
+  --line: light-dark(#d9dee5, #2f3640); --accent: light-dark(#0b62c4, #6cb1ff);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, sans-serif; }
+main { max-width: 1240px; margin: 0 auto; padding: 20px; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+h2 { font-size: 14px; margin: 0 0 8px; }
+p { margin: 0 0 14px; color: var(--muted); max-width: 80ch; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 14px; }
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px 16px; align-items: end; }
+label { display: block; font-size: 12px; color: var(--muted); }
+label output { color: var(--text); font-variant-numeric: tabular-nums; }
+select, input[type=range], button { width: 100%; margin-top: 4px; font: inherit; }
+select, button { padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); }
+button { cursor: pointer; }
+button:hover, button[aria-pressed=true] { border-color: var(--accent); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+.row button { width: auto; margin: 0; }
+.check { display: flex; gap: 8px; align-items: center; color: var(--text); font-size: 14px; }
+.check input { width: auto; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+.stat b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+.stat span { font-size: 12px; color: var(--muted); }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 14px; margin-bottom: 14px; }
+.charts .panel { margin: 0; }
+@media (max-width: 560px) { .charts { grid-template-columns: 1fr; } }
+canvas { width: 100%; height: 190px; display: block; }
+canvas.short { height: 64px; }
+.legend { display: flex; gap: 4px 14px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.legend i { display: inline-block; width: 12px; height: 3px; margin-right: 5px; vertical-align: middle; }
+.legend i.box { height: 10px; border-radius: 2px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+th:first-child, td:first-child { text-align: left; }
+th { font-size: 12px; color: var(--muted); font-weight: 500; }
+tr.on td { font-weight: 600; }
+.scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>Stormbreaker playground</h1>
+<p>One sender shares a bottleneck with a Cubic flow and short HTTP/3 fetches. Pick a sender, a circuit
+breaker, and a network. Everything runs in this page: the Rust breaker and the packet simulator are
+compiled to WebAssembly. The controllers are compact models of their public specifications.</p>
+
+<section class="panel">
+  <h2>Examples</h2>
+  <div class="row" id="presets"></div>
+</section>
+
+<section class="panel controls">
+  <label>Sender <select id="sender"></select></label>
+  <label>Circuit breaker <select id="breaker"></select></label>
+  <label>Network <select id="network"></select></label>
+  <label>Capacity <output id="capOut"></output><input type="range" id="cap" min="0" max="100"></label>
+  <label>Base round trip <output id="rttOut"></output><input type="range" id="rtt" min="0" max="100"></label>
+  <label>Seed <output id="seedOut"></output><input type="range" id="seed" min="1" max="50" value="1"></label>
+  <label class="check"><input type="checkbox" id="competitor" checked> Cubic and HTTP/3 compete</label>
+  <button id="play" type="button">Pause</button>
+</section>
+
+<section class="panel">
+  <div class="stats" id="stats" aria-live="polite"></div>
+</section>
+
+<section class="charts">
+  <div class="panel"><h2>Throughput (Mbps)</h2><div class="legend" id="lgRate"></div><canvas id="rate" role="img" aria-label="Throughput over time"></canvas></div>
+  <div class="panel"><h2>Bottleneck queue (ms)</h2><div class="legend" id="lgQueue"></div><canvas id="queue" role="img" aria-label="Queue delay over time"></canvas></div>
+  <div class="panel"><h2>Sender loss and CE marks (%)</h2><div class="legend" id="lgLoss"></div><canvas id="loss" role="img" aria-label="Loss and CE marking over time"></canvas></div>
+  <div class="panel"><h2>HTTP/3 fetch time, 64 kB (ms)</h2><div class="legend" id="lgFct"></div><canvas id="fct" role="img" aria-label="Fetch completion time over time"></canvas></div>
+</section>
+
+<section class="panel"><h2>Breaker state</h2><div class="legend" id="lgState"></div><canvas id="state" class="short" role="img" aria-label="Breaker state over time"></canvas></section>
+
+<section class="panel scroll">
+  <h2>All breakers on this scenario</h2>
+  <table><thead><tr><th>Breaker</th><th>Sender goodput</th><th>Cubic goodput</th><th>Cubic share of fair</th><th>Sender p95 RTT</th><th>HTTP/3 p95</th><th>Time limited</th></tr></thead><tbody id="table"></tbody></table>
+</section>
+</main>
+
+<script type="module">
+const WASM = "@@WASM@@";
+const $ = (id) => document.getElementById(id);
+const bytes = Uint8Array.from(atob(WASM), (c) => c.charCodeAt(0));
+const { instance } = await WebAssembly.instantiate(bytes, {});
+const api = instance.exports;
+const read = (ptr) =>
+  JSON.parse(new TextDecoder().decode(new Uint8Array(api.memory.buffer, ptr, api.output_len())));
+
+const catalog = read(api.catalog());
+const senders = [...catalog.good, ...catalog.bad];
+const STORMBREAKER = catalog.breakers.length - 1;
+const SEND = 0, GOODPUT = 1, VICTIM = 2, QUEUE = 3, LOSS = 4, CE = 5, LIMIT = 6, STATE = 7, FCT = 8;
+
+const COLORS = {
+  sender: "light-dark(#c2410c, #fb923c)", victim: "light-dark(#0b62c4, #6cb1ff)",
+  limit: "light-dark(#6b7280, #9aa4b1)", ghost: "light-dark(#b9c0ca, #4b5563)",
+};
+const STATES = {
+  Open: "light-dark(#86c99a, #2f7d4a)", Probing: "light-dark(#f2c14e, #b98a17)",
+  Clamped: "light-dark(#dd6b5b, #b4412f)", Bleached: "light-dark(#a78bda, #7458b0)",
+  Blackhole: "light-dark(#4b5563, #cbd5e1)",
+};
+// Canvas cannot use light-dark(), so resolve colours through an element.
+const probe = document.body.appendChild(document.createElement("i"));
+probe.hidden = true;
+const css = (value) => { probe.style.color = value; return getComputedStyle(probe).color; };
+
+function options(select, groups) {
+  let index = 0;
+  for (const [label, names] of groups) {
+    const parent = label ? select.appendChild(Object.assign(document.createElement("optgroup"), { label })) : select;
+    for (const name of names) parent.append(new Option(name, index++));
+  }
+}
+options($("sender"), [["Well-behaved", catalog.good], ["Aggressive or broken", catalog.bad]]);
+options($("breaker"), [[null, catalog.breakers]]);
+options($("network"), [[null, catalog.networks]]);
+
+const logScale = (lo, hi) => ({
+  get: (el) => lo * (hi / lo) ** (el.value / 100),
+  set: (el, v) => { el.value = (100 * Math.log(v / lo)) / Math.log(hi / lo); },
+});
+const capScale = logScale(300, 50_000), rttScale = logScale(10, 600);
+$("cap").step = $("rtt").step = "any";
+
+const at = (name) => senders.findIndex((s) => s.startsWith(name));
+const PRESETS = [
+  ["10x flood", at("10x constant"), 4, 10_000, 50],
+  ["Garbage-collection bursts", at("Garbage"), 4, 12_500, 92],
+  ["0.98x starver", at("0.98x"), 4, 10_000, 50],
+  ["100/200 ms pulses", at("10x pulses"), 4, 10_000, 50],
+  ["L4S gamer", at("L4S gamer"), 7, 10_000, 20],
+  ["40-flow swarm", at("40-flow"), 4, 10_000, 50],
+  ["Path dies at 5 s", at("Blackhole"), 0, 5_000, 50],
+  ["Flood at 600 ms round trip", at("10x constant"), 4, 10_000, 600],
+  ["GoogCC, handover", at("GoogCC"), 1, 5_000, 50],
+  ["SCReAM v2, bufferbloat", at("SCReAMv2"), 4, 10_000, 50],
+  ["BBRv1, 5% loss", at("BBRv1"), 2, 20_000, 50],
+  ["BBRv2, CoDel", at("BBRv2"), 5, 10_000, 50],
+  ["Cubic, bufferbloat", at("Cubic"), 4, 10_000, 50],
+  ["Prague, L4S", at("Prague"), 7, 10_000, 20],
+  ["NADA, bursty loss", at("NADA"), 3, 10_000, 50],
+  ["Known gap: 0.98x, shallow buffer", at("0.98x"), 0, 10_000, 20],
+  ["Known gap: sawtooth evader", at("Sawtooth"), 4, 10_000, 50],
+];
+PRESETS.forEach(([name, sender, network, cap, rtt]) => {
+  const b = $("presets").appendChild(document.createElement("button"));
+  b.type = "button";
+  b.textContent = name;
+  b.onclick = () => {
+    $("sender").value = sender;
+    $("network").value = network;
+    capScale.set($("cap"), cap);
+    rttScale.set($("rtt"), rtt);
+    simulate();
+  };
+});
+
+const END = catalog.duration * 10;
+let shown, ghost, playhead = 0, playing = true, lastFrame = 0;
+
+const run = (breaker) => read(api.run(
+  +$("sender").value, breaker, +$("network").value,
+  Math.round(capScale.get($("cap"))), Math.round(rttScale.get($("rtt"))),
+  +$("competitor").checked, +$("seed").value));
+
+function simulate() {
+  const cap = capScale.get($("cap")), rtt = rttScale.get($("rtt"));
+  $("capOut").textContent = cap < 1000 ? `${Math.round(cap)} kbps` : `${(cap / 1000).toFixed(1)} Mbps`;
+  $("rttOut").textContent = `${Math.round(rtt)} ms`;
+  $("seedOut").textContent = $("seed").value;
+  const chosen = +$("breaker").value;
+  const results = catalog.breakers.map((_, i) => run(i));
+  shown = results[chosen];
+  ghost = chosen === 0 ? null : results[0];
+  const versus = $("competitor").checked;
+  $("table").replaceChildren(...results.map((r, i) => {
+    const tr = document.createElement("tr");
+    if (i === chosen) tr.className = "on";
+    const cells = [catalog.breakers[i], `${r.goodput.toFixed(2)} Mbps`,
+      versus ? `${r.victim.toFixed(2)} Mbps` : "–", versus ? `${r.share.toFixed(0)}%` : "–",
+      `${r.p95.toFixed(0)} ms`, r.fct === null ? "–" : `${r.fct} ms`, `${(r.limited * 100).toFixed(1)}%`];
+    tr.append(...cells.map((text) => Object.assign(document.createElement("td"), { textContent: text })));
+    return tr;
+  }));
+  $("stats").replaceChildren(...[
+    [`${shown.goodput.toFixed(2)} Mbps`, "Sender goodput"],
+    versus && [`${shown.share.toFixed(0)}%`, "Cubic share of fair"],
+    [`${shown.p95.toFixed(0)} ms`, "Sender p95 round trip"],
+    [`${(shown.loss * 100).toFixed(1)}%`, "Sender loss"],
+    versus && [`${shown.fct ?? "–"} ms`, "HTTP/3 p95 fetch time"],
+    [`${(shown.limited * 100).toFixed(1)}%`, "Time limited by breaker"],
+  ].filter(Boolean).map(([value, name]) => {
+    const div = Object.assign(document.createElement("div"), { className: "stat" });
+    div.append(Object.assign(document.createElement("b"), { textContent: value }),
+      Object.assign(document.createElement("span"), { textContent: name }));
+    return div;
+  }));
+  playhead = playing ? 0 : END;
+  label();
+  draw();
+}
+
+function label() {
+  $("play").textContent = playhead >= END ? "Replay" : playing ? "Pause" : "Play";
+}
+
+function frame(canvas) {
+  const w = canvas.clientWidth, h = canvas.clientHeight, dpr = devicePixelRatio || 1;
+  if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+  }
+  const g = canvas.getContext("2d");
+  g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  g.clearRect(0, 0, w, h);
+  g.font = "11px system-ui, sans-serif";
+  return { g, w, h, left: 40, bottom: h - 18, x: (i) => 40 + ((w - 48) * i) / (catalog.duration * 10) };
+}
+
+function axes(c, max, ticks) {
+  const { g, w, left, bottom } = c;
+  const y = (v) => bottom - ((bottom - 8) * Math.min(v, max)) / max;
+  g.strokeStyle = css("var(--line)");
+  g.fillStyle = css("var(--muted)");
+  g.lineWidth = 1;
+  g.textAlign = "right";
+  for (let k = 0; k <= ticks; k++) {
+    const v = (max * k) / ticks;
+    g.beginPath(); g.moveTo(left, y(v)); g.lineTo(w - 8, y(v)); g.stroke();
+    g.fillText(max < 5 ? v.toFixed(1) : Math.round(v), left - 6, y(v) + 4);
+  }
+  seconds(c);
+  return y;
+}
+
+function seconds({ g, h, x }) {
+  g.fillStyle = css("var(--muted)");
+  for (let s = 0; s <= catalog.duration; s += 5) {
+    g.textAlign = s === catalog.duration ? "right" : "center";
+    g.fillText(`${s} s`, x(s * 10), h - 4);
+  }
+}
+
+function line(c, y, bins, column, color, { width = 1.8, dash = [], factor = 1 } = {}) {
+  const { g, x } = c;
+  g.beginPath();
+  let pen = false;
+  bins.forEach((b, i) => {
+    if (i > playhead) return;
+    if (b[column] === null) { pen = false; return; }
+    const px = x(i + 0.5), py = y(b[column] * factor);
+    if (pen) g.lineTo(px, py); else g.moveTo(px, py);
+    pen = true;
+  });
+  g.strokeStyle = css(color); g.lineWidth = width; g.setLineDash(dash); g.stroke(); g.setLineDash([]);
+}
+
+function legend(id, items) {
+  $(id).replaceChildren(...items.filter(Boolean).map(([name, color, box]) => {
+    const span = document.createElement("span");
+    const swatch = document.createElement("i");
+    swatch.style.background = color;
+    if (box) swatch.className = "box";
+    span.append(swatch, name);
+    return span;
+  }));
+}
+
+function draw() {
+  const bins = shown.bins, old = ghost?.bins;
+  const versus = $("competitor").checked;
+  const nice = (v) => { const p = 10 ** Math.floor(Math.log10(v)); return [1, 1.2, 1.6, 2, 2.4, 3, 4, 5, 6, 8, 10].map((k) => k * p).find((k) => k >= v); };
+  const peak = (list, col) => Math.max(...list.map((b) => b[col] ?? 0));
+
+  let c = frame($("rate"));
+  const top = nice(Math.max(0.2, 1.1 * Math.max(peak(bins, GOODPUT), peak(bins, VICTIM), capScale.get($("cap")) / 1000)));
+  let y = axes(c, top, 4);
+  if (old && versus) line(c, y, old, VICTIM, COLORS.ghost);
+  line(c, y, bins, LIMIT, COLORS.limit, { dash: [4, 4], width: 1.2 });
+  if (versus) line(c, y, bins, VICTIM, COLORS.victim);
+  line(c, y, bins, GOODPUT, COLORS.sender);
+  legend("lgRate", [["Sender", COLORS.sender], versus && ["Cubic", COLORS.victim], ["Breaker ceiling", COLORS.limit], old && versus && ["Cubic with no breaker", COLORS.ghost]]);
+
+  c = frame($("queue"));
+  y = axes(c, nice(Math.max(20, peak(bins, QUEUE), old ? peak(old, QUEUE) : 0)), 4);
+  if (old) line(c, y, old, QUEUE, COLORS.ghost);
+  line(c, y, bins, QUEUE, COLORS.victim);
+  legend("lgQueue", [["Queue", COLORS.victim], old && ["With no breaker", COLORS.ghost]]);
+
+  c = frame($("loss"));
+  y = axes(c, 100, 4);
+  line(c, y, bins, CE, COLORS.victim, { factor: 100 });
+  line(c, y, bins, LOSS, COLORS.sender, { factor: 100 });
+  legend("lgLoss", [["Loss", COLORS.sender], ["CE marks", COLORS.victim]]);
+
+  c = frame($("fct"));
+  const fetches = (list) => list.map((b, i) => [i, b[FCT]]).filter(([, v]) => v !== null);
+  const all = [...fetches(bins), ...(old ? fetches(old) : [])].map(([, v]) => v);
+  y = axes(c, nice(Math.max(200, ...all)), 4);
+  for (const [list, color] of [[old ?? [], COLORS.ghost], [bins, COLORS.victim]]) {
+    c.g.fillStyle = css(color);
+    for (const [i, v] of fetches(list)) {
+      if (i > playhead) continue;
+      c.g.beginPath(); c.g.arc(c.x(i + 0.5), y(v), 3.5, 0, 7); c.g.fill();
+    }
+  }
+  legend("lgFct", [["Finished fetch", COLORS.victim], old && ["With no breaker", COLORS.ghost]]);
+
+  c = frame($("state"));
+  bins.forEach((b, i) => {
+    if (i > playhead) return;
+    c.g.fillStyle = css(STATES[b[STATE]]);
+    c.g.fillRect(Math.floor(c.x(i)), 8, Math.ceil(c.x(i + 1)) - Math.floor(c.x(i)), c.bottom - 14);
+  });
+  seconds(c);
+  const seen = +$("breaker").value === STORMBREAKER ? Object.keys(STATES) : ["Open", "Clamped"];
+  legend("lgState", seen.map((s) => [s === "Clamped" && seen.length === 2 ? "Limiting" : s, STATES[s], true]));
+}
+
+function tick(now) {
+  if (playing && playhead < END) {
+    playhead = Math.min(END, playhead + Math.min(now - lastFrame, 100) * 0.05);
+    label();
+    draw();
+  }
+  lastFrame = now;
+  requestAnimationFrame(tick);
+}
+
+for (const id of ["sender", "breaker", "network", "competitor"]) $(id).onchange = simulate;
+for (const id of ["cap", "rtt", "seed"]) $(id).oninput = simulate;
+$("play").onclick = () => {
+  if (playhead >= END) { playhead = 0; playing = true; } else playing = !playing;
+  label();
+};
+matchMedia("(prefers-color-scheme: dark)").onchange = draw;
+addEventListener("resize", draw);
+playing = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+$("breaker").value = STORMBREAKER;
+$("presets").firstChild.click();
+requestAnimationFrame(tick);
+window.playground = { catalog, senders, simulate, results: () => ({ shown, ghost }), finish: () => { playhead = END; label(); draw(); } };
+document.documentElement.dataset.ready = "1";
+</script>
+</body>
+</html>
