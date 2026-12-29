@@ -34,6 +34,12 @@ spec:html; type:dfn; text:event handler
 </pre>
 <pre class=biblio>
 {
+  "STORMBREAKER": {
+    "title": "Stormbreaker: a circuit breaker beneath application-supplied congestion control",
+    "authors": ["The Stormbreaker Authors"],
+    "status": "Discussion draft",
+    "date": "2026"
+  }
 }
 </pre>
 <style>
@@ -70,7 +76,7 @@ The `RtcTransport` API is a low-level API used for sending and receiving datagra
 
 The transport is consent-based, meaning that the connection must be accepted by the remote peer before any application data can be sent.
 
-It provides application-level packet scheduling, giving applications full control over packet pacing and bandwidth estimation. Additionally, transport feedback is sent back to the sender and fed into a circuit-breaker, which protects the network by disallowing packets to be sent if abusive behavior is detected.
+It provides application-level packet scheduling, giving applications full control over packet pacing and bandwidth estimation. Additionally, transport feedback is sent back to the sender and fed into a [=Circuit Breaker=] in the user agent, which protects the network by limiting the sending rate of a transport whose application does not respond to congestion.
 
 The API has been designed in a modular fashion to allow wire formats, transport establishment mechanics, and feedback formats to evolve over time.
 
@@ -100,7 +106,7 @@ specification uses that specification and terminology.
 # Concepts # {#concepts}
 
 : <dfn export>Circuit Breaker</dfn>
-:: A mechanism used to protect the network by detecting and stoping abusive behavior.
+:: A mechanism in the user agent that protects the network from senders that do not respond to congestion, by limiting their sending rate. See [[#circuit-breaker]].
 
 : <dfn export>Network Route</dfn>
 :: A specific route between a local and a remote peer.
@@ -113,6 +119,41 @@ specification uses that specification and terminology.
 
 : <dfn export>Writable</dfn>
 :: A [=Network Route=] is considered writable when it has been verified that the remote peer can successfully receive packets over that specific [=Network Route=].
+
+# Circuit Breaker # {#circuit-breaker}
+
+An {{RtcTransport}} lets the application, rather than the user agent, decide how fast to send. To keep the network safe when an application's congestion control is broken, selfish, or malicious, the user agent runs a [=Circuit Breaker=] beneath it. The [=Circuit Breaker=] follows the congestion control principles of [[RFC2914]] and the guidelines for applications that use UDP in [[RFC8085]]. Like the circuit breakers for RTP in [[RFC8083]], it acts only when a sender persistently fails to respond to congestion. Unlike them, it limits the sender's rate instead of stopping transmission, so that legitimate applications keep working.
+
+This specification defines requirements for the [=Circuit Breaker=], not a specific algorithm, so that user agents can improve their algorithms over time and so that attackers cannot tune their traffic against one fixed set of rules.
+
+## Requirements ## {#circuit-breaker-requirements}
+
+The user agent MUST implement a [=Circuit Breaker=] that meets the following requirements:
+
+1. **Grouping.** The [=Circuit Breaker=] MUST apply to the combined traffic of all {{RtcTransport}} objects whose [=relevant settings object=]'s [=environment settings object/origin=] has the same [=site=] and that send over the same local network interface. Its state MUST outlive individual transports, so that closing a transport and creating a new one does not reset it. The user agent SHOULD clear this state when the user clears data for the [=site=], and MUST NOT share it between browsing sessions that do not share storage.
+1. **Authenticated inputs.** The [=Circuit Breaker=] MUST base its decisions only on information that the user agent measures or authenticates itself: the times and sizes at which it put packets on the wire, including all transport overhead, and the acknowledgement, loss, and ECN information that it parsed from feedback in authenticated packets. It MUST NOT use feedback that the application parsed or supplied, and MUST NOT relax a limit in response to anything the application does.
+1. **Unacknowledged data.** The [=Circuit Breaker=] MUST limit the amount of data that is sent on a [=Network Route=] without authenticated acknowledgements, so that a page cannot flood a destination that does not acknowledge what it receives. If authenticated feedback stops while packets are outstanding, the [=Circuit Breaker=] MUST reduce the permitted rate to a low floor within a small number of round-trip times, until feedback resumes.
+1. **Responsiveness.** The [=Circuit Breaker=] MUST NOT limit a sender only because the network is congested, losing packets, or marking them with ECN. It limits a sender that keeps sending into congestion, or keeps causing it, over several round-trip times, rather than reducing its rate as the congestion control algorithms documented by the IETF do. Before limiting a sender, the user agent SHOULD give it a chance to respond, for example by briefly testing whether congestion clears when the sender's rate is reduced.
+1. **Graduated containment.** When the [=Circuit Breaker=] limits a sender, the user agent MUST enforce a rate envelope that it derives from the authenticated delivery rate of the [=Network Route=], for example by pacing packets and by limiting the bytes in flight and the packet rate, and MUST NOT close the transport for this reason. Packets that cannot be sent within the envelope MUST be reported with the {{RtcPacketSendStatus/"circuit-breaker-active"}} status. The user agent MUST periodically let a limited sender try a higher rate again, and MUST stop limiting it once it stays within the rate that the network delivers.
+1. **Forged acknowledgements.** The user agent SHOULD make acknowledgements of packets that were never received detectable, for example by skipping transport packet numbers as described in [[RFC9000]] section 21.4, and MUST treat a detected forged acknowledgement as a failure to respond to congestion.
+1. **Opacity.** The user agent MUST NOT expose to script the [=Circuit Breaker=]'s internal state, its thresholds, the reason it engaged, or any numeric limit that it enforces, including rate, window, and packet-rate ceilings, because an attacker could use them to find the highest rate that is not limited. The only information exposed is the {{RtcTransport/constrained}} attribute and the {{RtcPacketSendStatus/"circuit-breaker-active"}} status of individual packets. The user agent SHOULD keep {{RtcTransport/constrained}} unchanged for a minimum period after it changes, so that it cannot be sampled to locate a limit precisely.
+
+<p class="note">One open design that aims to meet these requirements is described in [[STORMBREAKER]]. It decides whether a sender answers congestion, and whether it causes it, by observing how the sender's rate changes over time, and reports simulation results and known limitations. It is cited for illustration only; this specification does not require any particular algorithm.</p>
+
+Issue: Coordinate these requirements with the IETF, so that the same requirements can apply to other APIs that let applications control their sending rate, and define test vectors that let user agents check conformance.
+
+## The `constrained` Attribute ## {#circuit-breaker-constrained}
+
+: <dfn for="RtcTransport" attribute>constrained</dfn>
+:: `true` if the [=Circuit Breaker=] is currently limiting the rate at which this transport can send, and `false` otherwise. Initially `false`.
+
+When the [=Circuit Breaker=] starts or stops limiting an {{RtcTransport}} |transport|, the user agent MUST [=queue a task=] to run the following steps:
+1. Let |newValue| be `true` if the [=Circuit Breaker=] is limiting |transport|, and `false` otherwise.
+1. If |newValue| is equal to |transport|'s {{RtcTransport/constrained}} attribute, abort these steps.
+1. Set |transport|'s {{RtcTransport/constrained}} attribute to |newValue|.
+1. [=Fire an event=] named <dfn event for="RtcTransport">transportstatus</dfn> at |transport|.
+
+<p class="note">An application that is told it is constrained should reduce its sending rate, for example by lowering its encoder bitrates, rather than trying to find the limit. Applications whose congestion control responds to congestion are not expected to be constrained.</p>
 
 # The `RtcTransport` Interface # {#rtctransport-interface}
 
@@ -128,6 +169,7 @@ interface RtcTransport {
   sequence&lt;RtcPacketReceived&gt; getReceivedPacket();
   static readonly attribute FrozenArray&lt;RtcTransportFormat&gt; supportedFormats;
   readonly attribute RtcNetworkRouteController networkRouteController;
+  readonly attribute boolean constrained;
   attribute EventHandler ontransportstatus;
   attribute EventHandler onpendingpacketssentinfo;
   attribute EventHandler onpendingpacketsreceived;
@@ -240,8 +282,6 @@ Issue: What should the acceptable range for the send time be? What if the send t
 
 Issue: Decide what to do if the `networkRoute` becomes non-writable before packets were scheduled for sending.
 
-Issue: Describe how sendPackets interacts with the circuit breaker.
-
 Issue: There should be some text describing how sending is done and what the expected behavior should be.
 
 : <dfn for="RtcTransport" method>setRemoteFingerprints(fingerprint)</dfn>
@@ -297,7 +337,7 @@ Issue: Should there be any validation of the fingerprints? Is there a particular
 :: Returns the controller associated with this transport.
 
 : <dfn for="RtcTransport" attribute>ontransportstatus</dfn>
-:: Fired when the circuit-breaker disables or re-enables the transport.
+:: The [=event handler=] for the {{RtcTransport/transportstatus}} event, fired when {{RtcTransport/constrained}} changes.
 
 : <dfn for="RtcTransport" attribute>onpendingpacketssentinfo</dfn>
 :: Fired when there is new packet sent info to retrieve.
@@ -1223,7 +1263,9 @@ enum RtcNetworkRouteControllerType {
 Exposing local IP addresses (including private ones) via ICE candidates poses a severe privacy risk. Mitigations should include permission prompts or limiting access to mDNS addresses unless permissions are explicitly granted by the user.
 
 ## Circuit Breaker ## {#sec-circuit-breaker}
-The `ontransportstatus` event signals that a circuit-breaker mechanism is present. Implementations MUST shut down the transport if they detect excessive congestion or abusive behavior to protect the integrity of network paths.
+Because applications choose their own sending rate, a page could use an {{RtcTransport}} to congest a network path that other users share, by mistake or on purpose. The [=Circuit Breaker=] defined in [[#circuit-breaker]] contains such senders by limiting their rate, using only information that the user agent measures or authenticates itself. Closing the transport instead would break legitimate applications that briefly exceed the available capacity, and would give no better protection, since a page can open a new transport.
+
+The [=Circuit Breaker=] does not expose its state, thresholds, or the rate it enforces, because an attacker could use them to find the highest rate that is not limited. Applications only learn, through {{RtcTransport/constrained}} and the {{RtcPacketSendStatus/"circuit-breaker-active"}} packet status, that they are being limited.
 
 ## Encryption ## {#sec-encryption}
 The transport MUST be encrypted. Chosen formats like `"ICE-DTLS/V0"` mandate explicit full-time encryption in flight. The specification requires full secure transport.

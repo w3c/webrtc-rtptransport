@@ -88,6 +88,36 @@ to do custom congestion control.
 Complexities of sending and receiving packets other than these requirements are still handled by the User Agent, such
 as encryption.
 
+## Congestion safety
+
+Applications choose their own sending rate, so the User Agent needs a safety
+net for applications whose congestion control is broken, selfish, or
+malicious. `RTCTransport` uses a congestion circuit breaker in the User Agent
+for this, following the IETF principles for congestion control
+([RFC 2914](https://www.rfc-editor.org/rfc/rfc2914)) and for applications that
+use UDP ([RFC 8085](https://www.rfc-editor.org/rfc/rfc8085)):
+
+- It is shared by all transports of a site on a network interface, so opening
+  more transports does not help a page send faster.
+- It only uses information the User Agent measures or authenticates itself:
+  its own send times and packet sizes, and feedback parsed from authenticated
+  packets. Script cannot forge acknowledgements to it.
+- It leaves alone senders that respond to congestion, including on lossy
+  wireless links, and limits senders that keep sending into congestion.
+- It limits the rate gradually rather than closing the transport. Closing would
+  break good applications that briefly overshoot, and would not stop a bad one,
+  which could simply open a new transport.
+- It does not reveal its state or the rate it enforces, so that it cannot be
+  probed to find the highest rate that escapes it. An application only learns
+  that it is `constrained`, and which packets were not sent for that reason. A
+  well-behaved application reacts by lowering its encoder bitrates.
+
+The specification defines requirements rather than one algorithm. One open
+design, Stormbreaker (BSD-3-Clause), is cited informatively as an example of a
+circuit breaker that tests whether a sender answers congestion by observing how
+its rate changes over time, and documents its simulation results and known
+limitations.
+
 ## Examples
 
 ### Example 1a: Send packets (async style)
