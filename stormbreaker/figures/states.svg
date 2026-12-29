@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" role="img" font-family="system-ui, -apple-system, sans-serif">
+  <title>Stormbreaker 3-step loop: Open, Quick Test, Clamped</title>
+  <rect width="980" height="430" fill="#fff"/>
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9z" fill="#1b1f24"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9z" fill="#15803d"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9z" fill="#c2410c"/></marker>
+  </defs>
+
+  <!-- Step 1: Open -->
+  <rect x="28" y="64" width="248" height="148" rx="14" fill="#ecfdf3" stroke="#15803d" stroke-width="2.2"/>
+  <text x="152" y="98" font-size="13" fill="#15803d" text-anchor="middle" font-weight="700" letter-spacing="0.06em">STEP 1 · NORMAL</text>
+  <text x="152" y="130" font-size="24" fill="#1b1f24" text-anchor="middle" font-weight="700">Open</text>
+  <text x="152" y="160" font-size="14" fill="#475467" text-anchor="middle">Good senders run untouched</text>
+  <text x="152" y="182" font-size="13" fill="#667085" text-anchor="middle">(loose 5× safety ceiling only)</text>
+
+  <!-- Step 2: Probing -->
+  <rect x="366" y="64" width="248" height="148" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2.2"/>
+  <text x="490" y="98" font-size="13" fill="#b45309" text-anchor="middle" font-weight="700" letter-spacing="0.06em">STEP 2 · QUICK TEST (&lt; 1 s)</text>
+  <text x="490" y="130" font-size="24" fill="#1b1f24" text-anchor="middle" font-weight="700">Probing</text>
+  <text x="490" y="160" font-size="14" fill="#475467" text-anchor="middle">Briefly slow to 40% delivery</text>
+  <text x="490" y="182" font-size="13" fill="#667085" text-anchor="middle">Did the queue / loss drop?</text>
+
+  <!-- Step 3: Clamped -->
+  <rect x="704" y="64" width="248" height="148" rx="14" fill="#fff1f2" stroke="#c2410c" stroke-width="2.2"/>
+  <text x="828" y="98" font-size="13" fill="#c2410c" text-anchor="middle" font-weight="700" letter-spacing="0.06em">STEP 3 · CONTAIN</text>
+  <text x="828" y="130" font-size="24" fill="#1b1f24" text-anchor="middle" font-weight="700">Clamped</text>
+  <text x="828" y="160" font-size="14" fill="#475467" text-anchor="middle">Cap sender to protect others</text>
+  <text x="828" y="182" font-size="13" fill="#667085" text-anchor="middle">(starts at 35%, grows slowly)</text>
+
+  <!-- Open -> Probing -->
+  <path d="M276 116H362" fill="none" stroke="#1b1f24" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+  <text x="319" y="92" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="600">Congestion &amp;</text>
+  <text x="319" y="108" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="600">no back-off</text>
+
+  <!-- Probing -> Open (NO) -->
+  <path d="M366 168H280" fill="none" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <text x="323" y="191" font-size="13" fill="#15803d" text-anchor="middle" font-weight="700">NO → Not guilty</text>
+  <text x="323" y="207" font-size="12" fill="#475467" text-anchor="middle">(exempt for 8–30 s)</text>
+
+  <!-- Probing -> Clamped (YES) -->
+  <path d="M614 138H700" fill="none" stroke="#c2410c" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <text x="657" y="116" font-size="13" fill="#c2410c" text-anchor="middle" font-weight="700">YES</text>
+  <text x="657" y="131" font-size="12" fill="#475467" text-anchor="middle">It caused it</text>
+
+  <!-- Clamped -> Open (recovery) -->
+  <path d="M828 212V264Q828 280 812 280H168Q152 280 152 264V216" fill="none" stroke="#15803d" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arr-green)"/>
+  <rect x="330" y="264" width="320" height="30" rx="6" fill="#fff"/>
+  <text x="490" y="284" font-size="14" fill="#15803d" text-anchor="middle" font-weight="600">Recovery: sender backs off, or 10 s re-check</text>
+
+  <!-- Two edge-case states -->
+  <rect x="28" y="330" width="924" height="76" rx="12" fill="#f8fafc" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="52" y="357" font-size="13" fill="#475467" font-weight="700" letter-spacing="0.05em">TWO EDGE-CASE STATES (FROM OPEN):</text>
+  <rect x="52" y="368" width="420" height="28" rx="6" fill="#eef2f6"/>
+  <text x="66" y="387" font-size="14" fill="#1b1f24"><tspan font-weight="700">Blackhole:</tspan> 0 ACKs received → drop to 24 kbps until an ACK returns</text>
+  <rect x="496" y="368" width="436" height="28" rx="6" fill="#f3e8ff"/>
+  <text x="510" y="387" font-size="14" fill="#1b1f24"><tspan font-weight="700">Bleached:</tspan> ignores L4S / ECN marks → strip ECT(1) &amp; clamp</text>
+</svg>
