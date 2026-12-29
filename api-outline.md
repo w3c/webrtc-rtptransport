@@ -26,6 +26,15 @@ interface RtcTransport {
   //       becomes non-viable before the scheduled send time.
   undefined sendPackets(sequence<RtcPacketToSend> packets, RtcNetworkRoute networkRoute);
 
+  // Batched, bring-your-own-buffer versions for high packet rates (for
+  // example in a DedicatedWorker): no per-packet objects or promises.
+  // `sendPackets(batch)` copies each packet out of the caller's slab before
+  // returning, so the slab can be reused immediately.
+  undefined sendPackets(RtcPacketBatch batch, RtcNetworkRoute networkRoute);
+  // Copies received packets one after another into the caller's slab and
+  // returns how many were written. Packets that don't fit stay queued.
+  unsigned long readPacketsInto(RtcReceivedPacketBuffers buffers);
+
   // Set the fingerprints of the certificate of the peer.
   void setRemoteFingerprints(sequence<ArrayBuffer> fingerprint);
 
@@ -71,10 +80,8 @@ interface RtcTransport {
   // -- Notification on protocol level traffic being sent.
   // -- Align ICE handing with RTCIceTransport & IceController specs
   // -- Certificates/encryption.
-  // -- Bring your own buffers.
   // 
   // OTHER:
-  // -- Bring your own buffers?
   // -- Do we need a `setClientRole` that set the role of the peer?
   // -- Worker/Window environment separation
   // -- Details of circuit-breaker operation TBD - severity of crackdowns etc
@@ -186,12 +193,34 @@ dictionary RtcPacketToSend {
   // NOTE: Must be strictly monotonically increasing.
   long long id;
 
-  // TODO: BYOB, Change to a SetBuffer function.
+  // For bring-your-own-buffer sending, see RtcPacketBatch.
   ArrayBuffer data;
   // The `sendTime`` must be monotonically increasing across all calls to 
   // `sendPackets`. Sends the packet when time is
   // `window.performance.timeOrigin + window.performance.now()`
   DOMHighResTimeStamp sendTime;
+};
+
+// Describes packets as ranges of one caller-owned slab. Packet i is
+// data[byteOffset[i], byteOffset[i] + byteLength[i]) with id[i] and
+// sendTime[i]. `count` defaults to id.length.
+dictionary RtcPacketBatch {
+  required AllowSharedBufferSource data;
+  required BigInt64Array id;
+  required Uint32Array byteOffset;
+  required Uint32Array byteLength;
+  required Float64Array sendTime;
+  [EnforceRange] unsigned long count;
+};
+
+// Filled by readPacketsInto(). byteOffset.length is the capacity of one read.
+// `ecn` receives the ECN codepoint: 0 Not-ECT, 1 ECT(1), 2 ECT(0), 3 CE.
+dictionary RtcReceivedPacketBuffers {
+  required [AllowShared] ArrayBufferView data;
+  required Uint32Array byteOffset;
+  required Uint32Array byteLength;
+  Float64Array receiveTime;
+  Uint8Array ecn;
 };
 
 dictionary RtcPacketSentInfo {
@@ -219,7 +248,7 @@ enum RtcEcnMarking {
 
 [Exposed=Window,Worker]
 interface RtcPacketReceived {
-  // TODO: BYOB, change to a CopyToBuffer function.
+  // For bring-your-own-buffer receiving, see readPacketsInto().
   readonly attribute ArrayBuffer data;
   readonly attribute DOMHighResTimeStamp receiveTime;
 
